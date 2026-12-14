@@ -159,6 +159,7 @@
   var OLD_MINUTES = 30;         // older: keep upcoming flights, but drop departed ones and stop saying "On Time"
   var DROP_MINUTES = 180;       // older: no flights at all (5J only lists the next 3 hours, so none can still be valid)
   var LATE_MINUTES = 5;         // a flight this far past its time and still listed is marked as late
+  var GONE_MINUTES = 30;        // a flight this far past its time is taken off the board, even if 5J still lists it
   var RELOAD_MINUTES = 10;      // reload the page after this long without a successful load
   var LOAD_TIMEOUT_MS = 15000;
   var STORE_KEY = 't3-bus-gates-last-good';
@@ -187,7 +188,7 @@
   function render(payload, age){
     var old = age>OLD_MINUTES;
     var flights = (payload && Array.isArray(payload.flights) && age<=DROP_MINUTES) ? payload.flights : [];
-    if(old) flights = flights.filter(function(f){ var m=minsUntil(f.time); return m!==99999 && m>=-LATE_MINUTES; });
+    flights = flights.filter(function(f){ return minsUntil(f.time) >= -(old? LATE_MINUTES : GONE_MINUTES); });
     // group by gate
     var byGate = {}; GATES.forEach(function(g){ byGate[g]=[]; });
     flights.forEach(function(f){ if(byGate[f.gate]) byGate[f.gate].push(f); });
