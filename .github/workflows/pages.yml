@@ -1,0 +1,36 @@
+# Publishes the board to GitHub Pages whenever index.html or data.json changes.
+# A custom workflow is used because GitHub's standard Pages build is limited to about 10 per hour.
+# Repository setting needed: Settings > Pages > Source = GitHub Actions
+name: Publish board
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Never stop a publish halfway; if several wait, only the newest runs
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+          retention-days: 1
+      - id: deployment
+        uses: actions/deploy-pages@v5
