@@ -1,7 +1,7 @@
 {
-    "updated":  "2026-12-14T08:50:58.4133284Z",
+    "updated":  "2026-12-14T08:51:58.9094291Z",
     "station":  "MNL",
-    "test":  true,
+    "test":  false,
     "flights":  [
                     {
                         "flightNumber":  "5J 506",
