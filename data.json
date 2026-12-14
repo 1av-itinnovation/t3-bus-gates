@@ -1,11 +1,8 @@
 {
-    "updated":  "2026-12-14T10:11:58.5719704Z",
-    "station":  "MNL",
+    "updated":  "2026-12-14T10:12:59.1094843Z",
     "test":  false,
     "keepPast":  true,
     "settings":  {
-                     "showPastFlights":  true,
-                     "showTestBanner":  false,
                      "gates":  [
                                    "131",
                                    "132",
@@ -36,10 +33,7 @@
                                   "confirmGate":  "Please confirm your gate",
                                   "footer1":  "Only passengers on these flights should proceed to the bus gates.",
                                   "footer2":  "Your gate number will be shown *1 hour before* your flight departs."
-                              },
-                     "cityNames":  {
-
-                                   }
+                              }
                  },
     "flights":  [
                     {
@@ -48,7 +42,6 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "134A",
                         "time":  "10:25 AM",
-                        "departsIn":  "29 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -59,7 +52,6 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "10:35 AM",
-                        "departsIn":  "39 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
