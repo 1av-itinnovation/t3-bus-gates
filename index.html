@@ -16,18 +16,19 @@
   #stage{ width:1080px; height:1920px; transform-origin:center center; background:var(--yellow); color:var(--ink); display:flex; flex-direction:column; }
 
   header{ flex-shrink:0; }
-  .topbar{ padding:24px 48px 8px; background:#fff; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+  .topbar{ padding:28px 48px 10px; background:#fff; display:flex; align-items:center; justify-content:space-between; gap:24px; }
   .brand{ display:flex; align-items:center; gap:24px; }
   .logo{ height:76px; width:auto; display:block; }
   .logo-txt{ font-size:40px; font-weight:800; color:var(--blue); letter-spacing:-.5px; }
   .divider{ width:2px; height:72px; background:#E3E3E3; }
-  h1{ margin:0; font-size:48px; line-height:1.1; font-weight:700; }
+  h1{ margin:0; font-size:40px; line-height:1.1; font-weight:700; }
   .sub{ font-size:22px; font-weight:600; color:var(--muted); }
-  .clockbox{ display:flex; flex-direction:column; align-items:flex-end; gap:2px; }
+  .clockbox{ display:flex; flex-direction:column; align-items:flex-end; gap:8px; }
+  .meta{ display:flex; align-items:center; gap:18px; white-space:nowrap; }
   .date{ font-size:20px; font-weight:600; color:var(--muted); }
-  .clock{ font-size:60px; font-weight:700; line-height:1; }
-  .clock span{ font-size:26px; font-weight:600; color:var(--muted); }
-  .live{ display:flex; align-items:center; gap:8px; font-size:18px; font-weight:700; color:var(--blue); }
+  .clock{ font-size:50px; font-weight:700; line-height:1; }
+  .clock span{ font-size:24px; font-weight:600; color:var(--muted); }
+  .live{ display:flex; align-items:center; gap:8px; font-size:20px; font-weight:700; color:var(--blue); }
   .dot{ width:10px; height:10px; border-radius:50%; background:var(--blue); animation:pulse 1.6s ease-in-out infinite; }
   @keyframes pulse{ 0%,100%{ transform:scale(1); opacity:1 } 50%{ transform:scale(.55); opacity:.45 } }
   .live.stale .dot{ background:#C00; } .live.stale{ color:#C00; }
@@ -36,55 +37,51 @@
   .warn{ display:none; flex-shrink:0; margin:16px 48px 0; padding:14px 24px; border-radius:10px; background:var(--red); color:#fff; font-size:26px; font-weight:700; text-align:center; }
   .warn.on{ display:block; }
   .nextbar{ flex-shrink:0; padding:16px 48px 0; }
-  .nextbar .inner{ height:66px; background:var(--blue); color:#fff; border-radius:10px; padding:0 24px; display:flex; align-items:center; justify-content:space-between; gap:16px; box-shadow:0 2px 6px rgba(0,0,0,.12); }
+  .nextbar .inner{ height:66px; background:var(--blue); color:#fff; border-radius:10px; padding:0 28px; display:flex; align-items:center; justify-content:space-between; gap:16px; box-shadow:0 2px 6px rgba(0,0,0,.12); }
   .nextbar .lbl{ font-size:20px; font-weight:700; letter-spacing:.04em; color:var(--accent); }
-  .nextbar .val{ font-size:26px; font-weight:700; }
+  .nextbar .val{ font-size:25px; font-weight:700; }
 
   main{ flex:1; min-height:0; padding:16px 48px; display:flex; flex-direction:column; gap:16px; }
   .gate{ flex:1; min-height:0; background:#fff; border-radius:10px; overflow:hidden; display:flex; box-shadow:0 2px 6px rgba(0,0,0,.14); }
-  .gate.none{ flex:.62; }        /* gates with flights get the extra height */
-  .gate .badge{ width:210px; flex-shrink:0; padding:16px 20px; border-right:6px solid var(--accent); display:flex; flex-direction:column; justify-content:center; gap:4px; }
-  .badge .k{ font-size:16px; font-weight:700; letter-spacing:.12em; color:var(--muted); }
-  .badge .no{ font-size:58px; font-weight:700; line-height:1; color:var(--blue); }
+  .gate.none{ flex:.62; } .gate.f2{ flex:1.15; } .gate.f3{ flex:1.3; }        /* gates with flights get the extra height */
+  .gate .badge{ width:210px; flex-shrink:0; padding:10px 20px 10px 28px; border-right:6px solid var(--accent); display:flex; flex-direction:column; justify-content:center; gap:4px; }
+  .badge .k{ font-size:18px; font-weight:700; letter-spacing:.12em; color:var(--muted); }
+  .badge .no{ font-size:50px; font-weight:700; line-height:1; color:var(--blue); }
   .badge .cnt{ font-size:20px; font-weight:600; color:var(--muted); }
 
-  .body{ flex:1; min-width:0; display:grid; grid-template-columns:minmax(0,1fr) 226px 232px; }
-  .body.two{ grid-template-columns:minmax(0,1fr) 300px; }
-  .flt{ background:var(--blue); color:#fff; padding:16px 20px; display:flex; flex-direction:column; justify-content:center; }
-  .flt .city{ font-size:40px; font-weight:800; line-height:1.08; overflow-wrap:anywhere; }
-  .flt .fno{ margin-top:6px; font-size:30px; font-weight:700; line-height:1.15; }
+  /* Every time on the board, main or later, ends on the same right-hand edge */
+  .body{ flex:1; min-width:0; display:flex; flex-direction:column; }
+  .now{ flex:1; min-height:0; display:grid; grid-template-columns:minmax(0,1fr) 292px; }
+  .flt{ background:var(--blue); color:#fff; padding:8px 28px; display:flex; flex-direction:column; justify-content:center; }
+  .flt .city{ font-size:38px; font-weight:800; line-height:1.08; overflow-wrap:anywhere; }
+  .flt .fno{ margin-top:4px; font-size:28px; font-weight:700; line-height:1.15; }
   .flt .fno span{ font-weight:600; opacity:.85; }
-  .body.two .flt .city{ font-size:48px; }
-  .body.two .flt .fno{ font-size:36px; }
-  .flt .st{ margin-top:6px; font-size:22px; font-weight:700; color:var(--accent); }
-  .time{ padding:16px 20px; display:flex; flex-direction:column; justify-content:center; gap:2px; }
+  .flt .st{ margin-top:4px; font-size:22px; font-weight:700; color:var(--accent); }
+  .time{ padding:8px 28px 8px 20px; display:flex; flex-direction:column; justify-content:center; align-items:flex-end; gap:2px; text-align:right; }
   .time .tl{ font-size:20px; font-weight:600; color:var(--muted); }
   .time .tl.re{ font-weight:700; color:var(--red); }
-  .time .tv{ font-size:52px; font-weight:700; line-height:1.05; white-space:nowrap; }
+  .time .tv{ font-size:44px; font-weight:700; line-height:1.05; white-space:nowrap; }
   .time .tv span{ font-size:22px; font-weight:600; color:var(--muted); }
-  .chip{ align-self:flex-start; margin-top:8px; padding:6px 10px; border-radius:6px; font-size:19px; font-weight:700; white-space:nowrap; background:#E8F2FD; color:var(--blue); }
+  .chip{ margin-top:6px; padding:5px 12px; border-radius:6px; font-size:19px; font-weight:700; white-space:nowrap; background:#E8F2FD; color:var(--blue); }
+  .chip.late{ background:#FDE7EA; color:var(--red); }
   .chip.soon{ background:var(--accent); color:var(--ink); }
   .flt.off{ background:#5A6472; }
   .time .tv.off{ text-decoration:line-through; color:var(--muted); }
   .time .tv.off span{ display:inline-block; }   /* keeps the strike line off the AM/PM */
-  .later{ min-width:0; padding:8px 20px; border-left:1px solid #E6E6E6; display:flex; flex-direction:column; justify-content:center; }
-  .later .k{ font-size:16px; font-weight:700; letter-spacing:.12em; color:var(--muted); padding-bottom:4px; }
-  .later .row{ display:flex; flex-direction:column; padding:6px 0; border-top:1px solid #EFEFEF; }
-  .later .r1{ display:flex; align-items:baseline; justify-content:space-between; gap:8px; }
-  .later .lc{ font-size:22px; font-weight:600; color:var(--muted); white-space:nowrap; }
-  .later .lt{ font-size:28px; font-weight:700; white-space:nowrap; }
-  .later .lt span{ font-size:16px; font-weight:600; color:var(--muted); }
-  .later .lt.off{ font-size:20px; color:var(--red); }
-  .later .lcity{ font-size:23px; font-weight:700; color:var(--blue); line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .nolater{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; text-align:center; height:100%; }
-  .nolater .ck{ width:44px; height:44px; border-radius:50%; background:#F1F6F2; display:flex; align-items:center; justify-content:center; }
-  .nolater .t1{ font-size:20px; font-weight:700; } .nolater .t2{ font-size:15px; font-weight:600; color:var(--muted); }
-  .empty{ flex:1; display:flex; align-items:center; gap:24px; padding:16px 32px; }
+  .later{ flex-shrink:0; padding:0 28px; background:#F5F8FC; }
+  .later .row{ height:38px; display:flex; align-items:center; gap:14px; white-space:nowrap; } .later .row + .row{ border-top:1px solid #E1E7EF; }
+  .later .k{ width:66px; font-size:16px; font-weight:700; letter-spacing:.06em; color:var(--muted); }
+  .later .lc{ width:100px; font-size:22px; font-weight:600; color:var(--muted); }
+  .later .lcity{ flex:1; min-width:0; font-size:23px; font-weight:700; color:var(--blue); overflow:hidden; text-overflow:ellipsis; }
+  .later .lt{ font-size:26px; font-weight:700; }
+  .later .lt span{ font-size:18px; font-weight:600; color:var(--muted); }
+  .later .lt.off{ font-size:22px; color:var(--red); }
+  .empty{ flex:1; display:flex; align-items:center; gap:24px; padding:16px 28px; }
   .empty .ic{ width:64px; height:64px; flex-shrink:0; border-radius:50%; background:#E8F2FD; display:flex; align-items:center; justify-content:center; animation:waiting 2.4s ease-in-out infinite; }
   @keyframes waiting{ 0%,100%{ opacity:1; transform:scale(1) } 50%{ opacity:.45; transform:scale(.9) } }
   .empty .e1 .dots::after{ content:''; animation:dots 1.8s steps(4,end) infinite; }
   @keyframes dots{ 0%{content:''} 25%{content:'.'} 50%{content:'..'} 75%{content:'...'} 100%{content:''} }
-  .empty .e1{ font-size:30px; font-weight:700; } .empty .e2{ font-size:22px; font-weight:600; color:var(--muted); }
+  .empty .e1{ font-size:26px; font-weight:700; } .empty .e2{ font-size:22px; font-weight:600; color:var(--muted); }
 
   footer{ flex-shrink:0; padding:20px 48px; background:var(--blue); color:#fff; display:flex; flex-direction:column; gap:10px; }
   .n1{ display:flex; align-items:center; gap:12px; font-size:24px; font-weight:600; }
@@ -95,7 +92,7 @@
   .legend .l span{ display:inline-flex; align-items:center; gap:10px; }
   .tag{ padding:2px 10px; border-radius:4px; font-weight:700; }
   .tag.y{ background:var(--accent); color:var(--ink); } .tag.w{ background:#fff; color:var(--red); }
-  .legend .r{ font-size:18px; color:#CFE3FA; }
+  .legend .r{ font-size:20px; color:#CFE3FA; }
 </style>
 </head>
 <body>
@@ -113,9 +110,8 @@
         </div>
       </div>
       <div class="clockbox">
-        <div class="date" id="date"></div>
         <div class="clock" id="clock"></div>
-        <div class="live" id="live"><span class="dot"></span><span id="liveTxt">Live</span></div>
+        <div class="meta"><span class="date" id="date"></span><span class="live" id="live"><span class="dot"></span><span id="liveTxt">Fetching new updates…</span></span></div>
       </div>
     </div>
     <svg class="wave" width="1080" height="34" viewBox="0 0 1080 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1080V8C840 34 620 30 430 20C260 11 120 10 0 26Z" fill="#fff"></path></svg>
@@ -154,10 +150,11 @@
   "use strict";
   var GATES = ['131','132','133A','133B','134A','134B'];
   var DATA_URL = 'data.json';
-  // GitHub gets unchanged data only every 5 min and then needs time to publish, so allow longer there
-  var IS_LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
-  var STALE_MINUTES = IS_LOCAL? 3 : 10;        // older than this: show the "may be delayed" banner
-  var HIDE_MINUTES = 30;        // older than this: hide flights, they can no longer be trusted
+  // Age of the data in minutes. Normal is 1 to 3, because it travels 5J > server > GitHub > screen.
+  var FETCHING_MINUTES = 4;     // older: "Fetching new updates", nothing for passengers to do
+  var STALE_MINUTES = 10;       // older: a real problem, tell passengers to check the airport screens
+  var HIDE_MINUTES = 30;        // older: hide flights, they can no longer be trusted
+  var LATE_MINUTES = 5;         // a flight this far past its time and still listed is marked as late
   var RELOAD_MINUTES = 10;      // reload the page after this long without a successful load
   var LOAD_TIMEOUT_MS = 15000;
   var STORE_KEY = 't3-bus-gates-last-good';
@@ -201,12 +198,12 @@
     main.textContent = '';
     GATES.forEach(function(g){
       var list = byGate[g];
-      var card = el('div','gate'+(list.length?'':' none'));
+      var card = el('div','gate'+(list.length? ' f'+Math.min(list.length,3) : ' none'));
       // badge
       var badge = el('div','badge');
       badge.appendChild(el('span','k','BUS GATE'));
       badge.appendChild(el('span','no', g));
-      badge.appendChild(el('span','cnt', list.length? (list.length+' flight'+(list.length>1?'s':'')) : 'Waiting'));
+      badge.appendChild(el('span','cnt', !list.length? 'Waiting' : list.length>3? 'Showing 3 of '+list.length : list.length+' flight'+(list.length>1?'s':'')));
       card.appendChild(badge);
 
       if(!list.length){
@@ -219,7 +216,7 @@
       }
 
       var next = list[0], later = list.slice(1);
-      var body = el('div','body'+(later.length?'':' two'));
+      var body = el('div','body'), now = el('div','now'); body.appendChild(now);
 
       // flight panel
       var flt = el('div','flt'+(next.cancelled?' off':''));
@@ -227,8 +224,11 @@
       var fno = el('span','fno', next.flightNumber);
       if(next.destCity && next.destCity!==next.destCode) fno.appendChild(el('span',null,' · '+next.destCode));
       flt.appendChild(fno);
-      if(next.status) flt.appendChild(el('span','st', next.status));
-      body.appendChild(flt);
+      // 5J still lists the flight after its time: don't keep saying "On Time", and don't guess a reason
+      var past = -minsUntil(next.time), late = !next.cancelled && past>LATE_MINUTES;
+      var status = late && /on.?time/i.test(next.status||'')? 'Check with gate staff' : next.status;
+      if(status) flt.appendChild(el('span','st', status));
+      now.appendChild(flt);
 
       // time panel
       var tm = el('div','time');
@@ -238,20 +238,20 @@
       tm.appendChild(tv);
       // countdown comes from the displayed time, so it keeps moving between updates; none once past
       var sm = minsUntil(next.time);
-      if(!next.cancelled && sm>=0 && sm!==99999) tm.appendChild(el('span','chip'+(sm<=10?' soon':''), sm? 'Departs in '+duration(sm) : 'Departing now'));
-      body.appendChild(tm);
+      if(late) tm.appendChild(el('span','chip late','Past departure'));
+      else if(!next.cancelled && sm!==99999) tm.appendChild(el('span','chip'+(sm<=10?' soon':''), sm>0? 'Departs in '+duration(sm) : 'Departing now'));
+      now.appendChild(tm);
 
       // later flights only when there actually are any — no "last flight" claim
       if(later.length){
         var lt = el('div','later');
-        lt.appendChild(el('span','k',(later.some(function(f){ return f.cancelled; })?'OTHER FLIGHTS':'LATER')+(later.length>2?' · +'+(later.length-2)+' MORE':'')));   // only 2 rows fit
-        later.slice(0,2).forEach(function(f){
-          var row=el('div','row'), r1=el('div','r1');
-          r1.appendChild(el('span','lc', f.flightNumber));
-          var p=timeParts(f.time); var ltv=el('span','lt'+(f.cancelled?' off':''), f.cancelled?'Cancelled':p.main+' '); if(p.ap && !f.cancelled) ltv.appendChild(el('span',null,p.ap));
-          r1.appendChild(ltv); row.appendChild(r1);
+        later.slice(0,2).forEach(function(f,i){   // only 2 rows fit
+          var row=el('div','row'), p=timeParts(f.time);
+          row.appendChild(el('span','k', f.cancelled? 'ALSO' : i===0? 'LATER' : ''));
+          row.appendChild(el('span','lc', f.flightNumber));
           row.appendChild(el('span','lcity', f.destCity||f.destCode));
-          lt.appendChild(row);
+          var ltv=el('span','lt'+(f.cancelled?' off':''), f.cancelled?'Cancelled':p.main+' '); if(p.ap && !f.cancelled) ltv.appendChild(el('span',null,p.ap));
+          row.appendChild(ltv); lt.appendChild(row);
         });
         body.appendChild(lt);
       }
@@ -269,14 +269,15 @@
       document.getElementById('gates').textContent='';
     } else render(lastGood);
     warn.textContent = hide? 'Flight information is not available. Please check the airport flight screens.'
-                           : 'Data may be delayed. Please check the airport flight screens.';
+                           : 'Flight updates are delayed. Please check the airport flight screens.';
     var test=!!(lastGood && lastGood.test);
     if(test) warn.textContent='TEST DATA. Not real flights.';
     warn.classList.toggle('on', stale || test);
-    live.classList.toggle('stale', stale || loadFailed);
-    var d = lastGood && isFinite(age) ? manila(Date.parse(lastGood.updated)) : null;
-    var at = d? 'Updated '+hm12(d)+' '+ampm(d) : 'No data';
-    txt.textContent = (loadFailed? 'Reconnecting… · ' : stale? 'Delayed · ' : 'Live · ')+at;
+    live.classList.toggle('stale', stale);
+    // The time of the last update is shown only when something is wrong, so staff can report it
+    var d = isFinite(age)? manila(Date.parse(lastGood.updated)) : null;
+    txt.textContent = stale? (d? 'Last update '+hm12(d)+' '+ampm(d) : 'Reconnecting…')
+                    : age>FETCHING_MINUTES? 'Fetching new updates…' : 'Live';
   }
 
   function tickClock(){
