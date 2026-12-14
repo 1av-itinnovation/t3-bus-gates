@@ -1,6 +1,6 @@
 {
-    "updated":  "2026-12-14T10:21:59.0692454Z",
-    "test":  false,
+    "updated":  "2026-12-14T10:22:59.0912772Z",
+    "test":  true,
     "keepPast":  true,
     "settings":  {
                      "gates":  [
@@ -26,6 +26,7 @@
                                   "live":  "Live",
                                   "fetching":  "Fetching new updates…",
                                   "notice":  "Gates may change. Please confirm yours on the airport flight screens.",
+                                  "testNotice":  "Ongoing development. Showing test flight data from 5J.",
                                   "noFlights":  "No flights yet",
                                   "noFlightsHint":  "Flights appear about 1 hour before departure",
                                   "waiting":  "Waiting for flight updates",
