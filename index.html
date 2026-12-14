@@ -44,46 +44,36 @@
   .nextbar .val{ font-size:25px; font-weight:700; }
 
   main{ flex:1; min-height:0; padding:16px 48px; display:flex; flex-direction:column; gap:16px; }
-  .gate{ flex:1; min-height:0; background:#fff; border-radius:10px; overflow:hidden; display:flex; box-shadow:0 2px 6px rgba(0,0,0,.14); }
-  .gate.none{ flex:.62; } .gate.f2{ flex:1.15; } .gate.f3{ flex:1.3; }        /* gates with flights get the extra height */
-  .gate .badge{ width:210px; flex-shrink:0; padding:10px 20px 10px 28px; border-right:6px solid var(--accent); display:flex; flex-direction:column; justify-content:center; gap:4px; }
-  .badge .k{ font-size:18px; font-weight:700; letter-spacing:.12em; color:var(--muted); }
-  .badge .no{ font-size:50px; font-weight:700; line-height:1; color:var(--blue); }
-  .badge .cnt{ font-size:20px; font-weight:600; color:var(--muted); }
+  /* Each gate is a row of white and blue tiles on the yellow background. --s is the row's text scale (see fitText):
+     every tile uses the same three lines, so labels, big numbers and bottom lines stay level across the row. */
+  .gate{ --s:1; --pad:calc(12px + 14px*var(--s)); flex:1 1 0; min-height:0; display:flex; gap:14px; }
+  .tile{ min-width:0; border-radius:10px; background:#fff; box-shadow:0 2px 6px rgba(0,0,0,.12); padding:0 var(--pad); overflow:hidden;
+         display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:calc(40px*var(--s)) calc(62px*var(--s)) calc(38px*var(--s)); align-content:center; align-items:center; }
+  .tile > *{ white-space:nowrap; line-height:1.15; }
+  .flt .city, .flt .st{ line-height:1.4; }   /* these clip long text, so leave room for letters like g and y */
+  .badge{ width:256px; flex-shrink:0; }
+  .badge .k{ font-size:max(16px,calc(16px*var(--s))); font-weight:700; letter-spacing:.1em; color:var(--muted); }
+  .badge .no{ font-size:calc(48px*var(--s)); font-weight:700; color:var(--blue); }
 
-  /* Every time on the board, main or later, ends on the same right-hand edge */
-  .body{ flex:1; min-width:0; display:flex; flex-direction:column; }
-  .now{ flex:1; min-height:0; display:grid; grid-template-columns:minmax(0,1fr) 292px; }
-  .flt{ background:var(--blue); color:#fff; padding:8px 28px; display:flex; flex-direction:column; justify-content:center; }
-  .flt .city{ font-size:38px; font-weight:800; line-height:1.08; overflow-wrap:anywhere; }
-  .flt .fno{ margin-top:4px; font-size:28px; font-weight:700; line-height:1.15; }
-  .flt .fno span{ font-weight:600; opacity:.85; }
-  .flt .st{ margin-top:4px; font-size:22px; font-weight:700; color:var(--accent); }
-  .time{ padding:8px 28px 8px 20px; display:flex; flex-direction:column; justify-content:center; align-items:flex-end; gap:2px; text-align:right; }
-  .time .tl{ font-size:20px; font-weight:600; color:var(--muted); }
+  .now{ flex:1; min-width:0; display:grid; grid-template-columns:minmax(0,1fr) 256px; gap:14px; }
+  .flt{ background:var(--blue); color:#fff; }
+  .flt .city{ font-size:calc(29px*var(--s)); font-weight:700; overflow:hidden; text-overflow:ellipsis; }
+  .flt .fno{ font-size:calc(48px*var(--s)); font-weight:700; }
+  .flt .st{ font-size:calc(22px*var(--s)); font-weight:700; color:var(--accent); overflow:hidden; text-overflow:ellipsis; }
+  .time .tl{ font-size:max(17px,calc(18px*var(--s))); font-weight:600; color:var(--muted); }
   .time .tl.re{ font-weight:700; color:var(--red); }
-  .time .tv{ font-size:44px; font-weight:700; line-height:1.05; white-space:nowrap; }
-  .time .tv span{ font-size:22px; font-weight:600; color:var(--muted); }
-  .chip{ margin-top:6px; padding:5px 12px; border-radius:6px; font-size:19px; font-weight:700; white-space:nowrap; background:#E8F2FD; color:var(--blue); }
+  .time .tv{ font-size:calc(48px*var(--s)); font-weight:700; }
+  .time .tb{ display:flex; align-items:center; gap:12px; font-size:max(18px,calc(20px*var(--s))); font-weight:600; color:var(--muted); }
+  .chip{ padding:.2em .55em; border-radius:6px; font-size:.82em; font-weight:700; background:#E8F2FD; color:var(--blue); }
   .chip.late{ background:#FDE7EA; color:var(--red); }
   .chip.soon{ background:var(--accent); color:var(--ink); }
   .flt.off{ background:#5A6472; }
   .time .tv.off{ text-decoration:line-through; color:var(--muted); }
-  .time .tv.off span{ display:inline-block; }   /* keeps the strike line off the AM/PM */
-  .later{ flex-shrink:0; padding:0 28px; background:#F5F8FC; }
-  .later .row{ height:38px; display:flex; align-items:center; gap:14px; white-space:nowrap; } .later .row + .row{ border-top:1px solid #E1E7EF; }
-  .later .k{ width:66px; font-size:16px; font-weight:700; letter-spacing:.06em; color:var(--muted); }
-  .later .lc{ width:100px; font-size:22px; font-weight:600; color:var(--muted); }
-  .later .lcity{ flex:1; min-width:0; font-size:23px; font-weight:700; color:var(--blue); overflow:hidden; text-overflow:ellipsis; }
-  .later .lt{ font-size:26px; font-weight:700; }
-  .later .lt span{ font-size:18px; font-weight:600; color:var(--muted); }
-  .later .lt.off{ font-size:22px; color:var(--red); }
-  .empty{ flex:1; display:flex; align-items:center; gap:24px; padding:16px 28px; }
-  .empty .ic{ width:64px; height:64px; flex-shrink:0; border-radius:50%; background:#E8F2FD; display:flex; align-items:center; justify-content:center; animation:waiting 2.4s ease-in-out infinite; }
+  .empty{ flex:1; min-width:0; border-radius:10px; background:#fff; box-shadow:0 2px 6px rgba(0,0,0,.12); display:flex; align-items:center; gap:24px; padding:0 28px; }  .empty .ic{ width:64px; height:64px; flex-shrink:0; border-radius:50%; background:#E8F2FD; display:flex; align-items:center; justify-content:center; animation:waiting 2.4s ease-in-out infinite; }
   @keyframes waiting{ 0%,100%{ opacity:1; transform:scale(1) } 50%{ opacity:.45; transform:scale(.9) } }
   .empty .e1 .dots::after{ content:''; animation:dots 1.8s steps(4,end) infinite; }
   @keyframes dots{ 0%{content:''} 25%{content:'.'} 50%{content:'..'} 75%{content:'...'} 100%{content:''} }
-  .empty .e1{ font-size:26px; font-weight:700; } .empty .e2{ font-size:22px; font-weight:600; color:var(--muted); }
+  .empty .e1{ font-size:28px; font-weight:700; } .empty .e2{ font-size:22px; font-weight:600; color:var(--muted); }
 
   footer{ flex-shrink:0; padding:20px 48px; background:var(--blue); color:#fff; display:flex; flex-direction:column; gap:10px; }
   .n1{ display:flex; align-items:center; gap:12px; font-size:24px; font-weight:600; }
@@ -234,12 +224,11 @@
     main.textContent = '';
     GATES.forEach(function(g){
       var list = byGate[g];
-      var card = el('div','gate'+(list.length? ' f'+Math.min(list.length,3) : ' none'));
+      var card = el('div','gate');
       // badge
-      var badge = el('div','badge');
+      var badge = el('div','tile badge');
       badge.appendChild(el('span','k','BUS GATE'));
       badge.appendChild(el('span','no', g));
-      badge.appendChild(el('span','cnt', !list.length? 'Waiting' : list.length>3? 'Showing 3 of '+list.length : list.length+' flight'+(list.length>1?'s':'')));
       card.appendChild(badge);
 
       if(!list.length){
@@ -251,15 +240,13 @@
         main.appendChild(card); return;
       }
 
-      var next = list[0], later = list.slice(1);
-      var body = el('div','body'), now = el('div','now'); body.appendChild(now);
-
+      // One flight per gate: the next one still to leave. A departed flight must not hide the one after it.
+      var next = list.filter(function(f){ return !f.cancelled && minsUntil(f.time)>=-MIN.late; })[0] || list[0];
+      var now = el('div','now');
       // flight panel
-      var flt = el('div','flt'+(next.cancelled?' off':''));
+      var flt = el('div','tile flt'+(next.cancelled?' off':''));
       flt.appendChild(el('span','city', next.destCity||next.destCode));
-      var fno = el('span','fno', next.flightNumber);
-      if(next.destCity && next.destCity!==next.destCode) fno.appendChild(el('span',null,' · '+next.destCode));
-      flt.appendChild(fno);
+      flt.appendChild(el('span','fno', next.flightNumber));
       // The flight is still listed after its time: don't keep saying "On Time", and don't guess a reason
       var past = -minsUntil(next.time), late = !next.cancelled && past>MIN.late;
       var status = late && /on.?time/i.test(next.status||'')? TEXT.checkStaff : next.status;
@@ -268,32 +255,38 @@
       now.appendChild(flt);
 
       // time panel
-      var tm = el('div','time');
-      tm.appendChild(el('span', 'tl'+(next.retimed||next.cancelled?' re':''), next.cancelled?'Cancelled':next.retimed?'New Time':'Departure Time'));
-      var tp = timeParts(next.time);
-      var tv = el('span','tv'+(next.cancelled?' off':''), tp.main+' '); if(tp.ap){ var ap=el('span',null,tp.ap); tv.appendChild(ap); }
-      tm.appendChild(tv);
+      var tm = el('div','tile time');
+      tm.appendChild(el('span', 'tl'+(next.retimed||next.cancelled?' re':''), next.cancelled?'Cancelled':next.retimed?'New Time':'Departure'));
+      var tp = timeParts(next.time), tb = el('div','tb');
+      tm.appendChild(el('span','tv'+(next.cancelled?' off':''), tp.main));
+      if(tp.ap) tb.appendChild(el('span',null,tp.ap));
       // countdown comes from the displayed time, so it keeps moving between updates; none once past
       var sm = minsUntil(next.time);
-      if(late) tm.appendChild(el('span','chip late','Past departure'));
-      else if(!next.cancelled && sm!==99999) tm.appendChild(el('span','chip'+(sm<=MIN.soon?' soon':''), sm>0? 'Departs in '+duration(sm) : 'Departing now'));
+      if(late) tb.appendChild(el('span','chip late','Past departure'));
+      else if(!next.cancelled && sm!==99999) tb.appendChild(el('span','chip'+(sm<=MIN.soon?' soon':''), sm>0? 'In '+duration(sm) : 'Departing now'));
+      tm.appendChild(tb);
       now.appendChild(tm);
 
-      // later flights only when there actually are any — no "last flight" claim
-      if(later.length){
-        var lt = el('div','later');
-        later.slice(0,2).forEach(function(f,i){   // only 2 rows fit
-          var row=el('div','row'), p=timeParts(f.time);
-          row.appendChild(el('span','k', f.cancelled? 'ALSO' : i===0? 'LATER' : ''));
-          row.appendChild(el('span','lc', f.flightNumber));
-          row.appendChild(el('span','lcity', f.destCity||f.destCode));
-          var ltv=el('span','lt'+(f.cancelled?' off':''), f.cancelled?'Cancelled':p.main+' '); if(p.ap && !f.cancelled) ltv.appendChild(el('span',null,p.ap));
-          row.appendChild(ltv); lt.appendChild(row);
-        });
-        body.appendChild(lt);
-      }
-      card.appendChild(body);
+      card.appendChild(now);
       main.appendChild(card);
+    });
+  }
+
+  // Size the text to its tile. Each row first scales to its height, then any text too wide for its tile shrinks.
+  // Gate numbers, flight numbers and times shrink together so they match down the board; city and status on their own.
+  function fitText(){
+    var main=document.getElementById('gates'), each=function(sel,fn){ Array.prototype.forEach.call(main.querySelectorAll(sel), fn); };
+    each('.gate', function(c){
+      var h=c.clientHeight;
+      c.style.setProperty('--s', Math.max(.6, Math.min(1.3, (h-20)/162)).toFixed(3));
+    });
+    function ratio(e){ var w=e.scrollWidth; return w>e.clientWidth? e.clientWidth/w*.985 : 1; }
+    function shrink(e,r){ if(r<1) e.style.fontSize=(parseFloat(getComputedStyle(e).fontSize)*r).toFixed(1)+'px'; }
+    ['.no','.fno','.tv'].forEach(function(sel){
+      var r=1; each(sel, function(e){ r=Math.min(r, ratio(e)); }); each(sel, function(e){ shrink(e,r); });
+    });
+    each('.city,.st,.tl,.tb', function(e){   // a few passes, as small text does not shrink exactly evenly
+      for(var i=0, r; i<4 && (r=ratio(e))<1 && parseFloat(getComputedStyle(e).fontSize)>16; i++) shrink(e, r);
     });
   }
 
@@ -306,6 +299,7 @@
     document.getElementById('warnTxt').textContent = test? TEXT.testNotice : TEXT.notice;
     document.getElementById('warn').classList.toggle('on', test || stale);
     document.getElementById('liveTxt').textContent = age>MIN.fetching? TEXT.fetching : TEXT.live;
+    fitText();   // last, once the notice above has taken its space
   }
   function tickClock(){
     var d=manila();
@@ -353,6 +347,7 @@
 
   window.addEventListener('resize', fit);
   applySettings(lastGood); fit(); tickClock(); load();
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(refresh);   // measure again with the real font
   setInterval(tickClock, 1000);
   setInterval(load, 30000);})();
 </script>
