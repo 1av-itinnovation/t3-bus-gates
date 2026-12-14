@@ -21,6 +21,7 @@
   .logo{ height:76px; width:auto; display:block; }
   .logo-txt{ font-size:40px; font-weight:800; color:var(--blue); letter-spacing:-.5px; }
   .divider{ width:2px; height:72px; background:#E3E3E3; }
+  h1,.sub{ white-space:nowrap; }
   h1{ margin:0; font-size:40px; line-height:1.1; font-weight:700; }
   .sub{ font-size:22px; font-weight:600; color:var(--muted); }
   .clockbox{ display:flex; flex-direction:column; align-items:flex-end; gap:8px; }
@@ -31,11 +32,10 @@
   .live{ display:flex; align-items:center; gap:8px; font-size:20px; font-weight:700; color:var(--blue); }
   .dot{ width:10px; height:10px; border-radius:50%; background:var(--blue); animation:pulse 1.6s ease-in-out infinite; }
   @keyframes pulse{ 0%,100%{ transform:scale(1); opacity:1 } 50%{ transform:scale(.55); opacity:.45 } }
-  .live.stale .dot{ background:#C00; } .live.stale{ color:#C00; }
   .wave{ display:block; }
 
-  .warn{ display:none; flex-shrink:0; margin:16px 48px 0; padding:14px 24px; border-radius:10px; background:var(--red); color:#fff; font-size:26px; font-weight:700; text-align:center; }
-  .warn.on{ display:block; }
+  .warn{ display:none; flex-shrink:0; margin:16px 48px 0; padding:14px 28px; border-radius:10px; background:#fff; color:var(--ink); font-size:24px; font-weight:600; align-items:center; gap:16px; box-shadow:0 2px 6px rgba(0,0,0,.12); }
+  .warn.on{ display:flex; } .warn svg{ flex-shrink:0; }
   .nextbar{ flex-shrink:0; padding:16px 48px 0; }
   .nextbar .inner{ height:66px; background:var(--blue); color:#fff; border-radius:10px; padding:0 28px; display:flex; align-items:center; justify-content:space-between; gap:16px; box-shadow:0 2px 6px rgba(0,0,0,.12); }
   .nextbar .lbl{ font-size:20px; font-weight:700; letter-spacing:.04em; color:var(--accent); }
@@ -117,7 +117,10 @@
     <svg class="wave" width="1080" height="34" viewBox="0 0 1080 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1080V8C840 34 620 30 430 20C260 11 120 10 0 26Z" fill="#fff"></path></svg>
   </header>
 
-  <div class="warn" id="warn" role="alert"></div>
+  <div class="warn" id="warn" role="status">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0068D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01"></path><path d="M11 12h1v4h1"></path></svg>
+    <span id="warnTxt"></span>
+  </div>
 
   <section class="nextbar"><div class="inner">
     <span class="lbl">NEXT DEPARTURE</span>
@@ -153,7 +156,8 @@
   // Age of the data in minutes. Normal is 1 to 3, because it travels 5J > server > GitHub > screen.
   var FETCHING_MINUTES = 4;     // older: "Fetching new updates", nothing for passengers to do
   var STALE_MINUTES = 10;       // older: a real problem, tell passengers to check the airport screens
-  var HIDE_MINUTES = 30;        // older: hide flights, they can no longer be trusted
+  var OLD_MINUTES = 30;         // older: keep upcoming flights, but drop departed ones and stop saying "On Time"
+  var DROP_MINUTES = 180;       // older: no flights at all (5J only lists the next 3 hours, so none can still be valid)
   var LATE_MINUTES = 5;         // a flight this far past its time and still listed is marked as late
   var RELOAD_MINUTES = 10;      // reload the page after this long without a successful load
   var LOAD_TIMEOUT_MS = 15000;
@@ -180,8 +184,10 @@
   function ageMinutes(p){ var t=p?Date.parse(p.updated):NaN; return isNaN(t)? Infinity : Math.abs(Date.now()-t)/60000; }
   function timeParts(t){ var m=/^(.*?)(\s*(AM|PM))?$/i.exec((t||'').trim()); return { main:(m?m[1]:t)||'', ap:(m&&m[3])?m[3].toUpperCase():'' }; }
 
-  function render(payload){
-    var flights = (payload && Array.isArray(payload.flights)) ? payload.flights : [];
+  function render(payload, age){
+    var old = age>OLD_MINUTES;
+    var flights = (payload && Array.isArray(payload.flights) && age<=DROP_MINUTES) ? payload.flights : [];
+    if(old) flights = flights.filter(function(f){ var m=minsUntil(f.time); return m!==99999 && m>=-LATE_MINUTES; });
     // group by gate
     var byGate = {}; GATES.forEach(function(g){ byGate[g]=[]; });
     flights.forEach(function(f){ if(byGate[f.gate]) byGate[f.gate].push(f); });
@@ -192,7 +198,7 @@
     var nv = document.getElementById('nextVal');
     if(all.length){ var n=all[0]; var city=(n.destCity&&n.destCity!==n.destCode)?n.destCity:n.destCode;
       nv.textContent = n.flightNumber+'  ·  '+city+'  ·  Gate '+n.gate+'  ·  '+n.time; }
-    else { nv.textContent = flights.length? 'See gates below' : 'No bus-gate departures at this time'; }
+    else { nv.textContent = old? 'See airport flight screens' : flights.length? 'See gates below' : 'No bus-gate departures at this time'; }
 
     var main = document.getElementById('gates');
     main.textContent = '';
@@ -209,8 +215,8 @@
       if(!list.length){
         var em = el('div','empty');
         var ic = el('div','ic'); ic.innerHTML='<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0068D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>';
-        var tx = el('div'); var e1=el('span','e1','No flights yet'); e1.appendChild(el('span','dots')); tx.appendChild(e1); tx.appendChild(el('br'));
-        tx.appendChild(el('span','e2','Flights appear about 1 hour before departure'));
+        var tx = el('div'); var e1=el('span','e1', old? 'Waiting for flight updates' : 'No flights yet'); e1.appendChild(el('span','dots')); tx.appendChild(e1); tx.appendChild(el('br'));
+        tx.appendChild(el('span','e2', 'Flights appear about 1 hour before departure'));
         em.appendChild(ic); em.appendChild(tx); card.appendChild(em);
         main.appendChild(card); return;
       }
@@ -227,6 +233,7 @@
       // 5J still lists the flight after its time: don't keep saying "On Time", and don't guess a reason
       var past = -minsUntil(next.time), late = !next.cancelled && past>LATE_MINUTES;
       var status = late && /on.?time/i.test(next.status||'')? 'Check with gate staff' : next.status;
+      if(old && !next.cancelled) status = 'Please confirm your gate';
       if(status) flt.appendChild(el('span','st', status));
       now.appendChild(flt);
 
@@ -260,29 +267,18 @@
     });
   }
 
-  // Shows how trustworthy the data is, judged by its own timestamp and not by whether the file loaded.
+  // Judged by the data's own timestamp, not by whether the file loaded. Calm wording on purpose:
+  // no update times or technical words, but passengers are always told when to check elsewhere.
   function refresh(){
-    var age=ageMinutes(lastGood), hide=age>HIDE_MINUTES, stale=age>STALE_MINUTES;
-    var warn=document.getElementById('warn'), live=document.getElementById('live'), txt=document.getElementById('liveTxt');
-    if(hide){
-      document.getElementById('nextVal').textContent='Not available';
-      document.getElementById('gates').textContent='';
-    } else render(lastGood);
-    warn.textContent = hide? 'Flight information is not available. Please check the airport flight screens.'
-                           : 'Flight updates are delayed. Please check the airport flight screens.';
-    var test=!!(lastGood && lastGood.test);
-    if(test) warn.textContent='TEST DATA. Not real flights.';
-    warn.classList.toggle('on', stale || test);
-    live.classList.toggle('stale', stale);
-    // The time of the last update is shown only when something is wrong, so staff can report it
-    var d = isFinite(age)? manila(Date.parse(lastGood.updated)) : null;
-    txt.textContent = stale? (d? 'Last update '+hm12(d)+' '+ampm(d) : 'Reconnecting…')
-                    : age>FETCHING_MINUTES? 'Fetching new updates…' : 'Live';
+    var age=ageMinutes(lastGood), stale=age>STALE_MINUTES, test=!!(lastGood && lastGood.test);
+    render(lastGood, age);
+    document.getElementById('warnTxt').textContent = test? 'TEST DATA. Not real flights.' : 'Gates may change. Please confirm yours on the airport flight screens.';
+    document.getElementById('warn').classList.toggle('on', test || stale);
+    document.getElementById('liveTxt').textContent = age>FETCHING_MINUTES? 'Fetching new updates…' : 'Live';
   }
-
   function tickClock(){
     var d=manila();
-    document.getElementById('date').textContent = d.toLocaleDateString('en-GB',{weekday:'short',day:'2-digit',month:'short',year:'numeric',timeZone:'UTC'});
+    document.getElementById('date').textContent = d.toLocaleDateString('en-GB',{weekday:'short',day:'2-digit',month:'short',timeZone:'UTC'});
     var c=document.getElementById('clock'); c.textContent=hm12(d);
     c.appendChild(el('span',null,':'+('0'+d.getUTCSeconds()).slice(-2)+' '+ampm(d)));
   }
