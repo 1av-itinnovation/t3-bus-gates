@@ -67,11 +67,12 @@
   .time .tl{ font-size:max(16px,calc(17px*var(--s))); font-weight:600; color:var(--muted); }
   .time .tl.re{ font-weight:700; color:var(--red); }
   .time .tb{ display:flex; align-items:center; gap:8px; font-size:max(17px,calc(17px*var(--s))); font-weight:600; color:var(--muted); }
-  .chip{ padding:.2em .45em; border-radius:6px; font-size:.86em; font-weight:700; background:#E8F2FD; color:var(--blue); }
+  .chip{ padding:.2em .45em; border-radius:6px; font-size:.95em; font-weight:700; background:#E8F2FD; color:var(--blue); }
   .chip.late{ background:#FDE7EA; color:var(--red); }
   .chip.soon{ background:var(--accent); color:var(--ink); }
   .flt.off{ background:#5A6472; }
   .time .tv.off{ text-decoration:line-through; color:var(--muted); }
+  .tv .ap{ display:inline-block; margin-left:.3em; font-size:.45em; font-weight:700; letter-spacing:0; color:var(--muted); }   /* inline-block keeps the strike line off it */
   .empty{ flex:1; min-width:0; border-radius:10px; background:#fff; box-shadow:0 2px 6px rgba(0,0,0,.12); display:flex; align-items:center; gap:24px; padding:0 28px; }  .empty .ic{ width:64px; height:64px; flex-shrink:0; border-radius:50%; background:#E8F2FD; display:flex; align-items:center; justify-content:center; animation:waiting 2.4s ease-in-out infinite; }
   @keyframes waiting{ 0%,100%{ opacity:1; transform:scale(1) } 50%{ opacity:.45; transform:scale(.9) } }
   .empty .e1 .dots::after{ content:''; animation:dots 1.8s steps(4,end) infinite; }
@@ -273,8 +274,8 @@
       var tm = el('div','tile time');
       tm.appendChild(el('span', 'tl'+(next.retimed||next.cancelled?' re':''), next.cancelled?'Cancelled':!next.retimed?'Departure':/delay/i.test(next.status||'')?'Delayed':'New Time'));
       var tp = timeParts(next.time), tb = el('div','tb');
-      tm.appendChild(el('span','tv'+(next.cancelled?' off':''), tp.main));
-      if(tp.ap) tb.appendChild(el('span',null,tp.ap));
+      var tv = el('span','tv'+(next.cancelled?' off':''), tp.main); tm.appendChild(tv);
+      if(tp.ap) tv.appendChild(el('span','ap',tp.ap));
       // countdown comes from the displayed time, so it keeps moving between updates; none once past
       var sm = minsUntil(next.time);
       if(late) tb.appendChild(el('span','chip late','Past departure'));
