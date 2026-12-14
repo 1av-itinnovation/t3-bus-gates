@@ -1,8 +1,46 @@
 {
-    "updated":  "2026-12-14T09:39:58.8883125Z",
+    "updated":  "2026-12-14T09:40:58.2147035Z",
     "station":  "MNL",
     "test":  false,
     "keepPast":  true,
+    "settings":  {
+                     "showPastFlights":  true,
+                     "showTestBanner":  false,
+                     "gates":  [
+                                   "131",
+                                   "132",
+                                   "133A",
+                                   "133B",
+                                   "134A",
+                                   "134B"
+                               ],
+                     "minutes":  {
+                                     "fetching":  4,
+                                     "stale":  10,
+                                     "old":  30,
+                                     "drop":  180,
+                                     "late":  5,
+                                     "gone":  30,
+                                     "soon":  10
+                                 },
+                     "text":  {
+                                  "title":  "Bus Gate Flights",
+                                  "subtitle":  "NAIA Terminal 3 · Departures",
+                                  "live":  "Live",
+                                  "fetching":  "Fetching new updates…",
+                                  "notice":  "Gates may change. Please confirm yours on the airport flight screens.",
+                                  "noFlights":  "No flights yet",
+                                  "noFlightsHint":  "Flights appear about 1 hour before departure",
+                                  "waiting":  "Waiting for flight updates",
+                                  "checkStaff":  "Check with gate staff",
+                                  "confirmGate":  "Please confirm your gate",
+                                  "footer1":  "Only passengers on these flights should proceed to the bus gates.",
+                                  "footer2":  "Your gate number will be shown *1 hour before* your flight departs."
+                              },
+                     "cityNames":  {
+
+                                   }
+                 },
     "flights":  [
                     {
                         "flightNumber":  "5J 506",
