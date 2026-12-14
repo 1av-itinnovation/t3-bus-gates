@@ -168,6 +168,7 @@
     text: {
       title:'Bus Gate Flights', subtitle:'NAIA Terminal 3 · Departures', live:'Live', fetching:'Fetching new updates…',
       notice:'Gates may change. Please confirm yours on the airport flight screens.',
+      testNotice:'Ongoing development. Showing test flight data from 5J.',
       noFlights:'No flights yet', noFlightsHint:'Flights appear about 1 hour before departure', waiting:'Waiting for flight updates',
       checkStaff:'Check with gate staff', confirmGate:'Please confirm your gate',
       footer1:'Only passengers on these flights should proceed to the bus gates.',
@@ -179,7 +180,7 @@
   var RELOAD_MINUTES = 10;      // reload the page after this long without a successful load
   var LOAD_TIMEOUT_MS = 15000;
   var STORE_KEY = 't3-bus-gates-last-good';
-  var lastGood = null, lastLoadOk = Date.now(), loadFailed = false, startedDay = manila().getUTCDate();
+  var lastGood = null, lastLoadOk = Date.now(), loadFailed = false, pageSeen = null, pageChanged = false, startedDay = manila().getUTCDate();
 
   // ---- helpers (all output via textContent / DOM; never innerHTML from data) ----
   function el(tag, cls, txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
@@ -302,7 +303,7 @@
     applySettings(lastGood);
     var age=ageMinutes(lastGood), stale=age>MIN.stale, test=!!(lastGood && lastGood.test);
     render(lastGood, age);
-    document.getElementById('warnTxt').textContent = test? 'TEST DATA. Not real flights.' : TEXT.notice;
+    document.getElementById('warnTxt').textContent = test? TEXT.testNotice : TEXT.notice;
     document.getElementById('warn').classList.toggle('on', test || stale);
     document.getElementById('liveTxt').textContent = age>MIN.fetching? TEXT.fetching : TEXT.live;
   }
@@ -331,18 +332,19 @@
         var p=JSON.parse(s);
         if(!p || !Array.isArray(p.flights)) throw new Error('bad data');
         lastGood=p; lastLoadOk=Date.now(); loadFailed=false;
+        if(pageSeen===null) pageSeen=p.page||''; else if((p.page||'')!==pageSeen) pageChanged=true;   // a new design is out
         try{ localStorage.setItem(STORE_KEY, s); }catch(e){}
       })
       .catch(function(){ loadFailed=true; })
       .then(function(){ refresh(); maybeReload(); });
   }
 
-  // Reload after a long outage, and daily from 3 AM. Only when the page itself can be fetched:
+  // Reload after a long outage, when a new design is out, and daily from 3 AM. Only when the page itself can be fetched:
   // reloading while offline would leave the TV on a browser error page with nothing to recover it.
   function maybeReload(){
     var n=manila(), outage=Date.now()-lastLoadOk > RELOAD_MINUTES*60000;
     var daily=n.getUTCDate()!==startedDay && n.getUTCHours()>=3;
-    if(!outage && !daily) return;
+    if(!outage && !daily && !pageChanged) return;
     get(location.href.split('#')[0]).then(function(){ location.reload(); }).catch(function(){});
   }
 
