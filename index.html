@@ -52,19 +52,19 @@
   .tile > *{ white-space:nowrap; line-height:1.15; }
   .flt .city, .flt .st{ line-height:1.4; }   /* these clip long text, so leave room for letters like g and y */
   .badge{ width:256px; flex-shrink:0; }
-  .badge .k{ font-size:max(16px,calc(16px*var(--s))); font-weight:700; letter-spacing:.1em; color:var(--muted); }
-  .badge .no{ font-size:calc(48px*var(--s)); font-weight:700; color:var(--blue); }
+  .badge .k{ font-size:max(16px,calc(16px*var(--s))); font-weight:700; letter-spacing:.06em; color:var(--muted); }
+  /* Gate number, flight number and time: one rule, so they always match */
+  .no, .fno, .tv{ font-size:calc(45px*var(--s)); font-weight:800; letter-spacing:-.01em; }
+  .badge .no{ color:var(--blue); }
 
   .now{ flex:1; min-width:0; display:grid; grid-template-columns:minmax(0,1fr) 256px; gap:14px; }
   .flt{ background:var(--blue); color:#fff; }
-  .flt .city{ font-size:calc(29px*var(--s)); font-weight:700; overflow:hidden; text-overflow:ellipsis; }
-  .flt .fno{ font-size:calc(48px*var(--s)); font-weight:700; }
-  .flt .st{ font-size:calc(22px*var(--s)); font-weight:700; color:var(--accent); overflow:hidden; text-overflow:ellipsis; }
-  .time .tl{ font-size:max(17px,calc(18px*var(--s))); font-weight:600; color:var(--muted); }
+  .flt .city{ font-size:calc(26px*var(--s)); font-weight:700; overflow:hidden; text-overflow:ellipsis; }
+  .flt .st{ font-size:calc(21px*var(--s)); font-weight:700; color:var(--accent); overflow:hidden; text-overflow:ellipsis; }
+  .time .tl{ font-size:max(16px,calc(17px*var(--s))); font-weight:600; color:var(--muted); }
   .time .tl.re{ font-weight:700; color:var(--red); }
-  .time .tv{ font-size:calc(48px*var(--s)); font-weight:700; }
-  .time .tb{ display:flex; align-items:center; gap:12px; font-size:max(18px,calc(20px*var(--s))); font-weight:600; color:var(--muted); }
-  .chip{ padding:.2em .55em; border-radius:6px; font-size:.82em; font-weight:700; background:#E8F2FD; color:var(--blue); }
+  .time .tb{ display:flex; align-items:center; gap:8px; font-size:max(17px,calc(17px*var(--s))); font-weight:600; color:var(--muted); }
+  .chip{ padding:.2em .45em; border-radius:6px; font-size:.86em; font-weight:700; background:#E8F2FD; color:var(--blue); }
   .chip.late{ background:#FDE7EA; color:var(--red); }
   .chip.soon{ background:var(--accent); color:var(--ink); }
   .flt.off{ background:#5A6472; }
@@ -73,7 +73,7 @@
   @keyframes waiting{ 0%,100%{ opacity:1; transform:scale(1) } 50%{ opacity:.45; transform:scale(.9) } }
   .empty .e1 .dots::after{ content:''; animation:dots 1.8s steps(4,end) infinite; }
   @keyframes dots{ 0%{content:''} 25%{content:'.'} 50%{content:'..'} 75%{content:'...'} 100%{content:''} }
-  .empty .e1{ font-size:28px; font-weight:700; } .empty .e2{ font-size:22px; font-weight:600; color:var(--muted); }
+  .empty .e1{ font-size:26px; font-weight:700; } .empty .e2{ font-size:21px; font-weight:600; color:var(--muted); }
 
   footer{ flex-shrink:0; padding:20px 48px; background:var(--blue); color:#fff; display:flex; flex-direction:column; gap:10px; }
   .n1{ display:flex; align-items:center; gap:12px; font-size:24px; font-weight:600; }
@@ -273,7 +273,7 @@
   }
 
   // Size the text to its tile. Each row first scales to its height, then any text too wide for its tile shrinks.
-  // Gate numbers, flight numbers and times shrink together so they match down the board; city and status on their own.
+  // Gate numbers, flight numbers and times shrink together so they always match; city and status on their own.
   function fitText(){
     var main=document.getElementById('gates'), each=function(sel,fn){ Array.prototype.forEach.call(main.querySelectorAll(sel), fn); };
     each('.gate', function(c){
@@ -282,10 +282,10 @@
     });
     function ratio(e){ var w=e.scrollWidth; return w>e.clientWidth? e.clientWidth/w*.985 : 1; }
     function shrink(e,r){ if(r<1) e.style.fontSize=(parseFloat(getComputedStyle(e).fontSize)*r).toFixed(1)+'px'; }
-    ['.no','.fno','.tv'].forEach(function(sel){
+    ['.no,.fno,.tv','.tb'].forEach(function(sel){
       var r=1; each(sel, function(e){ r=Math.min(r, ratio(e)); }); each(sel, function(e){ shrink(e,r); });
     });
-    each('.city,.st,.tl,.tb', function(e){   // a few passes, as small text does not shrink exactly evenly
+    each('.city,.st,.tl', function(e){   // a few passes, as small text does not shrink exactly evenly
       for(var i=0, r; i<4 && (r=ratio(e))<1 && parseFloat(getComputedStyle(e).fontSize)>16; i++) shrink(e, r);
     });
   }
