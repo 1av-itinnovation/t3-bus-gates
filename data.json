@@ -1,0 +1,29 @@
+{
+    "updated":  "2026-12-14T08:00:58.5096008Z",
+    "station":  "MNL",
+    "test":  true,
+    "flights":  [
+                    {
+                        "flightNumber":  "5J 506",
+                        "destCode":  "TUG",
+                        "destCity":  "Tuguegarao",
+                        "gate":  "134A",
+                        "time":  "10:25 AM",
+                        "departsIn":  "29 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 385",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
+                        "gate":  "132",
+                        "time":  "10:35 AM",
+                        "departsIn":  "39 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    }
+                ]
+}

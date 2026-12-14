@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAIA T3 Bus Gate Flights</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --yellow:#F6DF45; --blue:#0068D0; --blue-d:#004FA0; --accent:#FBE122; --red:#D0021B; --ink:#333; --muted:#555; }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; height:100%; background:#000; font-family:'Open Sans',system-ui,sans-serif; font-variant-numeric:tabular-nums; overflow:hidden; }
+  #wrap{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; }
+  /* Designed at 1080x1920 (portrait) and scaled to fit any screen */
+  #stage{ width:1080px; height:1920px; transform-origin:center center; background:var(--yellow); color:var(--ink); display:flex; flex-direction:column; }
+
+  header{ flex-shrink:0; }
+  .topbar{ padding:24px 48px 8px; background:#fff; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+  .brand{ display:flex; align-items:center; gap:24px; }
+  .logo{ height:76px; width:auto; display:block; }
+  .logo-txt{ font-size:40px; font-weight:800; color:var(--blue); letter-spacing:-.5px; }
+  .divider{ width:2px; height:72px; background:#E3E3E3; }
+  h1{ margin:0; font-size:48px; line-height:1.1; font-weight:700; }
+  .sub{ font-size:22px; font-weight:600; color:var(--muted); }
+  .clockbox{ display:flex; flex-direction:column; align-items:flex-end; gap:2px; }
+  .date{ font-size:20px; font-weight:600; color:var(--muted); }
+  .clock{ font-size:60px; font-weight:700; line-height:1; }
+  .clock span{ font-size:26px; font-weight:600; color:var(--muted); }
+  .live{ display:flex; align-items:center; gap:8px; font-size:18px; font-weight:700; color:var(--blue); }
+  .dot{ width:10px; height:10px; border-radius:50%; background:var(--blue); animation:pulse 1.6s ease-in-out infinite; }
+  @keyframes pulse{ 0%,100%{ transform:scale(1); opacity:1 } 50%{ transform:scale(.55); opacity:.45 } }
+  .live.stale .dot{ background:#C00; } .live.stale{ color:#C00; }
+  .wave{ display:block; }
+
+  .warn{ display:none; flex-shrink:0; margin:16px 48px 0; padding:14px 24px; border-radius:10px; background:var(--red); color:#fff; font-size:26px; font-weight:700; text-align:center; }
+  .warn.on{ display:block; }
+  .nextbar{ flex-shrink:0; padding:16px 48px 0; }
+  .nextbar .inner{ height:66px; background:var(--blue); color:#fff; border-radius:10px; padding:0 24px; display:flex; align-items:center; justify-content:space-between; gap:16px; box-shadow:0 2px 6px rgba(0,0,0,.12); }
+  .nextbar .lbl{ font-size:20px; font-weight:700; letter-spacing:.04em; color:var(--accent); }
+  .nextbar .val{ font-size:26px; font-weight:700; }
+
+  main{ flex:1; min-height:0; padding:16px 48px; display:flex; flex-direction:column; gap:16px; }
+  .gate{ flex:1; min-height:0; background:#fff; border-radius:10px; overflow:hidden; display:flex; box-shadow:0 2px 6px rgba(0,0,0,.14); }
+  .gate.none{ flex:.62; }        /* gates with flights get the extra height */
+  .gate .badge{ width:210px; flex-shrink:0; padding:16px 20px; border-right:6px solid var(--accent); display:flex; flex-direction:column; justify-content:center; gap:4px; }
+  .badge .k{ font-size:16px; font-weight:700; letter-spacing:.12em; color:var(--muted); }
+  .badge .no{ font-size:58px; font-weight:700; line-height:1; color:var(--blue); }
+  .badge .cnt{ font-size:20px; font-weight:600; color:var(--muted); }
+
+  .body{ flex:1; min-width:0; display:grid; grid-template-columns:minmax(0,1fr) 226px 232px; }
+  .body.two{ grid-template-columns:minmax(0,1fr) 300px; }
+  .flt{ background:var(--blue); color:#fff; padding:16px 20px; display:flex; flex-direction:column; justify-content:center; }
+  .flt .city{ font-size:40px; font-weight:800; line-height:1.08; overflow-wrap:anywhere; }
+  .flt .fno{ margin-top:6px; font-size:30px; font-weight:700; line-height:1.15; }
+  .flt .fno span{ font-weight:600; opacity:.85; }
+  .body.two .flt .city{ font-size:48px; }
+  .body.two .flt .fno{ font-size:36px; }
+  .flt .st{ margin-top:6px; font-size:22px; font-weight:700; color:var(--accent); }
+  .time{ padding:16px 20px; display:flex; flex-direction:column; justify-content:center; gap:2px; }
+  .time .tl{ font-size:20px; font-weight:600; color:var(--muted); }
+  .time .tl.re{ font-weight:700; color:var(--red); }
+  .time .tv{ font-size:52px; font-weight:700; line-height:1.05; white-space:nowrap; }
+  .time .tv span{ font-size:22px; font-weight:600; color:var(--muted); }
+  .chip{ align-self:flex-start; margin-top:8px; padding:6px 10px; border-radius:6px; font-size:19px; font-weight:700; white-space:nowrap; background:#E8F2FD; color:var(--blue); }
+  .chip.soon{ background:var(--accent); color:var(--ink); }
+  .flt.off{ background:#5A6472; }
+  .time .tv.off{ text-decoration:line-through; color:var(--muted); }
+  .time .tv.off span{ display:inline-block; }   /* keeps the strike line off the AM/PM */
+  .later{ min-width:0; padding:8px 20px; border-left:1px solid #E6E6E6; display:flex; flex-direction:column; justify-content:center; }
+  .later .k{ font-size:16px; font-weight:700; letter-spacing:.12em; color:var(--muted); padding-bottom:4px; }
+  .later .row{ display:flex; flex-direction:column; padding:6px 0; border-top:1px solid #EFEFEF; }
+  .later .r1{ display:flex; align-items:baseline; justify-content:space-between; gap:8px; }
+  .later .lc{ font-size:22px; font-weight:600; color:var(--muted); white-space:nowrap; }
+  .later .lt{ font-size:28px; font-weight:700; white-space:nowrap; }
+  .later .lt span{ font-size:16px; font-weight:600; color:var(--muted); }
+  .later .lt.off{ font-size:20px; color:var(--red); }
+  .later .lcity{ font-size:23px; font-weight:700; color:var(--blue); line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .nolater{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; text-align:center; height:100%; }
+  .nolater .ck{ width:44px; height:44px; border-radius:50%; background:#F1F6F2; display:flex; align-items:center; justify-content:center; }
+  .nolater .t1{ font-size:20px; font-weight:700; } .nolater .t2{ font-size:15px; font-weight:600; color:var(--muted); }
+  .empty{ flex:1; display:flex; align-items:center; gap:24px; padding:16px 32px; }
+  .empty .ic{ width:64px; height:64px; flex-shrink:0; border-radius:50%; background:#E8F2FD; display:flex; align-items:center; justify-content:center; animation:waiting 2.4s ease-in-out infinite; }
+  @keyframes waiting{ 0%,100%{ opacity:1; transform:scale(1) } 50%{ opacity:.45; transform:scale(.9) } }
+  .empty .e1 .dots::after{ content:''; animation:dots 1.8s steps(4,end) infinite; }
+  @keyframes dots{ 0%{content:''} 25%{content:'.'} 50%{content:'..'} 75%{content:'...'} 100%{content:''} }
+  .empty .e1{ font-size:30px; font-weight:700; } .empty .e2{ font-size:22px; font-weight:600; color:var(--muted); }
+
+  footer{ flex-shrink:0; padding:20px 48px; background:var(--blue); color:#fff; display:flex; flex-direction:column; gap:10px; }
+  .n1{ display:flex; align-items:center; gap:12px; font-size:24px; font-weight:600; }
+  .n2{ display:flex; align-items:center; gap:12px; font-size:22px; font-weight:600; }
+  .n2 .hl{ color:var(--accent); font-weight:800; }
+  .legend{ display:flex; align-items:center; justify-content:space-between; gap:24px; font-size:20px; font-weight:600; }
+  .legend .l{ display:flex; align-items:center; gap:28px; }
+  .legend .l span{ display:inline-flex; align-items:center; gap:10px; }
+  .tag{ padding:2px 10px; border-radius:4px; font-weight:700; }
+  .tag.y{ background:var(--accent); color:var(--ink); } .tag.w{ background:#fff; color:var(--red); }
+  .legend .r{ font-size:18px; color:#CFE3FA; }
+</style>
+</head>
+<body>
+<div id="wrap"><div id="stage">
+  <header>
+    <div class="topbar">
+      <div class="brand">
+        <img class="logo" src="assets/cebu-pacific-logo.png" alt="Cebu Pacific"
+             onerror="this.style.display='none';document.getElementById('logoTxt').style.display='block'">
+        <div class="logo-txt" id="logoTxt" style="display:none">Cebu Pacific</div>
+        <div class="divider"></div>
+        <div>
+          <h1>Bus Gate Flights</h1>
+          <div class="sub">NAIA Terminal 3 &middot; Departures</div>
+        </div>
+      </div>
+      <div class="clockbox">
+        <div class="date" id="date"></div>
+        <div class="clock" id="clock"></div>
+        <div class="live" id="live"><span class="dot"></span><span id="liveTxt">Live</span></div>
+      </div>
+    </div>
+    <svg class="wave" width="1080" height="34" viewBox="0 0 1080 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1080V8C840 34 620 30 430 20C260 11 120 10 0 26Z" fill="#fff"></path></svg>
+  </header>
+
+  <div class="warn" id="warn" role="alert"></div>
+
+  <section class="nextbar"><div class="inner">
+    <span class="lbl">NEXT DEPARTURE</span>
+    <span class="val" id="nextVal">&mdash;</span>
+  </div></section>
+
+  <main id="gates"></main>
+
+  <footer>
+    <div class="n1">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FBE122" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01"></path><path d="M11 12h1v4h1"></path></svg>
+      <span>Only passengers on these flights should proceed to the bus gates.</span>
+    </div>
+    <div class="n2">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+      <span>Your gate number will be shown <span class="hl">&nbsp;1 hour before&nbsp;</span> your flight departs.</span>
+    </div>
+    <div class="legend">
+      <div class="l">
+        <span><span class="tag y">3 min</span>Departs soon</span>
+        <span><span class="tag w">New time</span>Retimed flight</span>
+      </div>
+      <div class="r">All timings in local time</div>
+    </div>
+  </footer>
+</div></div>
+
+<script>
+(function(){
+  "use strict";
+  var GATES = ['131','132','133A','133B','134A','134B'];
+  var DATA_URL = 'data.json';
+  // GitHub gets unchanged data only every 5 min and then needs time to publish, so allow longer there
+  var IS_LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  var STALE_MINUTES = IS_LOCAL? 3 : 10;        // older than this: show the "may be delayed" banner
+  var HIDE_MINUTES = 30;        // older than this: hide flights, they can no longer be trusted
+  var RELOAD_MINUTES = 10;      // reload the page after this long without a successful load
+  var LOAD_TIMEOUT_MS = 15000;
+  var STORE_KEY = 't3-bus-gates-last-good';
+  var lastGood = null, lastLoadOk = Date.now(), loadFailed = false, startedDay = manila().getUTCDate();
+
+  // ---- helpers (all output via textContent / DOM; never innerHTML from data) ----
+  function el(tag, cls, txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
+  function toMin(t){ var m=/^(\d{1,2}):(\d{2})\s*(AM|PM)?/i.exec(t||''); if(!m) return 99999; var h=+m[1]; if(m[3]){ h%=12; if(/PM/i.test(m[3])) h+=12; } return h*60+(+m[2]); }
+  // Manila wall-clock time whatever timezone the TV is set to: read it with the getUTC* methods.
+  function manila(ms){ return new Date((ms==null?Date.now():ms) + 8*3600000); }
+  function hm12(d){ return (d.getUTCHours()%12||12)+':'+('0'+d.getUTCMinutes()).slice(-2); }
+  function ampm(d){ return d.getUTCHours()<12?'AM':'PM'; }
+  // Minutes from now until a "10:25 AM" time, taking the nearest day so midnight works. Negative = past.
+  function minsUntil(t){
+    var m=toMin(t); if(m===99999) return 99999;
+    var n=manila(), diff=m-(n.getUTCHours()*60+n.getUTCMinutes());
+    if(diff<-720) diff+=1440; else if(diff>720) diff-=1440;
+    return diff;
+  }
+  // Cancelled flights go last so they never hide a gate's next real departure
+  function byTime(a,b){ return (a.cancelled?1:0)-(b.cancelled?1:0) || minsUntil(a.time)-minsUntil(b.time); }
+  function duration(m){ var h=Math.floor(m/60), r=m%60; return (h? h+' hr'+(r?' ':'') : '')+((r||!h)? r+' min' : ''); }
+  function ageMinutes(p){ var t=p?Date.parse(p.updated):NaN; return isNaN(t)? Infinity : Math.abs(Date.now()-t)/60000; }
+  function timeParts(t){ var m=/^(.*?)(\s*(AM|PM))?$/i.exec((t||'').trim()); return { main:(m?m[1]:t)||'', ap:(m&&m[3])?m[3].toUpperCase():'' }; }
+
+  function render(payload){
+    var flights = (payload && Array.isArray(payload.flights)) ? payload.flights : [];
+    // group by gate
+    var byGate = {}; GATES.forEach(function(g){ byGate[g]=[]; });
+    flights.forEach(function(f){ if(byGate[f.gate]) byGate[f.gate].push(f); });
+    GATES.forEach(function(g){ byGate[g].sort(byTime); });
+
+    // next departure across all our gates
+    var all = flights.filter(function(f){ var m=minsUntil(f.time); return byGate[f.gate] && !f.cancelled && m>=0 && m!==99999; }).sort(byTime);
+    var nv = document.getElementById('nextVal');
+    if(all.length){ var n=all[0]; var city=(n.destCity&&n.destCity!==n.destCode)?n.destCity:n.destCode;
+      nv.textContent = n.flightNumber+'  ·  '+city+'  ·  Gate '+n.gate+'  ·  '+n.time; }
+    else { nv.textContent = flights.length? 'See gates below' : 'No bus-gate departures at this time'; }
+
+    var main = document.getElementById('gates');
+    main.textContent = '';
+    GATES.forEach(function(g){
+      var list = byGate[g];
+      var card = el('div','gate'+(list.length?'':' none'));
+      // badge
+      var badge = el('div','badge');
+      badge.appendChild(el('span','k','BUS GATE'));
+      badge.appendChild(el('span','no', g));
+      badge.appendChild(el('span','cnt', list.length? (list.length+' flight'+(list.length>1?'s':'')) : 'Waiting'));
+      card.appendChild(badge);
+
+      if(!list.length){
+        var em = el('div','empty');
+        var ic = el('div','ic'); ic.innerHTML='<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0068D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>';
+        var tx = el('div'); var e1=el('span','e1','No flights yet'); e1.appendChild(el('span','dots')); tx.appendChild(e1); tx.appendChild(el('br'));
+        tx.appendChild(el('span','e2','Flights appear about 1 hour before departure'));
+        em.appendChild(ic); em.appendChild(tx); card.appendChild(em);
+        main.appendChild(card); return;
+      }
+
+      var next = list[0], later = list.slice(1);
+      var body = el('div','body'+(later.length?'':' two'));
+
+      // flight panel
+      var flt = el('div','flt'+(next.cancelled?' off':''));
+      flt.appendChild(el('span','city', next.destCity||next.destCode));
+      var fno = el('span','fno', next.flightNumber);
+      if(next.destCity && next.destCity!==next.destCode) fno.appendChild(el('span',null,' · '+next.destCode));
+      flt.appendChild(fno);
+      if(next.status) flt.appendChild(el('span','st', next.status));
+      body.appendChild(flt);
+
+      // time panel
+      var tm = el('div','time');
+      tm.appendChild(el('span', 'tl'+(next.retimed||next.cancelled?' re':''), next.cancelled?'Cancelled':next.retimed?'New Time':'Departure Time'));
+      var tp = timeParts(next.time);
+      var tv = el('span','tv'+(next.cancelled?' off':''), tp.main+' '); if(tp.ap){ var ap=el('span',null,tp.ap); tv.appendChild(ap); }
+      tm.appendChild(tv);
+      // countdown comes from the displayed time, so it keeps moving between updates; none once past
+      var sm = minsUntil(next.time);
+      if(!next.cancelled && sm>=0 && sm!==99999) tm.appendChild(el('span','chip'+(sm<=10?' soon':''), sm? 'Departs in '+duration(sm) : 'Departing now'));
+      body.appendChild(tm);
+
+      // later flights only when there actually are any — no "last flight" claim
+      if(later.length){
+        var lt = el('div','later');
+        lt.appendChild(el('span','k',(later.some(function(f){ return f.cancelled; })?'OTHER FLIGHTS':'LATER')+(later.length>2?' · +'+(later.length-2)+' MORE':'')));   // only 2 rows fit
+        later.slice(0,2).forEach(function(f){
+          var row=el('div','row'), r1=el('div','r1');
+          r1.appendChild(el('span','lc', f.flightNumber));
+          var p=timeParts(f.time); var ltv=el('span','lt'+(f.cancelled?' off':''), f.cancelled?'Cancelled':p.main+' '); if(p.ap && !f.cancelled) ltv.appendChild(el('span',null,p.ap));
+          r1.appendChild(ltv); row.appendChild(r1);
+          row.appendChild(el('span','lcity', f.destCity||f.destCode));
+          lt.appendChild(row);
+        });
+        body.appendChild(lt);
+      }
+      card.appendChild(body);
+      main.appendChild(card);
+    });
+  }
+
+  // Shows how trustworthy the data is, judged by its own timestamp and not by whether the file loaded.
+  function refresh(){
+    var age=ageMinutes(lastGood), hide=age>HIDE_MINUTES, stale=age>STALE_MINUTES;
+    var warn=document.getElementById('warn'), live=document.getElementById('live'), txt=document.getElementById('liveTxt');
+    if(hide){
+      document.getElementById('nextVal').textContent='Not available';
+      document.getElementById('gates').textContent='';
+    } else render(lastGood);
+    warn.textContent = hide? 'Flight information is not available. Please check the airport flight screens.'
+                           : 'Data may be delayed. Please check the airport flight screens.';
+    var test=!!(lastGood && lastGood.test);
+    if(test) warn.textContent='TEST DATA. Not real flights.';
+    warn.classList.toggle('on', stale || test);
+    live.classList.toggle('stale', stale || loadFailed);
+    var d = lastGood && isFinite(age) ? manila(Date.parse(lastGood.updated)) : null;
+    var at = d? 'Updated '+hm12(d)+' '+ampm(d) : 'No data';
+    txt.textContent = (loadFailed? 'Reconnecting… · ' : stale? 'Delayed · ' : 'Live · ')+at;
+  }
+
+  function tickClock(){
+    var d=manila();
+    document.getElementById('date').textContent = d.toLocaleDateString('en-GB',{weekday:'short',day:'2-digit',month:'short',year:'numeric',timeZone:'UTC'});
+    var c=document.getElementById('clock'); c.textContent=hm12(d);
+    c.appendChild(el('span',null,':'+('0'+d.getUTCSeconds()).slice(-2)+' '+ampm(d)));
+  }
+  function fit(){
+    var s=document.getElementById('stage');
+    var k=Math.min(window.innerWidth/1080, window.innerHeight/1920);
+    s.style.transform='scale('+k+')';
+  }
+
+  function get(url){
+    var ctl=new AbortController(), timer=setTimeout(function(){ ctl.abort(); }, LOAD_TIMEOUT_MS);
+    return fetch(url, {cache:'no-store', signal:ctl.signal})
+      .then(function(r){ if(!r.ok) throw new Error('http '+r.status); return r.text(); })
+      .finally(function(){ clearTimeout(timer); });
+  }
+
+  function load(){
+    get(DATA_URL+'?t='+Date.now())
+      .then(function(s){
+        var p=JSON.parse(s);
+        if(!p || !Array.isArray(p.flights)) throw new Error('bad data');
+        lastGood=p; lastLoadOk=Date.now(); loadFailed=false;
+        try{ localStorage.setItem(STORE_KEY, s); }catch(e){}
+      })
+      .catch(function(){ loadFailed=true; })
+      .then(function(){ refresh(); maybeReload(); });
+  }
+
+  // Reload after a long outage, and daily from 3 AM. Only when the page itself can be fetched:
+  // reloading while offline would leave the TV on a browser error page with nothing to recover it.
+  function maybeReload(){
+    var n=manila(), outage=Date.now()-lastLoadOk > RELOAD_MINUTES*60000;
+    var daily=n.getUTCDate()!==startedDay && n.getUTCHours()>=3;
+    if(!outage && !daily) return;
+    get(location.href.split('#')[0]).then(function(){ location.reload(); }).catch(function(){});
+  }
+
+  // Keep showing the last good data across a reload; its age still decides whether it is shown.
+  try{ var saved=JSON.parse(localStorage.getItem(STORE_KEY)); if(saved && Array.isArray(saved.flights)) lastGood=saved; }catch(e){}
+
+  window.addEventListener('resize', fit);
+  fit(); tickClock(); load();
+  setInterval(tickClock, 1000);
+  setInterval(load, 30000);})();
+</script>
+</body>
+</html>
