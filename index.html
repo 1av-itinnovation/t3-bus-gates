@@ -34,7 +34,7 @@
   .live{ display:flex; align-items:center; gap:8px; font-size:20px; font-weight:700; color:var(--blue); }
   .dot{ width:10px; height:10px; border-radius:50%; background:var(--blue); animation:pulse 1.6s ease-in-out infinite; }
   @keyframes pulse{ 0%,100%{ transform:scale(1); opacity:1 } 50%{ transform:scale(.55); opacity:.45 } }
-  .wave{ display:block; }
+  .wave{ display:block; margin-top:-2px; } /* overlap the white bar so no yellow hairline shows when scaled */
 
   .warn{ display:none; flex-shrink:0; margin:16px 48px 0; padding:14px 28px; border-radius:10px; background:#fff; color:var(--ink); font-size:24px; font-weight:600; align-items:center; gap:16px; box-shadow:0 2px 6px rgba(0,0,0,.12); }
   .warn.on{ display:flex; } .warn svg{ flex-shrink:0; }
