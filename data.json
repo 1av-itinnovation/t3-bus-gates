@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T11:26:54.4095917Z",
+    "updated":  "2026-12-16T11:27:58.2101115Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -49,16 +49,6 @@
                               }
                  },
     "flights":  [
-                    {
-                        "flightNumber":  "5J 981",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "134A",
-                        "time":  "7:25 PM",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
                     {
                         "flightNumber":  "5J 2715",
                         "destCode":  "TAG",
