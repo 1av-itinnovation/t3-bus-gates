@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T08:28:55.1249790Z",
+    "updated":  "2026-12-16T08:30:01.6007729Z",
     "test":  false,
     "keepPast":  false,
     "page":  "ADA57EE6CCBC",
@@ -86,7 +86,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "134B",
                         "time":  "4:30 PM",
-                        "status":  "Proceed to Gate",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
