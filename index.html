@@ -322,7 +322,7 @@
     PHOTO_VER = payload && /^[A-F0-9]{1,12}$/.test(payload.photosVer||'')? payload.photosVer : '';   // new photos skip the screen's cache
     var wasOld = shownOld; shownOld = old;   // no take-offs around old data (an outage is not a departure)
     var flights = (payload && Array.isArray(payload.flights) && age<=MIN.drop) ? payload.flights : [];
-    flights = flights.filter(function(f){ return minsUntil(f.time) >= -(old? MIN.late : payload.keepPast? Infinity : MIN.gone); });
+    if(old) flights = flights.filter(function(f){ return minsUntil(f.time) >= -MIN.late; });   // live data: a flight leaves only when 5J says departed (or stops listing it); old data: drop 5 min past its time
     // group by gate
     var byGate = {}; GATES.forEach(function(g){ byGate[g]=[]; });
     flights.forEach(function(f){ if(byGate[f.gate]) byGate[f.gate].push(f); });
@@ -349,7 +349,7 @@
       card.appendChild(badge);
 
       // the flight shown here left the list (departed or dropped by 5J, not moved): take-off once
-      var cur = list.length? (list.filter(function(f){ return !f.cancelled && minsUntil(f.time)>=-MIN.late; })[0] || list[0]) : null;
+      var cur = list.length? (list.filter(function(f){ return !f.cancelled; })[0] || list[0]) : null;
       var pv = shown[g], curK = cur? fkey(cur) : '';
       if(pv && pv.k!==curK && !old && !wasOld && !flights.some(function(f){ return fkey(f)===pv.k; })) leaves[g]={at:Date.now(), fno:pv.fno, city:pv.city, code:pv.code, time:pv.time};
       shown[g] = cur? {k:curK, fno:cur.flightNumber, city:cur.destCity||cur.destCode, code:cur.destCode, time:cur.time} : null;
@@ -359,7 +359,7 @@
       if(!list.length){
         var em = el('div','empty');
         var ic = el('div','ic'); ic.innerHTML='<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0068D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>';
-        var gone = old? null : flights.filter(function(f){ return byGate[f.gate] && movedFrom(f).indexOf(g)>=0 && !f.cancelled && minsUntil(f.time)>=-MIN.late; }).sort(byTime)[0];
+        var gone = old? null : flights.filter(function(f){ return byGate[f.gate] && movedFrom(f).indexOf(g)>=0 && !f.cancelled; }).sort(byTime)[0];
         var tx = el('div'), e1=el('span','e1', gone? gone.flightNumber+' moved to Gate '+gone.gate : old? TEXT.waiting : TEXT.noFlights);
         if(gone && changes[fkey(gone)] && Date.now()-changes[fkey(gone)].at < GLOW_MS){ card.className+=' chg'; card.style.setProperty('--d', -(Date.now()-changes[fkey(gone)].at)+'ms'); }
         if(gone){ em.className+=' moved'; ic.innerHTML='<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D0021B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"></path><path d="M13 6l6 6-6 6"></path></svg>'; }
@@ -371,7 +371,7 @@
       }
 
       // one flight per gate: the next to leave
-      var next = list.filter(function(f){ return !f.cancelled && minsUntil(f.time)>=-MIN.late; })[0] || list[0];
+      var next = list.filter(function(f){ return !f.cancelled; })[0] || list[0];   // earliest flight 5J still lists
       var ch = !old && changes[fkey(next)], since = ch? Date.now()-ch.at : Infinity;
       if(since < GLOW_MS){ card.className += ch.kind==='new'? ' new chg' : ' chg'; card.style.setProperty('--d', -since+'ms'); }
       if(since < GLOW_MS && ch.kind==='new' && !(lsince < LEAVE_MS)){ var fly=el('div','fly'), pln=el('div','pln'); pln.appendChild(el('div','tr')); fly.appendChild(pln); var pl=el('div'); pl.innerHTML='<svg width="60" height="60" viewBox="0 0 24 24"><g transform="rotate(90 12 12)"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"></path></g></svg>'; pln.appendChild(pl.firstChild); card.appendChild(fly); }   // static icon, no data
