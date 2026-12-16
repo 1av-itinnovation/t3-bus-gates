@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T09:35:54.7486419Z",
+    "updated":  "2026-12-16T09:37:00.9283679Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E993ABC54DC5",
@@ -45,9 +45,9 @@
                         "destCode":  "TAG",
                         "destCity":  "Bohol",
                         "gate":  "132",
-                        "time":  "6:07 PM",
+                        "time":  "6:05 PM",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
