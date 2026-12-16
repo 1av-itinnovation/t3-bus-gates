@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T09:37:54.5639661Z",
+    "updated":  "2026-12-16T09:39:00.3149732Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E993ABC54DC5",
@@ -88,6 +88,16 @@
                         "time":  "6:10 PM",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 477",
+                        "destCode":  "BCD",
+                        "destCity":  "Bacolod",
+                        "gate":  "134B",
+                        "time":  "6:35 PM",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     }
                 ]
