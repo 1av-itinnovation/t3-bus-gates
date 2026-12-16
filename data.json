@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T23:04:54.7841323Z",
+    "updated":  "2026-12-16T23:06:02.4548153Z",
     "test":  false,
     "keepPast":  false,
     "page":  "B2ECF8CDCB6D",
@@ -50,7 +50,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "132",
                         "time":  "7:35 AM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "30 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "7:20 AM",
-                        "departsIn":  "17 mins",
+                        "departsIn":  "15 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +72,8 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "7:50 AM",
-                        "departsIn":  "47 mins",
-                        "status":  "On Time",
+                        "departsIn":  "45 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +83,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "7:10 AM",
-                        "departsIn":  "7 mins",
+                        "departsIn":  "5 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134B",
                         "time":  "7:59 AM",
-                        "departsIn":  "56 mins",
+                        "departsIn":  "54 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
