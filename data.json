@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-16T13:54:54.8788786Z",
+    "updated":  "2026-12-16T13:56:02.8906560Z",
     "test":  false,
     "keepPast":  false,
-    "page":  "E5236582EF41",
+    "page":  "740C5A82E43C",
     "photos":  [
 
                ],
@@ -50,6 +50,7 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "10:50 PM",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -60,6 +61,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "10:45 PM",
+                        "departsIn":  "49 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
