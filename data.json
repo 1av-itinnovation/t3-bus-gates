@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T08:46:55.4075860Z",
+    "updated":  "2026-12-16T08:48:04.1574314Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E993ABC54DC5",
@@ -51,16 +51,6 @@
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 449",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
-                        "gate":  "132",
-                        "time":  "4:45 PM",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 657",
                         "destCode":  "TAC",
                         "destCity":  "Tacloban",
@@ -75,7 +65,7 @@
                         "destCode":  "CGY",
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
-                        "time":  "6:40 PM",
+                        "time":  "6:49 PM",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
