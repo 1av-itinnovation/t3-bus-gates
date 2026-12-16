@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T10:05:54.9341977Z",
+    "updated":  "2026-12-16T10:07:01.6022195Z",
     "test":  false,
     "keepPast":  false,
     "page":  "A1CA30ABC8F7",
@@ -48,16 +48,6 @@
                         "time":  "6:50 PM",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 621",
-                        "destCode":  "TAG",
-                        "destCity":  "Bohol",
-                        "gate":  "132",
-                        "time":  "6:05 PM",
-                        "status":  "Gate Closed",
-                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
