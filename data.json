@@ -1,17 +1,18 @@
 {
-    "updated":  "2026-12-16T12:08:01.5537839Z",
+    "updated":  "2026-12-16T12:08:57.3911562Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
     "photos":  [
                    "BCD",
+                   "CEB",
                    "CGY",
                    "DVO",
                    "ILO",
                    "TAC",
                    "TAG"
                ],
-    "photosVer":  "405A5A42",
+    "photosVer":  "A95AADAF",
     "settings":  {
                      "gates":  [
                                    "131",
