@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T08:50:54.3005382Z",
+    "updated":  "2026-12-16T08:52:01.2088486Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E993ABC54DC5",
@@ -47,16 +47,6 @@
                         "gate":  "131",
                         "time":  "5:21 PM",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 657",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
-                        "gate":  "133A",
-                        "time":  "4:50 PM",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
