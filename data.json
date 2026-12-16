@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T02:28:00.9916279Z",
+    "updated":  "2026-12-16T02:28:54.8835633Z",
     "test":  false,
     "keepPast":  false,
     "page":  "0459C51E81FB",
@@ -43,7 +43,7 @@
                         "destCode":  "ILO",
                         "destCity":  "Iloilo",
                         "gate":  "132",
-                        "time":  "2026-12-16T1",
+                        "time":  "11:20 AM",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -53,7 +53,7 @@
                         "destCode":  "BXU",
                         "destCity":  "Butuan",
                         "gate":  "133B",
-                        "time":  "2026-12-16T1",
+                        "time":  "10:35 AM",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -63,7 +63,7 @@
                         "destCode":  "MPH",
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
-                        "time":  "2026-12-16T1",
+                        "time":  "11:30 AM",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -73,7 +73,7 @@
                         "destCode":  "DVO",
                         "destCity":  "Davao",
                         "gate":  "134B",
-                        "time":  "2026-12-16T1",
+                        "time":  "10:55 AM",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
