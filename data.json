@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T02:36:55.0607607Z",
+    "updated":  "2026-12-16T02:37:58.6495044Z",
     "test":  false,
     "keepPast":  false,
     "page":  "0459C51E81FB",
@@ -69,12 +69,12 @@
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 789",
-                        "destCode":  "BXU",
-                        "destCity":  "Butuan",
+                        "flightNumber":  "5J 633",
+                        "destCode":  "PPS",
+                        "destCity":  "Puerto Princesa",
                         "gate":  "133B",
-                        "time":  "10:35 AM",
-                        "status":  "Gate Closed",
+                        "time":  "11:05 AM",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
