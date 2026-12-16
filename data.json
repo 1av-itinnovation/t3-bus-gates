@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T02:52:55.3294256Z",
+    "updated":  "2026-12-16T02:53:59.2866513Z",
     "test":  false,
     "keepPast":  false,
     "page":  "0459C51E81FB",
@@ -43,7 +43,7 @@
                         "destCode":  "ZAM",
                         "destCity":  "Zamboanga",
                         "gate":  "131",
-                        "time":  "11:27 AM",
+                        "time":  "11:26 AM",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
