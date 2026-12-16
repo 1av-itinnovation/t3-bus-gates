@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T12:28:55.2547217Z",
+    "updated":  "2026-12-16T12:29:59.7409480Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -75,9 +75,9 @@
                         "destCode":  "CEB",
                         "destCity":  "Cebu",
                         "gate":  "133B",
-                        "time":  "8:57 PM",
+                        "time":  "8:58 PM",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
+                        "retimed":  true,
                         "cancelled":  false
                     }
                 ]
