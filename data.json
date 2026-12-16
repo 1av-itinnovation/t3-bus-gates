@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T10:51:57.1829006Z",
+    "updated":  "2026-12-16T10:52:59.4587545Z",
     "test":  false,
     "keepPast":  false,
     "page":  "9B1A22D53B7C",
@@ -50,16 +50,6 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 389",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
-                        "gate":  "131",
-                        "time":  "6:50 PM",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 391",
                         "destCode":  "CGY",
                         "destCity":  "Cagayan de Oro",
@@ -76,6 +66,16 @@
                         "gate":  "134A",
                         "time":  "7:25 PM",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 2715",
+                        "destCode":  "TAG",
+                        "destCity":  "Bohol",
+                        "gate":  "134B",
+                        "time":  "8:20 PM",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
