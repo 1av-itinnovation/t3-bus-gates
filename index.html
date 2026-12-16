@@ -164,7 +164,7 @@
   "use strict";
   // Defaults. The real settings come with data.json.
   var DEFAULTS = {
-    gates: ['131','132','133A','133B','134A','134B'],
+    gates: ['131','132','133','133A','133B','134','134A','134B'],
     minutes: {
       fetching: 4,    // minutes old: "Fetching new updates"
       stale: 10,      // ask to confirm gate
@@ -233,7 +233,8 @@
   // Use each setting if valid, else the default
   function applySettings(p){
     var s=(p && p.settings) || {}, k, v;
-    GATES = Array.isArray(s.gates) && s.gates.length && s.gates.length<=6? s.gates.map(String) : DEFAULTS.gates;
+    GATES = Array.isArray(s.gates) && s.gates.length && s.gates.length<=10? s.gates.map(String) : DEFAULTS.gates;
+    GATES = GATES.slice().sort(function(a,b){ return a.localeCompare(b,'en',{numeric:true}); });   // always A-Z
     MIN={}; for(k in DEFAULTS.minutes){ v=s.minutes && s.minutes[k]; MIN[k]= typeof v==='number' && v>0? v : DEFAULTS.minutes[k]; }
     TEXT={}; for(k in DEFAULTS.text){ v=s.text && s.text[k]; TEXT[k]= typeof v==='string' && v? v : DEFAULTS.text[k]; }
     ['title','subtitle','footer1','footer2'].forEach(function(id){
