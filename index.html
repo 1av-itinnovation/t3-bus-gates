@@ -61,6 +61,10 @@
 
   .now{ flex:1; min-width:0; display:grid; grid-template-columns:minmax(0,1fr) 256px; gap:14px; }
   .flt{ background:var(--blue); color:#fff; }
+  /* City photo box on the right of the flight tile (photos from the Cebu Pacific website, stored in assets/cities) */
+  .flt.pic{ position:relative; padding-right:calc(var(--pad) + 110px*var(--s) + 8px); }
+  .flt .ph{ position:absolute; top:50%; right:18px; width:calc(110px*var(--s)); height:calc(110px*var(--s)); transform:translateY(-50%); border-radius:8px; overflow:hidden; background:rgba(255,255,255,.12); box-shadow:0 0 0 2px rgba(255,255,255,.85), 0 3px 8px rgba(0,0,0,.25); }
+  .flt .ph img{ display:block; width:100%; height:100%; object-fit:cover; }
   .flt .city{ font-size:calc(26px*var(--s)); font-weight:700; overflow:hidden; text-overflow:ellipsis; }
   .flt .code{ font-weight:600; opacity:.9; }
   .flt .st{ font-size:calc(21px*var(--s)); font-weight:700; color:var(--accent); overflow:hidden; text-overflow:ellipsis; }
@@ -262,6 +266,7 @@
   var INTRO_AT=Date.now(), RISE_AT=1900, RISE_STEP=80;   // opening: rows rise in after the plane
   setTimeout(function(){ var i=document.getElementById('intro'); if(i) i.parentNode.removeChild(i); }, 2600);
   var seen=null, changes={};
+  var CITY_PICS={ CGY:'CGY.jpg', TAG:'TAG.jpg', TAC:'TAC.jpg', ILO:'ILO.jpg', BCD:'BCD.jpg', DVO:'DVO.jpg' };   // destination photos in assets/cities
   var shown={}, shownOld=true, leaves={}, LEAVE_MS=60000;   // flight shown per gate, and recent take-offs
   try{ var sc=JSON.parse(localStorage.getItem(CHANGE_KEY)); if(sc && sc.seen && Date.now()-sc.at < 15*60000){ seen=sc.seen; changes=sc.changes||{}; } }catch(e){}
   function fkey(f){ return f.flightNumber+'|'+f.destCode; }
@@ -368,6 +373,8 @@
 
       // flight tile
       var flt = el('div','tile flt'+(next.cancelled?' off':''));
+      var pic = !next.cancelled && CITY_PICS[next.destCode];   // fixed list, file name never taken from the feed
+      if(pic){ flt.className+=' pic'; var ph=el('div','ph'), im=document.createElement('img'); im.alt=''; im.src='assets/cities/'+pic; im.onerror=function(){ flt.className=flt.className.replace(' pic',''); ph.parentNode && ph.parentNode.removeChild(ph); }; ph.appendChild(im); flt.appendChild(ph); }
       var cityEl = el('span','city', next.destCity||next.destCode);
       if(next.destCity && next.destCode && next.destCity!==next.destCode) cityEl.appendChild(el('span','code',' \u00B7 '+next.destCode));
       flt.appendChild(cityEl);
