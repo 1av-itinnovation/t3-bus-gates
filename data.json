@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T23:12:54.6551702Z",
+    "updated":  "2026-12-16T23:14:01.5392243Z",
     "test":  false,
     "keepPast":  false,
     "page":  "B2ECF8CDCB6D",
@@ -50,7 +50,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "132",
                         "time":  "7:35 AM",
-                        "departsIn":  "24 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133",
                         "time":  "8:05 AM",
-                        "departsIn":  "54 mins",
+                        "departsIn":  "52 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "7:20 AM",
-                        "departsIn":  "9 mins",
+                        "departsIn":  "7 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "7:50 AM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "134A",
                         "time":  "7:55 AM",
-                        "departsIn":  "44 mins",
+                        "departsIn":  "42 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,9 +105,9 @@
                         "destCity":  "Bacolod",
                         "gate":  "134B",
                         "time":  "7:59 AM",
-                        "departsIn":  "48 mins",
-                        "status":  "Delayed",
-                        "retimed":  true,
+                        "departsIn":  "46 mins",
+                        "status":  "Gate Closed",
+                        "retimed":  false,
                         "cancelled":  false
                     }
                 ]
