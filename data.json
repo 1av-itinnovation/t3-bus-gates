@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T02:58:55.2115020Z",
+    "updated":  "2026-12-16T02:59:58.8587935Z",
     "test":  false,
     "keepPast":  false,
     "page":  "0459C51E81FB",
@@ -94,7 +94,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "134B",
                         "time":  "11:45 AM",
-                        "status":  "On Time",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
