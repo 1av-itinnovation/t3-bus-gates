@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T09:33:54.6896031Z",
+    "updated":  "2026-12-16T09:34:58.8028762Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E993ABC54DC5",
@@ -56,7 +56,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "6:20 PM",
-                        "status":  "On Time",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
