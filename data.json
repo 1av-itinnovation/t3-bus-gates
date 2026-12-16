@@ -1,12 +1,12 @@
 {
-    "updated":  "2026-12-16T16:28:56.2726649Z",
+    "updated":  "2026-12-16T16:30:04.6496349Z",
     "test":  false,
     "keepPast":  false,
     "page":  "B2ECF8CDCB6D",
     "photos":  [
 
                ],
-    "photosVer":  "A95AADAF",
+    "photosVer":  "D57C520C",
     "settings":  {
                      "gates":  [
                                    "131",
@@ -50,7 +50,7 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "12:35 AM",
-                        "departsIn":  "8 mins",
+                        "departsIn":  "5 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Laoag",
                         "gate":  "132",
                         "time":  "3:40 AM",
-                        "departsIn":  "3 hr 13 mins",
+                        "departsIn":  "3 hr 10 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133A",
                         "time":  "4:00 AM",
-                        "departsIn":  "3 hr 33 mins",
+                        "departsIn":  "3 hr 30 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "12:30 AM",
-                        "departsIn":  "3 mins",
+                        "departsIn":  "0 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
