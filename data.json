@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T09:10:54.3009166Z",
+    "updated":  "2026-12-16T09:12:18.7012062Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E993ABC54DC5",
@@ -51,6 +51,16 @@
                         "cancelled":  false
                     },
                     {
+                        "flightNumber":  "5J 621",
+                        "destCode":  "TAG",
+                        "destCity":  "Bohol",
+                        "gate":  "132",
+                        "time":  "6:07 PM",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 379",
                         "destCode":  "CGY",
                         "destCity":  "Cagayan de Oro",
@@ -68,6 +78,16 @@
                         "time":  "6:49 PM",
                         "status":  "Delayed",
                         "retimed":  true,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 651",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
+                        "gate":  "134",
+                        "time":  "6:10 PM",
+                        "status":  "On Time",
+                        "retimed":  false,
                         "cancelled":  false
                     },
                     {
