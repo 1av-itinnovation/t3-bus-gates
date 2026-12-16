@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-16T03:30:01.0000000Z",
+    "updated":  "2026-12-16T08:06:04.4274451Z",
     "test":  false,
     "keepPast":  false,
-    "page":  "998F58CD6BFC",
+    "page":  "ADA57EE6CCBC",
     "settings":  {
                      "gates":  [
                                    "131",
@@ -41,22 +41,52 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 957",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "131",
-                        "time":  "12:25 PM",
-                        "status":  "On Time",
+                        "flightNumber":  "5J 857",
+                        "destCode":  "ZAM",
+                        "destCity":  "Zamboanga",
+                        "gate":  "132",
+                        "time":  "4:05 PM",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 453",
+                        "flightNumber":  "5J 457",
                         "destCode":  "ILO",
                         "destCity":  "Iloilo",
+                        "gate":  "133A",
+                        "time":  "4:15 PM",
+                        "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 1833",
+                        "destCode":  "PPS",
+                        "destCity":  "Puerto Princesa",
                         "gate":  "133B",
-                        "time":  "12:40 PM",
-                        "status":  "On Time",
+                        "time":  "4:05 PM",
+                        "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 787",
+                        "destCode":  "BXU",
+                        "destCity":  "Butuan",
+                        "gate":  "134A",
+                        "time":  "4:10 PM",
+                        "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 319",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
+                        "gate":  "134B",
+                        "time":  "4:30 PM",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
