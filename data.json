@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T08:10:55.0352792Z",
+    "updated":  "2026-12-16T08:12:02.0511963Z",
     "test":  false,
     "keepPast":  false,
     "page":  "ADA57EE6CCBC",
@@ -67,16 +67,6 @@
                         "gate":  "133B",
                         "time":  "4:50 PM",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 787",
-                        "destCode":  "BXU",
-                        "destCity":  "Butuan",
-                        "gate":  "134A",
-                        "time":  "4:10 PM",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
