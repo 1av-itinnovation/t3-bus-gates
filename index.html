@@ -137,6 +137,17 @@
   .gate .fly svg{ position:absolute; left:0; top:0; fill:var(--accent); filter:drop-shadow(0 3px 4px rgba(0,0,0,.35)); }
   @keyframes flyby{ 0%{ transform:translateX(-90px); opacity:0 } 10%,88%{ opacity:1 } 100%{ transform:translateX(1040px); opacity:0 } }
 
+  /* Flight leaving a gate (departed or no longer sent by 5J): plane takes off, old flight fades away, next one comes in (once) */
+  .gate.left{ position:relative; }
+  .gate .dep{ position:absolute; top:0; bottom:0; left:270px; right:0; z-index:4; display:grid; grid-template-columns:minmax(0,1fr) 256px; gap:14px; pointer-events:none; animation:depOut 1s ease-in calc(var(--l,0s) + .4s) 1 both; }
+  #stage.dense .gate .dep{ left:246px; grid-template-columns:minmax(0,1fr) 232px; }
+  @keyframes depOut{ 0%{ opacity:1; transform:none } 100%{ opacity:0; transform:translateX(90px); visibility:hidden } }
+  .gate .tko{ position:absolute; left:300px; top:50%; margin-top:-30px; width:60px; height:60px; z-index:6; pointer-events:none; animation:takeoff 1.7s ease-in var(--l,0s) 1 both; }
+  .gate .tko svg{ position:absolute; left:0; top:0; fill:var(--accent); filter:drop-shadow(0 3px 4px rgba(0,0,0,.35)); }
+  .gate .tko .tr{ position:absolute; right:46px; top:28px; width:240px; height:4px; border-radius:2px; background:linear-gradient(90deg, rgba(251,225,34,0), var(--accent)); }
+  @keyframes takeoff{ 0%{ transform:none; opacity:0 } 10%{ opacity:1 } 45%{ transform:translateX(330px) } 85%{ opacity:1 } 100%{ transform:translate(760px,-110px) rotate(-22deg); opacity:0 } }
+  .gate.left .now, .gate.left .empty{ animation:slidein .8s ease-out calc(var(--l,0s) + 1.35s) 1 both; }
+  @media (prefers-reduced-motion: reduce){ .gate .dep, .gate .tko{ display:none } .gate.left .now, .gate.left .empty{ animation:none } }
   @media (prefers-reduced-motion: reduce){ #intro, .gate .fly{ display:none } .gate.rise, .gate.new .now{ animation:none } }</style>
 </head>
 <body>
@@ -251,6 +262,7 @@
   var INTRO_AT=Date.now(), RISE_AT=1900, RISE_STEP=80;   // opening: rows rise in after the plane
   setTimeout(function(){ var i=document.getElementById('intro'); if(i) i.parentNode.removeChild(i); }, 2600);
   var seen=null, changes={};
+  var shown={}, shownOld=true, leaves={}, LEAVE_MS=60000;   // flight shown per gate, and recent take-offs
   try{ var sc=JSON.parse(localStorage.getItem(CHANGE_KEY)); if(sc && sc.seen && Date.now()-sc.at < 15*60000){ seen=sc.seen; changes=sc.changes||{}; } }catch(e){}
   function fkey(f){ return f.flightNumber+'|'+f.destCode; }
   function trackChanges(p){
@@ -279,8 +291,22 @@
     });
   }
 
+  // Copy of the flight that left (feed values as text only) plus the take-off plane
+  function depGhost(lv){
+    var box=el('div'), d=el('div','dep'), t=el('div','tile flt'), c=el('span','city', lv.city);
+    if(lv.code && lv.city!==lv.code) c.appendChild(el('span','code',' \u00B7 '+lv.code));
+    t.appendChild(c); t.appendChild(el('span','fno', lv.fno)); d.appendChild(t);
+    var tm=el('div','tile time'), tp=timeParts(lv.time), tv=el('span','tv', tp.main);
+    if(tp.ap) tv.appendChild(el('span','ap',tp.ap));
+    tm.appendChild(el('span','tl','Departure')); tm.appendChild(tv); d.appendChild(tm);
+    var k=el('div','tko'); k.appendChild(el('div','tr')); var p=el('div'); p.innerHTML='<svg width="60" height="60" viewBox="0 0 24 24"><g transform="rotate(90 12 12)"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"></path></g></svg>'; k.appendChild(p.firstChild);   // static icon, no data
+    box.appendChild(d); box.appendChild(k);
+    var f=document.createDocumentFragment(); while(box.firstChild) f.appendChild(box.firstChild); return f;
+  }
+
   function render(payload, age){
     var old = age>MIN.old;
+    var wasOld = shownOld; shownOld = old;   // no take-offs around old data (an outage is not a departure)
     var flights = (payload && Array.isArray(payload.flights) && age<=MIN.drop) ? payload.flights : [];
     flights = flights.filter(function(f){ return minsUntil(f.time) >= -(old? MIN.late : payload.keepPast? Infinity : MIN.gone); });
     // group by gate
@@ -308,6 +334,14 @@
       badge.appendChild(el('span','no', g));
       card.appendChild(badge);
 
+      // the flight shown here left the list (departed or dropped by 5J, not moved): take-off once
+      var cur = list.length? (list.filter(function(f){ return !f.cancelled && minsUntil(f.time)>=-MIN.late; })[0] || list[0]) : null;
+      var pv = shown[g], curK = cur? fkey(cur) : '';
+      if(pv && pv.k!==curK && !old && !wasOld && !flights.some(function(f){ return fkey(f)===pv.k; })) leaves[g]={at:Date.now(), fno:pv.fno, city:pv.city, code:pv.code, time:pv.time};
+      shown[g] = cur? {k:curK, fno:cur.flightNumber, city:cur.destCity||cur.destCode, code:cur.destCode, time:cur.time} : null;
+      var lv = leaves[g], lsince = lv? Date.now()-lv.at : Infinity;
+      if(lsince < LEAVE_MS){ card.className+=' left'; card.style.setProperty('--l', -lsince+'ms'); card.appendChild(depGhost(lv)); } else delete leaves[g];
+
       if(!list.length){
         var em = el('div','empty');
         var ic = el('div','ic'); ic.innerHTML='<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0068D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>';
@@ -326,7 +360,7 @@
       var next = list.filter(function(f){ return !f.cancelled && minsUntil(f.time)>=-MIN.late; })[0] || list[0];
       var ch = !old && changes[fkey(next)], since = ch? Date.now()-ch.at : Infinity;
       if(since < GLOW_MS){ card.className += ch.kind==='new'? ' new chg' : ' chg'; card.style.setProperty('--d', -since+'ms'); }
-      if(since < GLOW_MS && ch.kind==='new'){ var fly=el('div','fly'), pln=el('div','pln'); pln.appendChild(el('div','tr')); fly.appendChild(pln); var pl=el('div'); pl.innerHTML='<svg width="60" height="60" viewBox="0 0 24 24"><g transform="rotate(90 12 12)"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"></path></g></svg>'; pln.appendChild(pl.firstChild); card.appendChild(fly); }   // static icon, no data
+      if(since < GLOW_MS && ch.kind==='new' && !(lsince < LEAVE_MS)){ var fly=el('div','fly'), pln=el('div','pln'); pln.appendChild(el('div','tr')); fly.appendChild(pln); var pl=el('div'); pl.innerHTML='<svg width="60" height="60" viewBox="0 0 24 24"><g transform="rotate(90 12 12)"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"></path></g></svg>'; pln.appendChild(pl.firstChild); card.appendChild(fly); }   // static icon, no data
       card.style.setProperty('--p', -(Date.now()%2400)+'ms');
       var now = el('div','now');
       var from = movedFrom(next);
