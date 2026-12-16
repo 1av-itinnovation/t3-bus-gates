@@ -33,6 +33,7 @@
   .clock span{ font-size:24px; font-weight:600; color:var(--muted); }
   .live{ display:flex; align-items:center; gap:8px; font-size:20px; font-weight:700; color:var(--blue); }
   .dot{ width:10px; height:10px; border-radius:50%; background:var(--blue); animation:pulse 1.6s ease-in-out infinite; }
+  .live.waiting .dot{ background:#B8B8B8; animation:none; }   /* no fresh data: grey still dot, no words */
   @keyframes pulse{ 0%,100%{ transform:scale(1); opacity:1 } 50%{ transform:scale(.55); opacity:.45 } }
   .wave{ display:block; margin-top:-2px; } /* overlap to hide a thin line when scaled */
 
@@ -122,7 +123,7 @@
       </div>
       <div class="clockbox">
         <div class="clock" id="clock"></div>
-        <div class="meta"><span class="date" id="date"></span><span class="live" id="live"><span class="dot"></span><span id="liveTxt">Fetching new updates…</span></span></div>
+        <div class="meta"><span class="date" id="date"></span><span class="live waiting" id="live"><span class="dot"></span><span id="liveTxt"></span></span></div>
       </div>
     </div>
     <svg class="wave" width="1080" height="34" viewBox="0 0 1080 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1080V8C840 34 620 30 430 20C260 11 120 10 0 26Z" fill="#fff"></path></svg>
@@ -166,7 +167,7 @@
   var DEFAULTS = {
     gates: ['131','132','133','133A','133B','134','134A','134B'],
     minutes: {
-      fetching: 4,    // minutes old: "Fetching new updates"
+      fetching: 4,    // minutes old: grey dot, "Live" hidden
       stale: 10,      // ask to confirm gate
       old: 30,        // drop departed, no "On Time"
       drop: 180,      // clear all flights
@@ -354,7 +355,9 @@
     render(lastGood, age);
     document.getElementById('warnTxt').textContent = test? TEXT.testNotice : TEXT.notice;
     document.getElementById('warn').classList.toggle('on', test || stale);
-    document.getElementById('liveTxt').textContent = age>MIN.fetching? TEXT.fetching : TEXT.live;
+    var waiting = !lastGood || age>MIN.fetching;
+    document.getElementById('live').classList.toggle('waiting', waiting);
+    document.getElementById('liveTxt').textContent = waiting? '' : TEXT.live;
     fitText();   // last, after the notice
   }
   function tickClock(){
