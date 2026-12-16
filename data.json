@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T10:49:54.2734730Z",
+    "updated":  "2026-12-16T10:51:00.5523971Z",
     "test":  false,
     "keepPast":  false,
     "page":  "0695E3ABFABB",
@@ -11,6 +11,7 @@
                    "TAC",
                    "TAG"
                ],
+    "photosVer":  "405A5A42",
     "settings":  {
                      "gates":  [
                                    "131",
