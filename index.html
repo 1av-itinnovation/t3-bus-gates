@@ -89,7 +89,22 @@
   .tag{ height:38px; padding:0 12px; border-radius:6px; font-weight:700; }
   .tag.y{ background:var(--accent); color:var(--ink); } .tag.w{ background:#fff; color:var(--red); }
   .legend .r{ font-size:23px; color:#CFE3FA; }
-</style>
+
+  /* Spotlight: for 12 s after a change the other rows turn pale grey, the changed row stays bright.
+     --d = time since the change, so animations don't restart on redraw */
+  .gate.dim{ animation:dim 12s ease-in-out var(--d,0s) 1 both; }
+  @keyframes dim{ 0%{ filter:none } 6%,82%{ filter:grayscale(1) contrast(.45) brightness(1.25) } 100%{ filter:none } }
+  .gate.chg .flt{ position:relative; }
+  .gate.chg .flt::after{ content:''; position:absolute; inset:0; pointer-events:none; background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%); animation:sweep 1.8s ease-in-out var(--d,0s) 2 both; }
+  @keyframes sweep{ from{ transform:translateX(-100%) } to{ transform:translateX(100%) } }
+  .gate.new .now{ animation:slidein .9s ease-out var(--d,0s) 1 both; }
+  @keyframes slidein{ from{ opacity:0; transform:translateX(60px) } to{ opacity:1; transform:none } }
+  .badge .was .arr{ display:inline-block; margin-right:.25em; }
+  .gate.chg .badge .was .arr{ animation:nudge 1.2s ease-in-out var(--d,0s) 4 both; }
+  @keyframes nudge{ 0%,100%{ transform:translateX(0) } 50%{ transform:translateX(10px) } }
+  /* Gate Closed / Cancelled: slow pulse (2.4 s, no flashing); text lines up with the flight number. --p keeps the beat steady */
+  .flt .st.crit{ justify-self:start; margin-left:-.45em; padding:0 .45em; border-radius:6px; background:#fff; color:var(--red); animation:crit 2.4s ease-in-out var(--p,0s) infinite; }
+  @keyframes crit{ 0%,100%{ opacity:1 } 50%{ opacity:.55 } }</style>
 </head>
 <body>
 <div id="wrap"><div id="stage">
@@ -197,6 +212,24 @@
   function ageMinutes(p){ var t=p?Date.parse(p.updated):NaN; return isNaN(t)? Infinity : Math.abs(Date.now()-t)/60000; }
   function timeParts(t){ var m=/^(.*?)(\s*(AM|PM))?$/i.exec((t||'').trim()); return { main:(m?m[1]:t)||'', ap:(m&&m[3])?m[3].toUpperCase():'' }; }
 
+  // ---- Changes between data loads: new flight, or gate / time / status changed (kept 10 min) ----
+  var CHANGE_KEY='t3-bus-gates-changes', CHANGE_MIN=10, GLOW_MS=60000, SPOT_MS=12000;
+  var seen=null, changes={};
+  try{ var sc=JSON.parse(localStorage.getItem(CHANGE_KEY)); if(sc && sc.seen && Date.now()-sc.at < 15*60000){ seen=sc.seen; changes=sc.changes||{}; } }catch(e){}
+  function fkey(f){ return f.flightNumber+'|'+f.destCode; }
+  function trackChanges(p){
+    var now=Date.now(), cur={}, k;
+    p.flights.forEach(function(f){ cur[fkey(f)]={gate:f.gate, time:f.time, status:f.status}; });
+    if(seen) for(k in cur){
+      var a=seen[k], b=cur[k];
+      if(!a) changes[k]={at:now, kind:'new'};
+      else if(a.gate!==b.gate || a.time!==b.time || a.status!==b.status) changes[k]={at:now, kind:'change'};
+    }
+    for(k in changes) if(!cur[k] || now-changes[k].at > CHANGE_MIN*60000) delete changes[k];
+    seen=cur;
+    try{ localStorage.setItem(CHANGE_KEY, JSON.stringify({at:now, seen:seen, changes:changes})); }catch(e){}
+  }
+
   // Use each setting if valid, else the default
   function applySettings(p){
     var s=(p && p.settings) || {}, k, v;
@@ -241,6 +274,7 @@
         var ic = el('div','ic'); ic.innerHTML='<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0068D0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>';
         var gone = old? null : flights.filter(function(f){ return byGate[f.gate] && movedFrom(f).indexOf(g)>=0 && !f.cancelled && minsUntil(f.time)>=-MIN.late; }).sort(byTime)[0];
         var tx = el('div'), e1=el('span','e1', gone? gone.flightNumber+' moved to Gate '+gone.gate : old? TEXT.waiting : TEXT.noFlights);
+        if(gone && changes[fkey(gone)] && Date.now()-changes[fkey(gone)].at < GLOW_MS){ card.className+=' chg'; card.style.setProperty('--d', -(Date.now()-changes[fkey(gone)].at)+'ms'); }
         if(gone){ em.className+=' moved'; ic.innerHTML='<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D0021B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"></path><path d="M13 6l6 6-6 6"></path></svg>'; }
         else e1.appendChild(el('span','dots'));
         tx.appendChild(e1); tx.appendChild(el('br'));
@@ -251,9 +285,12 @@
 
       // one flight per gate: the next to leave
       var next = list.filter(function(f){ return !f.cancelled && minsUntil(f.time)>=-MIN.late; })[0] || list[0];
+      var ch = !old && changes[fkey(next)], since = ch? Date.now()-ch.at : Infinity;
+      if(since < GLOW_MS){ card.className += ch.kind==='new'? ' new chg' : ' chg'; card.style.setProperty('--d', -since+'ms'); }
+      card.style.setProperty('--p', -(Date.now()%2400)+'ms');
       var now = el('div','now');
       var from = movedFrom(next);
-      if(from.length && !next.cancelled){ label.textContent='NEW GATE'; label.className+=' re'; badge.appendChild(el('span','was','Moved from '+from[from.length-1])); }
+      if(from.length && !next.cancelled){ label.textContent='NEW GATE'; label.className+=' re'; var was=el('span','was'); was.appendChild(el('span','arr','\u2192')); was.appendChild(document.createTextNode('Moved from '+from[from.length-1])); badge.appendChild(was); }
 
       // flight tile
       var flt = el('div','tile flt'+(next.cancelled?' off':''));
@@ -264,7 +301,8 @@
       // status exactly as the endpoint sends it (data over 30 min old: ask to confirm instead)
       var status = next.status;
       if(old && !next.cancelled) status = TEXT.confirmGate;
-      if(status) flt.appendChild(el('span','st', status));
+      var crit = !old && /gate.?closed|cancel/i.test(status||'');   // 5J's own status
+      if(status) flt.appendChild(el('span','st'+(crit?' crit':''), status));
       now.appendChild(flt);
 
       // time tile
@@ -281,6 +319,13 @@
 
       card.appendChild(now);
       main.appendChild(card);
+    });
+    // spotlight: newest change in the last 12 s; other rows fade meanwhile
+    var newest=Infinity, k2;
+    if(!old) for(k2 in changes) newest=Math.min(newest, Date.now()-changes[k2].at);
+    if(newest < SPOT_MS) Array.prototype.forEach.call(main.children, function(c){
+      var d=c.style.getPropertyValue('--d'), s=d? -parseFloat(d) : Infinity;
+      if(!(s < SPOT_MS)){ c.className+=' dim'; c.style.setProperty('--d', -newest+'ms'); }
     });
   }
 
@@ -336,6 +381,7 @@
         var p=JSON.parse(s);
         if(!p || !Array.isArray(p.flights)) throw new Error('bad data');
         lastGood=p; lastLoadOk=Date.now(); loadFailed=false;
+        trackChanges(p);
         if(pageSeen===null) pageSeen=p.page||''; else if((p.page||'')!==pageSeen) pageChanged=true;   // new page published
         try{ localStorage.setItem(STORE_KEY, s); }catch(e){}
       })
