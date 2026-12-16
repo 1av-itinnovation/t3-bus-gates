@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-15T23:48:58.0151634Z",
+    "updated":  "2026-12-16T02:25:59.3794135Z",
     "test":  false,
     "keepPast":  false,
     "page":  "0459C51E81FB",
@@ -39,22 +39,42 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 506",
-                        "destCode":  "TUG",
-                        "destCity":  "Tuguegarao",
-                        "gate":  "134A",
-                        "time":  "10:25 AM",
+                        "flightNumber":  "5J 451",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
+                        "gate":  "132",
+                        "time":  "2026-12-16T1",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 385",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
-                        "gate":  "132",
-                        "time":  "10:35 AM",
-                        "status":  "On Time",
+                        "flightNumber":  "5J 789",
+                        "destCode":  "BXU",
+                        "destCity":  "Butuan",
+                        "gate":  "133B",
+                        "time":  "2026-12-16T1",
+                        "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 653",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
+                        "gate":  "134A",
+                        "time":  "2026-12-16T1",
+                        "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 971",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
+                        "gate":  "134B",
+                        "time":  "2026-12-16T1",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
