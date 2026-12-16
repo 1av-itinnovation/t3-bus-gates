@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T08:16:54.9727292Z",
+    "updated":  "2026-12-16T08:18:01.0897974Z",
     "test":  false,
     "keepPast":  false,
     "page":  "ADA57EE6CCBC",
@@ -61,12 +61,12 @@
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 457",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
+                        "flightNumber":  "5J 657",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
                         "gate":  "133A",
-                        "time":  "4:15 PM",
-                        "status":  "Gate Closed",
+                        "time":  "4:50 PM",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
