@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T13:31:57.9256232Z",
+    "updated":  "2026-12-16T13:32:54.5964620Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -61,7 +61,7 @@
                         "gate":  "132",
                         "time":  "9:38 PM",
                         "status":  "Gate Closed",
-                        "retimed":  true,
+                        "retimed":  false,
                         "cancelled":  false
                     }
                 ]
