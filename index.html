@@ -67,7 +67,6 @@
   .time .tl.re{ font-weight:700; color:var(--red); }
   .time .tb{ display:flex; align-items:center; gap:8px; font-size:max(17px,calc(17px*var(--s))); font-weight:600; color:var(--muted); }
   .chip{ padding:.2em .45em; border-radius:6px; font-size:.95em; font-weight:700; background:#E8F2FD; color:var(--blue); }
-  .chip.late{ background:#FDE7EA; color:var(--red); }
   .chip.soon{ background:var(--accent); color:var(--ink); }
   .flt.off{ background:#5A6472; }
   .time .tv.off{ text-decoration:line-through; color:var(--muted); }
@@ -165,7 +164,7 @@
       notice:'Gates may change. Please confirm yours on the airport flight screens.',
       testNotice:'Ongoing development. Showing test flight data from 5J.',
       noFlights:'No flights yet', noFlightsHint:'Flights appear about 1 hour before departure', waiting:'Waiting for flight updates',
-      checkStaff:'Check with gate staff', confirmGate:'Please confirm your gate',
+      confirmGate:'Please confirm your gate',
       footer1:'Only passengers on these flights should proceed to the bus gates.',
       footer2:'Your gate number will be shown *1 hour before* your flight departs.'   // *text* = highlighted
     }
@@ -262,9 +261,8 @@
       if(next.destCity && next.destCode && next.destCity!==next.destCode) cityEl.appendChild(el('span','code',' \u00B7 '+next.destCode));
       flt.appendChild(cityEl);
       flt.appendChild(el('span','fno', next.flightNumber));
-      // past its time: don't say "On Time"
-      var past = -minsUntil(next.time), late = !next.cancelled && past>MIN.late;
-      var status = late && /on.?time/i.test(next.status||'')? TEXT.checkStaff : next.status;
+      // status exactly as the endpoint sends it (data over 30 min old: ask to confirm instead)
+      var status = next.status;
       if(old && !next.cancelled) status = TEXT.confirmGate;
       if(status) flt.appendChild(el('span','st', status));
       now.appendChild(flt);
@@ -275,10 +273,9 @@
       var tp = timeParts(next.time), tb = el('div','tb');
       var tv = el('span','tv'+(next.cancelled?' off':''), tp.main); tm.appendChild(tv);
       if(tp.ap) tv.appendChild(el('span','ap',tp.ap));
-      // countdown from the shown time
+      // countdown from the shown time; none at or after departure
       var sm = minsUntil(next.time);
-      if(late) tb.appendChild(el('span','chip late','Past departure'));
-      else if(!next.cancelled && sm!==99999) tb.appendChild(el('span','chip'+(sm<=MIN.soon?' soon':''), sm>0? 'In '+duration(sm) : 'Departing now'));
+      if(!next.cancelled && sm>0 && sm!==99999) tb.appendChild(el('span','chip'+(sm<=MIN.soon?' soon':''), 'In '+duration(sm)));
       tm.appendChild(tb);
       now.appendChild(tm);
 
