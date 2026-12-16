@@ -61,10 +61,15 @@
 
   .now{ flex:1; min-width:0; display:grid; grid-template-columns:minmax(0,1fr) 256px; gap:14px; }
   .flt{ background:var(--blue); color:#fff; }
-  /* City photo box on the right of the flight tile (photos from the Cebu Pacific website, stored in assets/cities) */
-  .flt.pic{ position:relative; padding-right:calc(var(--pad) + 110px*var(--s) + 8px); }
-  .flt .ph{ position:absolute; top:50%; right:18px; width:calc(110px*var(--s)); height:calc(110px*var(--s)); transform:translateY(-50%); border-radius:8px; overflow:hidden; background:rgba(255,255,255,.12); box-shadow:0 0 0 2px rgba(255,255,255,.85), 0 3px 8px rgba(0,0,0,.25); }
-  .flt .ph img{ display:block; width:100%; height:100%; object-fit:cover; }
+  /* New flight (and every flight once after a page load): the plane uncovers the city photo across the whole tile, it stays a few seconds, then fades back to blue (once)
+     (photos from the Cebu Pacific website, stored in assets/cities) */
+  .flt.pv{ position:relative; }
+  .flt.pv > span{ position:relative; z-index:1; text-shadow:0 2px 6px rgba(0,0,0,.55); }
+  .flt .bg{ position:absolute; inset:0; z-index:0; pointer-events:none; animation:photo 6s ease-in-out var(--v,var(--d,0s)) 1 both; }
+  .flt .bg img{ display:block; width:100%; height:100%; object-fit:cover; }
+  .flt .bg::after{ content:''; position:absolute; inset:0; background:linear-gradient(90deg, rgba(0,50,120,.70), rgba(0,50,120,.25) 70%, rgba(0,50,120,.10)); }
+  @keyframes photo{ 0%,6%{ clip-path:inset(0 100% 0 0); opacity:1 } 18%{ clip-path:inset(0 0 0 0); opacity:1 } 75%{ opacity:1 } 92%,100%{ clip-path:inset(0 0 0 0); opacity:0 } }
+  @media (prefers-reduced-motion: reduce){ .flt .bg{ display:none } }
   .flt .city{ font-size:calc(26px*var(--s)); font-weight:700; overflow:hidden; text-overflow:ellipsis; }
   .flt .code{ font-weight:600; opacity:.9; }
   .flt .st{ font-size:calc(21px*var(--s)); font-weight:700; color:var(--accent); overflow:hidden; text-overflow:ellipsis; }
@@ -266,7 +271,7 @@
   var INTRO_AT=Date.now(), RISE_AT=1900, RISE_STEP=80;   // opening: rows rise in after the plane
   setTimeout(function(){ var i=document.getElementById('intro'); if(i) i.parentNode.removeChild(i); }, 2600);
   var seen=null, changes={};
-  var CITY_PICS={ CGY:'CGY.jpg', TAG:'TAG.jpg', TAC:'TAC.jpg', ILO:'ILO.jpg', BCD:'BCD.jpg', DVO:'DVO.jpg' };   // destination photos in assets/cities
+  var PHOTOS=[];   // cities with a photo in assets/cities (the server sends the list)
   var shown={}, shownOld=true, leaves={}, LEAVE_MS=60000;   // flight shown per gate, and recent take-offs
   try{ var sc=JSON.parse(localStorage.getItem(CHANGE_KEY)); if(sc && sc.seen && Date.now()-sc.at < 15*60000){ seen=sc.seen; changes=sc.changes||{}; } }catch(e){}
   function fkey(f){ return f.flightNumber+'|'+f.destCode; }
@@ -311,6 +316,7 @@
 
   function render(payload, age){
     var old = age>MIN.old;
+    PHOTOS = payload && Array.isArray(payload.photos)? payload.photos.filter(function(c){ return /^[A-Z]{3}$/.test(c); }) : [];
     var wasOld = shownOld; shownOld = old;   // no take-offs around old data (an outage is not a departure)
     var flights = (payload && Array.isArray(payload.flights) && age<=MIN.drop) ? payload.flights : [];
     flights = flights.filter(function(f){ return minsUntil(f.time) >= -(old? MIN.late : payload.keepPast? Infinity : MIN.gone); });
@@ -373,8 +379,9 @@
 
       // flight tile
       var flt = el('div','tile flt'+(next.cancelled?' off':''));
-      var pic = !next.cancelled && CITY_PICS[next.destCode];   // fixed list, file name never taken from the feed
-      if(pic){ flt.className+=' pic'; var ph=el('div','ph'), im=document.createElement('img'); im.alt=''; im.src='assets/cities/'+pic; im.onerror=function(){ flt.className=flt.className.replace(' pic',''); ph.parentNode && ph.parentNode.removeChild(ph); }; ph.appendChild(im); flt.appendChild(ph); }
+      // city photo behind the text: for a new flight, and for every flight once after a page load (three-letter code only)
+      var newPic = since < GLOW_MS && ch.kind==='new', loadPic = sinceOpen < RISE_AT+RISE_STEP*GATES.length+6500;
+      if((newPic || loadPic) && !next.cancelled && PHOTOS.indexOf(next.destCode)>=0){ flt.className+=' pv'; var bg=el('div','bg'), im=document.createElement('img'); if(!newPic) bg.style.setProperty('--v', (RISE_AT+gi*RISE_STEP+250-sinceOpen)+'ms'); im.alt=''; im.src='assets/cities/'+next.destCode+'.jpg'; im.onerror=function(){ bg.parentNode && bg.parentNode.removeChild(bg); }; bg.appendChild(im); flt.appendChild(bg); }
       var cityEl = el('span','city', next.destCity||next.destCode);
       if(next.destCity && next.destCode && next.destCity!==next.destCode) cityEl.appendChild(el('span','code',' \u00B7 '+next.destCode));
       flt.appendChild(cityEl);
