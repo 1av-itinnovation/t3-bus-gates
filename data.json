@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T09:41:54.7378499Z",
+    "updated":  "2026-12-16T09:43:01.2143440Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E993ABC54DC5",
@@ -40,6 +40,16 @@
                               }
                  },
     "flights":  [
+                    {
+                        "flightNumber":  "5J 389",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
+                        "gate":  "131",
+                        "time":  "6:50 PM",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
                     {
                         "flightNumber":  "5J 621",
                         "destCode":  "TAG",
