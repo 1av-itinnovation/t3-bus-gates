@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T02:56:55.1762354Z",
+    "updated":  "2026-12-16T02:58:00.3072770Z",
     "test":  false,
     "keepPast":  false,
     "page":  "0459C51E81FB",
@@ -89,12 +89,12 @@
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 971",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
+                        "flightNumber":  "5J 783",
+                        "destCode":  "OZC",
+                        "destCity":  "Ozamiz",
                         "gate":  "134B",
-                        "time":  "10:55 AM",
-                        "status":  "Gate Closed",
+                        "time":  "11:45 AM",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
