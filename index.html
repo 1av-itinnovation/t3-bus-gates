@@ -208,7 +208,7 @@
     </div>
     <div class="legend">
       <div class="l">
-        <span><span class="tag y">3 min</span>Departs soon</span>
+        <span><span class="tag y">3 mins</span>Departs soon</span>
         <span><span class="tag w">New time</span>Retimed flight</span>
       </div>
       <div class="r">All timings in local time</div>
@@ -265,7 +265,6 @@
   // Cancelled flights go last
   function byTime(a,b){ return (a.cancelled?1:0)-(b.cancelled?1:0) || minsUntil(a.time)-minsUntil(b.time); }
   function movedFrom(f){ return Array.isArray(f.movedFrom)? f.movedFrom.map(String) : []; }
-  function duration(m){ var h=Math.floor(m/60), r=m%60; return (h? h+' hr'+(r?' ':'') : '')+((r||!h)? r+' min' : ''); }
   function ageMinutes(p){ var t=p?Date.parse(p.updated):NaN; return isNaN(t)? Infinity : Math.abs(Date.now()-t)/60000; }
   function timeParts(t){ var m=/^(.*?)(\s*(AM|PM))?$/i.exec((t||'').trim()); return { main:(m?m[1]:t)||'', ap:(m&&m[3])?m[3].toUpperCase():'' }; }
 
@@ -403,9 +402,10 @@
       var tp = timeParts(next.time), tb = el('div','tb');
       var tv = el('span','tv'+(next.cancelled?' off':''), tp.main); tm.appendChild(tv);
       if(tp.ap) tv.appendChild(el('span','ap',tp.ap));
-      // countdown from the shown time; none at or after departure
-      var sm = minsUntil(next.time);
-      if(!next.cancelled && sm>0 && sm!==99999) tb.appendChild(el('span','chip'+(sm<=MIN.soon?' soon':''), 'In '+duration(sm)));
+      // countdown exactly as 5J sends it (departsIn); none at 0 mins or when data is over the stale limit
+      var din = (!next.cancelled && age<=MIN.stale && typeof next.departsIn==='string')? /^(?:(\d{1,2}) hrs? )?(\d{1,3}) mins?$/.exec(next.departsIn) : null;
+      var sm = din? (+(din[1]||0))*60 + (+din[2]) : 0;
+      if(sm>0) tb.appendChild(el('span','chip'+(sm<=MIN.soon?' soon':''), 'In '+next.departsIn));
       tm.appendChild(tb);
       now.appendChild(tm);
 
