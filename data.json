@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T09:23:54.4855843Z",
+    "updated":  "2026-12-16T09:25:00.5948259Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E993ABC54DC5",
@@ -76,7 +76,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134",
                         "time":  "6:10 PM",
-                        "status":  "On Time",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -86,8 +86,8 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "6:10 PM",
-                        "status":  "Delayed",
-                        "retimed":  true,
+                        "status":  "Proceed to Gate",
+                        "retimed":  false,
                         "cancelled":  false
                     }
                 ]
