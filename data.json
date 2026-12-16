@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T12:34:55.4624721Z",
+    "updated":  "2026-12-16T12:36:01.2713156Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -57,6 +57,16 @@
                         "gate":  "131",
                         "time":  "9:50 PM",
                         "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 471",
+                        "destCode":  "BCD",
+                        "destCity":  "Bacolod",
+                        "gate":  "132",
+                        "time":  "9:17 PM",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
