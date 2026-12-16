@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T10:21:56.5032797Z",
+    "updated":  "2026-12-16T10:22:58.8037117Z",
     "test":  false,
     "keepPast":  false,
     "page":  "EEB749CDDDDB",
@@ -46,16 +46,6 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "6:50 PM",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 379",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
-                        "gate":  "133A",
-                        "time":  "6:20 PM",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
