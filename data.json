@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T10:55:57.3265693Z",
+    "updated":  "2026-12-16T10:56:59.4367189Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -49,16 +49,6 @@
                               }
                  },
     "flights":  [
-                    {
-                        "flightNumber":  "5J 391",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
-                        "gate":  "133B",
-                        "time":  "6:54 PM",
-                        "status":  "Gate Closed",
-                        "retimed":  true,
-                        "cancelled":  false
-                    },
                     {
                         "flightNumber":  "5J 981",
                         "destCode":  "DVO",
