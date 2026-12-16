@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T03:02:54.2372957Z",
+    "updated":  "2026-12-16T03:04:00.7203115Z",
     "test":  false,
     "keepPast":  false,
     "page":  "0459C51E81FB",
@@ -84,7 +84,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "11:30 AM",
-                        "status":  "Proceed to Gate",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
