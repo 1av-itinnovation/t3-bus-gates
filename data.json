@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T22:46:54.3477942Z",
+    "updated":  "2026-12-16T22:48:02.4749412Z",
     "test":  false,
     "keepPast":  false,
     "page":  "B2ECF8CDCB6D",
@@ -50,7 +50,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "6:48 AM",
-                        "departsIn":  "3 mins",
+                        "departsIn":  "1 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,19 +61,19 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "7:20 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 2901",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
+                        "flightNumber":  "5J 2507",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
                         "gate":  "133B",
-                        "time":  "6:45 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "7:50 AM",
+                        "departsIn":  "1 hr 3 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +83,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "7:10 AM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134B",
                         "time":  "7:59 AM",
-                        "departsIn":  "1 hr 14 mins",
+                        "departsIn":  "1 hr 12 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
