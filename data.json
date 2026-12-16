@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T15:48:55.0507562Z",
+    "updated":  "2026-12-16T15:49:59.5397882Z",
     "test":  false,
     "keepPast":  false,
     "page":  "B2ECF8CDCB6D",
@@ -50,9 +50,9 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "12:35 AM",
-                        "departsIn":  "48 mins",
-                        "status":  "Delayed",
-                        "retimed":  true,
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
+                        "retimed":  false,
                         "cancelled":  false
                     },
                     {
@@ -61,7 +61,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "11:49 PM",
-                        "departsIn":  "2 mins",
+                        "departsIn":  "0 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "12:30 AM",
-                        "departsIn":  "43 mins",
+                        "departsIn":  "41 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134A",
                         "time":  "12:25 AM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "36 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
