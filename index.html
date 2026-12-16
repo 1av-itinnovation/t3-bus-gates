@@ -302,7 +302,7 @@
       flt.appendChild(el('span','fno', next.flightNumber));
       // status exactly as the endpoint sends it (data over 30 min old: ask to confirm instead)
       var status = next.status;
-      if(old && !next.cancelled) status = TEXT.confirmGate;
+      if(old && !next.cancelled) status = '';   // old data: no status (5J has not confirmed it); the top notice asks to check the airport screens
       var crit = !old && /gate.?closed|cancel/i.test(status||'');   // 5J's own status
       if(status) flt.appendChild(el('span','st'+(crit?' crit':''), status));
       now.appendChild(flt);
