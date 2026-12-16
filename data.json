@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T10:25:57.5538197Z",
+    "updated":  "2026-12-16T10:27:00.6912304Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4DD5A90AA4E0",
@@ -55,9 +55,9 @@
                         "destCode":  "CGY",
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
-                        "time":  "6:49 PM",
+                        "time":  "6:54 PM",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
