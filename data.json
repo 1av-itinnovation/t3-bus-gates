@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T03:06:54.2812710Z",
+    "updated":  "2026-12-16T03:08:02.7281404Z",
     "test":  false,
     "keepPast":  false,
     "page":  "0459C51E81FB",
@@ -65,16 +65,6 @@
                         "gate":  "133A",
                         "time":  "11:35 AM",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 633",
-                        "destCode":  "PPS",
-                        "destCity":  "Puerto Princesa",
-                        "gate":  "133B",
-                        "time":  "11:05 AM",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
