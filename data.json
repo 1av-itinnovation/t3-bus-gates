@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T12:58:54.5012422Z",
+    "updated":  "2026-12-16T12:59:59.5132645Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -77,16 +77,6 @@
                         "gate":  "133A",
                         "time":  "9:12 PM",
                         "status":  "Proceed to Gate",
-                        "retimed":  true,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 559",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
-                        "gate":  "133B",
-                        "time":  "8:58 PM",
-                        "status":  "Gate Closed",
                         "retimed":  true,
                         "cancelled":  false
                     }
