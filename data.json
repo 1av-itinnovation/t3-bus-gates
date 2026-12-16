@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T03:28:54.3305386Z",
+    "updated":  "2026-12-16T03:30:01.2909927Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4A31ABB9BB2E",
@@ -55,6 +55,16 @@
                         "gate":  "133A",
                         "time":  "11:35 AM",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 453",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
+                        "gate":  "133B",
+                        "time":  "12:40 PM",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
