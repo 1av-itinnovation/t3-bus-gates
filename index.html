@@ -105,14 +105,39 @@
   .gate.chg .flt{ position:relative; }
   .gate.chg .flt::after{ content:''; position:absolute; inset:0; pointer-events:none; background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%); animation:sweep 1.8s ease-in-out var(--d,0s) 2 both; }
   @keyframes sweep{ from{ transform:translateX(-100%) } to{ transform:translateX(100%) } }
-  .gate.new .now{ animation:slidein .9s ease-out var(--d,0s) 1 both; }
+  .gate.new .now{ animation:slidein .9s ease-out calc(var(--d,0s) + .4s) 1 both; }
   @keyframes slidein{ from{ opacity:0; transform:translateX(60px) } to{ opacity:1; transform:none } }
   .badge .was .arr{ display:inline-block; margin-right:.25em; }
   .gate.chg .badge .was .arr{ animation:nudge 1.2s ease-in-out var(--d,0s) 4 both; }
   @keyframes nudge{ 0%,100%{ transform:translateX(0) } 50%{ transform:translateX(10px) } }
   /* Gate Closed / Cancelled: slow pulse (2.4 s, no flashing); text lines up with the flight number. --p keeps the beat steady */
   .flt .st.crit{ justify-self:start; margin-left:-.45em; padding:0 .45em; border-radius:6px; background:#fff; color:var(--red); animation:crit 2.4s ease-in-out var(--p,0s) infinite; }
-  @keyframes crit{ 0%,100%{ opacity:1 } 50%{ opacity:.55 } }</style>
+  @keyframes crit{ 0%,100%{ opacity:1 } 50%{ opacity:.55 } }
+
+  /* Opening on page load: a plane flies across, then the rows rise in (about 2.5 s) */
+  #stage{ position:relative; }
+  #intro{ position:absolute; inset:0; z-index:50; background:var(--blue); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; pointer-events:none; animation:introOut .5s ease-in 1.9s 1 both; }
+  #intro .sky{ position:relative; width:760px; height:150px; }
+  #intro .trail{ position:absolute; left:0; top:96px; width:100%; height:5px; background:repeating-linear-gradient(90deg, var(--accent) 0 20px, transparent 20px 36px); transform-origin:left center; animation:trail 1.5s ease-in-out 1 both; }
+  #intro .plane{ position:absolute; left:0; top:28px; fill:var(--accent); animation:planeFly 1.5s ease-in-out 1 both; }
+  #intro .t1{ font-size:66px; font-weight:800; margin-top:36px; animation:introText .6s ease-out .3s 1 both; }
+  #intro .t2{ font-size:30px; font-weight:600; color:var(--accent); margin-top:10px; animation:introText .6s ease-out .5s 1 both; }
+  @keyframes planeFly{ 0%{ transform:translateX(-140px); opacity:0 } 12%{ opacity:1 } 82%{ transform:translateX(620px); opacity:1 } 100%{ transform:translate(800px,-60px) rotate(-18deg); opacity:0 } }
+  @keyframes trail{ from{ transform:scaleX(0) } to{ transform:scaleX(1) } }
+  @keyframes introText{ from{ opacity:0; transform:translateY(18px) } to{ opacity:1; transform:none } }
+  @keyframes introOut{ to{ opacity:0; visibility:hidden } }
+  .gate.rise{ animation:rise .55s ease-out var(--r,0s) 1 both; }
+  @keyframes rise{ from{ opacity:0; transform:translateY(26px) } to{ opacity:1; transform:none } }
+
+  /* New flight at a gate: a plane flies across the row, then the flight slides in (once) */
+  .gate.new{ position:relative; }
+  .gate .fly{ position:absolute; left:0; right:0; top:50%; height:0; pointer-events:none; z-index:5; }
+  .gate .fly .pln{ position:absolute; left:0; top:-30px; width:60px; height:60px; animation:flyby 1.5s ease-in-out var(--d,0s) 1 both; }
+  .gate .fly .tr{ position:absolute; right:46px; top:28px; width:260px; height:4px; border-radius:2px; background:linear-gradient(90deg, rgba(251,225,34,0), var(--accent)); }
+  .gate .fly svg{ position:absolute; left:0; top:0; fill:var(--accent); filter:drop-shadow(0 3px 4px rgba(0,0,0,.35)); }
+  @keyframes flyby{ 0%{ transform:translateX(-90px); opacity:0 } 10%,88%{ opacity:1 } 100%{ transform:translateX(1040px); opacity:0 } }
+
+  @media (prefers-reduced-motion: reduce){ #intro, .gate .fly{ display:none } .gate.rise, .gate.new .now{ animation:none } }</style>
 </head>
 <body>
 <div id="wrap"><div id="stage">
@@ -147,6 +172,7 @@
   </div></section>
 
   <main id="gates"></main>
+  <div id="intro" aria-hidden="true"><div class="sky"><div class="trail"></div><svg class="plane" width="140" height="140" viewBox="0 0 24 24"><g transform="rotate(90 12 12)"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"></path></g></svg></div><div class="t1">Bus Gate Flights</div><div class="t2">NAIA Terminal 3 &middot; Departures</div></div>
 
   <footer>
     <div class="n1">
@@ -222,6 +248,8 @@
 
   // ---- Changes between data loads: new flight, or gate / time / status changed (kept 10 min) ----
   var CHANGE_KEY='t3-bus-gates-changes', CHANGE_MIN=10, GLOW_MS=60000;
+  var INTRO_AT=Date.now(), RISE_AT=1900, RISE_STEP=80;   // opening: rows rise in after the plane
+  setTimeout(function(){ var i=document.getElementById('intro'); if(i) i.parentNode.removeChild(i); }, 2600);
   var seen=null, changes={};
   try{ var sc=JSON.parse(localStorage.getItem(CHANGE_KEY)); if(sc && sc.seen && Date.now()-sc.at < 15*60000){ seen=sc.seen; changes=sc.changes||{}; } }catch(e){}
   function fkey(f){ return f.flightNumber+'|'+f.destCode; }
@@ -269,9 +297,11 @@
 
     var main = document.getElementById('gates');
     main.textContent = '';
-    GATES.forEach(function(g){
+    GATES.forEach(function(g, gi){
       var list = byGate[g];
       var card = el('div','gate');
+      var sinceOpen = Date.now()-INTRO_AT;   // rows rise in once, after the opening
+      if(sinceOpen < RISE_AT+RISE_STEP*GATES.length+600){ card.className+=' rise'; card.style.setProperty('--r', (RISE_AT+gi*RISE_STEP-sinceOpen)+'ms'); }
       // gate tile
       var badge = el('div','tile badge');
       var label = el('span','k','BUS GATE'); badge.appendChild(label);
@@ -296,6 +326,7 @@
       var next = list.filter(function(f){ return !f.cancelled && minsUntil(f.time)>=-MIN.late; })[0] || list[0];
       var ch = !old && changes[fkey(next)], since = ch? Date.now()-ch.at : Infinity;
       if(since < GLOW_MS){ card.className += ch.kind==='new'? ' new chg' : ' chg'; card.style.setProperty('--d', -since+'ms'); }
+      if(since < GLOW_MS && ch.kind==='new'){ var fly=el('div','fly'), pln=el('div','pln'); pln.appendChild(el('div','tr')); fly.appendChild(pln); var pl=el('div'); pl.innerHTML='<svg width="60" height="60" viewBox="0 0 24 24"><g transform="rotate(90 12 12)"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"></path></g></svg>'; pln.appendChild(pl.firstChild); card.appendChild(fly); }   // static icon, no data
       card.style.setProperty('--p', -(Date.now()%2400)+'ms');
       var now = el('div','now');
       var from = movedFrom(next);
