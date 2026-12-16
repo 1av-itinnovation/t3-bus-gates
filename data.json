@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T13:58:55.1243028Z",
+    "updated":  "2026-12-16T13:59:59.5813346Z",
     "test":  false,
     "keepPast":  false,
     "page":  "740C5A82E43C",
@@ -50,7 +50,7 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "10:50 PM",
-                        "departsIn":  "53 mins",
+                        "departsIn":  "51 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,9 +61,9 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "10:45 PM",
-                        "departsIn":  "48 mins",
-                        "status":  "Delayed",
-                        "retimed":  true,
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
+                        "retimed":  false,
                         "cancelled":  false
                     }
                 ]
