@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T03:30:54.3659475Z",
+    "updated":  "2026-12-16T03:32:57.6809933Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4A31ABB9BB2E",
@@ -38,55 +38,6 @@
                               }
                  },
     "flights":  [
-                    {
-                        "flightNumber":  "5J 957",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "131",
-                        "time":  "12:25 PM",
-                        "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 483",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
-                        "gate":  "133A",
-                        "time":  "11:35 AM",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 453",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
-                        "gate":  "133B",
-                        "time":  "12:40 PM",
-                        "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 911",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
-                        "gate":  "134A",
-                        "time":  "11:30 AM",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 783",
-                        "destCode":  "OZC",
-                        "destCity":  "Ozamiz",
-                        "gate":  "134B",
-                        "time":  "11:45 AM",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    }
+
                 ]
 }
