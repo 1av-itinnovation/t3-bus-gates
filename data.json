@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T03:20:54.6773124Z",
+    "updated":  "2026-12-16T03:22:00.9714926Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4A31ABB9BB2E",
@@ -44,16 +44,6 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "11:26 AM",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 451",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
-                        "gate":  "132",
-                        "time":  "11:20 AM",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
