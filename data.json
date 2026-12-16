@@ -1,8 +1,16 @@
 {
-    "updated":  "2026-12-16T10:33:55.1848170Z",
+    "updated":  "2026-12-16T10:35:02.3494062Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4DD5A90AA4E0",
+    "photos":  [
+                   "BCD",
+                   "CGY",
+                   "DVO",
+                   "ILO",
+                   "TAC",
+                   "TAG"
+               ],
     "settings":  {
                      "gates":  [
                                    "131",
