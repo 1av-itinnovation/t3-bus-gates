@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T10:03:54.7741444Z",
+    "updated":  "2026-12-16T10:05:01.1288471Z",
     "test":  false,
     "keepPast":  false,
     "page":  "A1CA30ABC8F7",
@@ -46,7 +46,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "6:50 PM",
-                        "status":  "On Time",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -56,7 +56,7 @@
                         "destCity":  "Bohol",
                         "gate":  "132",
                         "time":  "6:05 PM",
-                        "status":  "Proceed to Gate",
+                        "status":  "Gate Closed",
                         "retimed":  true,
                         "cancelled":  false
                     },
@@ -76,8 +76,8 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "6:49 PM",
-                        "status":  "Delayed",
-                        "retimed":  true,
+                        "status":  "Proceed to Gate",
+                        "retimed":  false,
                         "cancelled":  false
                     },
                     {
