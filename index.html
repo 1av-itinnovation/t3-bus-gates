@@ -101,10 +101,7 @@
   #stage.dense .badge{ width:232px; }
   #stage.dense .now{ grid-template-columns:minmax(0,1fr) 232px; }
 
-  /* Spotlight: for 12 s after a change the other rows turn pale grey, the changed row stays bright.
-     --d = time since the change, so animations don't restart on redraw */
-  .gate.dim{ animation:dim 12s ease-in-out var(--d,0s) 1 both; }
-  @keyframes dim{ 0%{ filter:none } 6%,82%{ filter:grayscale(1) contrast(.45) brightness(1.25) } 100%{ filter:none } }
+  /* Change animations. --d = time since the change, so they don't restart on redraw */
   .gate.chg .flt{ position:relative; }
   .gate.chg .flt::after{ content:''; position:absolute; inset:0; pointer-events:none; background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%); animation:sweep 1.8s ease-in-out var(--d,0s) 2 both; }
   @keyframes sweep{ from{ transform:translateX(-100%) } to{ transform:translateX(100%) } }
@@ -224,7 +221,7 @@
   function timeParts(t){ var m=/^(.*?)(\s*(AM|PM))?$/i.exec((t||'').trim()); return { main:(m?m[1]:t)||'', ap:(m&&m[3])?m[3].toUpperCase():'' }; }
 
   // ---- Changes between data loads: new flight, or gate / time / status changed (kept 10 min) ----
-  var CHANGE_KEY='t3-bus-gates-changes', CHANGE_MIN=10, GLOW_MS=60000, SPOT_MS=12000;
+  var CHANGE_KEY='t3-bus-gates-changes', CHANGE_MIN=10, GLOW_MS=60000;
   var seen=null, changes={};
   try{ var sc=JSON.parse(localStorage.getItem(CHANGE_KEY)); if(sc && sc.seen && Date.now()-sc.at < 15*60000){ seen=sc.seen; changes=sc.changes||{}; } }catch(e){}
   function fkey(f){ return f.flightNumber+'|'+f.destCode; }
@@ -319,7 +316,7 @@
 
       // time tile
       var tm = el('div','tile time');
-      tm.appendChild(el('span', 'tl'+(next.retimed||next.cancelled?' re':''), next.cancelled?'Cancelled':!next.retimed?'Departure':/delay/i.test(next.status||'')?'Delayed':'New Time'));
+      tm.appendChild(el('span', 'tl'+(next.retimed&&!next.cancelled?' re':''), next.retimed&&!next.cancelled?'New Time':'Departure'));   // status word stays in the flight tile only
       var tp = timeParts(next.time), tb = el('div','tb');
       var tv = el('span','tv'+(next.cancelled?' off':''), tp.main); tm.appendChild(tv);
       if(tp.ap) tv.appendChild(el('span','ap',tp.ap));
@@ -331,13 +328,6 @@
 
       card.appendChild(now);
       main.appendChild(card);
-    });
-    // spotlight: newest change in the last 12 s; other rows fade meanwhile
-    var newest=Infinity, k2;
-    if(!old) for(k2 in changes) newest=Math.min(newest, Date.now()-changes[k2].at);
-    if(newest < SPOT_MS) Array.prototype.forEach.call(main.children, function(c){
-      var d=c.style.getPropertyValue('--d'), s=d? -parseFloat(d) : Infinity;
-      if(!(s < SPOT_MS)){ c.className+=' dim'; c.style.setProperty('--d', -newest+'ms'); }
     });
   }
 
