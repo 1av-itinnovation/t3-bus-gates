@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T16:36:54.1824206Z",
+    "updated":  "2026-12-16T16:37:59.9920520Z",
     "test":  false,
     "keepPast":  false,
     "page":  "B2ECF8CDCB6D",
@@ -45,13 +45,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 967",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
+                        "flightNumber":  "5J 321",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
                         "gate":  "131",
-                        "time":  "12:35 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Proceed to Gate",
+                        "time":  "4:05 AM",
+                        "departsIn":  "3 hr 28 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,7 +61,7 @@
                         "destCity":  "Laoag",
                         "gate":  "132",
                         "time":  "3:40 AM",
-                        "departsIn":  "3 hr 5 mins",
+                        "departsIn":  "3 hr 3 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133A",
                         "time":  "4:00 AM",
-                        "departsIn":  "3 hr 25 mins",
+                        "departsIn":  "3 hr 23 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "3:55 AM",
-                        "departsIn":  "3 hr 20 mins",
+                        "departsIn":  "3 hr 18 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
