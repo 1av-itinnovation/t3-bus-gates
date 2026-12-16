@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T11:34:54.6628612Z",
+    "updated":  "2026-12-16T11:36:00.5985031Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -55,7 +55,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134B",
                         "time":  "8:20 PM",
-                        "status":  "On Time",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
