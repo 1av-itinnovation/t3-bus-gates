@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T12:42:54.3062518Z",
+    "updated":  "2026-12-16T12:44:00.5270832Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -75,9 +75,9 @@
                         "destCode":  "DVO",
                         "destCity":  "Davao",
                         "gate":  "133A",
-                        "time":  "9:02 PM",
+                        "time":  "9:12 PM",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
