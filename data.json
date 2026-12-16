@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T10:11:54.7815247Z",
+    "updated":  "2026-12-16T10:13:01.0790864Z",
     "test":  false,
     "keepPast":  false,
     "page":  "EEB749CDDDDB",
@@ -71,22 +71,12 @@
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 651",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
-                        "gate":  "134",
-                        "time":  "6:10 PM",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 461",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
+                        "flightNumber":  "5J 981",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
                         "gate":  "134A",
-                        "time":  "6:10 PM",
-                        "status":  "Gate Closed",
+                        "time":  "7:25 PM",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
