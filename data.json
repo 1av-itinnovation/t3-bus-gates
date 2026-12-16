@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T09:17:00.0975190Z",
+    "updated":  "2026-12-16T09:17:54.6065159Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E993ABC54DC5",
@@ -47,7 +47,7 @@
                         "gate":  "131",
                         "time":  "5:20 PM",
                         "status":  "Proceed to Gate",
-                        "retimed":  true,
+                        "retimed":  false,
                         "cancelled":  false
                     },
                     {
