@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T13:50:54.7264782Z",
+    "updated":  "2026-12-16T13:51:58.6600631Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -44,16 +44,6 @@
                               }
                  },
     "flights":  [
-                    {
-                        "flightNumber":  "5J 951",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "131",
-                        "time":  "9:50 PM",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
                     {
                         "flightNumber":  "5J 2269",
                         "destCode":  "ILO",
