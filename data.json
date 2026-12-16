@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T13:12:54.4738172Z",
+    "updated":  "2026-12-16T13:13:58.7546481Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -61,16 +61,6 @@
                         "gate":  "132",
                         "time":  "9:38 PM",
                         "status":  "Proceed to Gate",
-                        "retimed":  true,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 979",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "133A",
-                        "time":  "9:12 PM",
-                        "status":  "Gate Closed",
                         "retimed":  true,
                         "cancelled":  false
                     }
