@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T03:04:54.1839095Z",
+    "updated":  "2026-12-16T03:06:00.6282570Z",
     "test":  false,
     "keepPast":  false,
     "page":  "0459C51E81FB",
@@ -54,7 +54,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "11:20 AM",
-                        "status":  "Proceed to Gate",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -74,7 +74,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133B",
                         "time":  "11:05 AM",
-                        "status":  "Proceed to Gate",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
