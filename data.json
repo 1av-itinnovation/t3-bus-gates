@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T12:20:55.3379172Z",
+    "updated":  "2026-12-16T12:22:00.1939693Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -77,16 +77,6 @@
                         "gate":  "133B",
                         "time":  "8:57 PM",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 2715",
-                        "destCode":  "TAG",
-                        "destCity":  "Bohol",
-                        "gate":  "134B",
-                        "time":  "8:20 PM",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
