@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T17:00:54.5633618Z",
+    "updated":  "2026-12-16T17:01:59.3123089Z",
     "test":  false,
     "keepPast":  false,
     "page":  "B2ECF8CDCB6D",
@@ -50,7 +50,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "131",
                         "time":  "4:05 AM",
-                        "departsIn":  "3 hr 6 mins",
+                        "departsIn":  "3 hr 4 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Laoag",
                         "gate":  "132",
                         "time":  "3:40 AM",
-                        "departsIn":  "2 hr 41 mins",
+                        "departsIn":  "2 hr 39 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,9 +72,20 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133A",
                         "time":  "4:00 AM",
-                        "departsIn":  "3 hr 1 mins",
+                        "departsIn":  "2 hr 59 mins",
                         "status":  "On Time",
                         "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 563",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "133B",
+                        "time":  "4:32 AM",
+                        "departsIn":  "3 hr 31 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
@@ -83,7 +94,18 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "3:55 AM",
-                        "departsIn":  "2 hr 56 mins",
+                        "departsIn":  "2 hr 54 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 965",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
+                        "gate":  "134B",
+                        "time":  "4:25 AM",
+                        "departsIn":  "3 hr 24 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
