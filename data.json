@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T13:38:54.6320159Z",
+    "updated":  "2026-12-16T13:39:58.5012904Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -50,16 +50,6 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "9:50 PM",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 471",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
-                        "gate":  "132",
-                        "time":  "9:38 PM",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
