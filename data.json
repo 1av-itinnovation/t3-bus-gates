@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T13:40:54.7631965Z",
+    "updated":  "2026-12-16T13:41:59.3392103Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E5236582EF41",
@@ -52,6 +52,16 @@
                         "time":  "9:50 PM",
                         "status":  "Gate Closed",
                         "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 2269",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
+                        "gate":  "134A",
+                        "time":  "10:50 PM",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     }
                 ]
