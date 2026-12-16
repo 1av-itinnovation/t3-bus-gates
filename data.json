@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-16T09:21:54.7304570Z",
+    "updated":  "2026-12-16T09:23:00.7158569Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E993ABC54DC5",
@@ -41,22 +41,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 3105",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
-                        "gate":  "131",
-                        "time":  "5:20 PM",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 621",
                         "destCode":  "TAG",
                         "destCity":  "Bohol",
                         "gate":  "132",
                         "time":  "6:07 PM",
-                        "status":  "On Time",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
