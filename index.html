@@ -188,6 +188,11 @@
   #stage.land .empty .e1{ font-size:calc(30px*var(--s)); } #stage.land .empty .e2{ font-size:calc(22px*var(--s)); }
   #stage.land .empty .ic{ width:56px; height:56px; }
   #stage.land .gate .fly .pln{ animation-name:flybyWide; }
+  /* landscape photo: uncovered right behind the faster plane (steps match flybyWide), photo centred in the wide tile */
+  #stage.land .flt .bg{ animation-name:photoWide; }
+  #stage.land .flt .bg img{ object-position:50% 55%; }
+  @keyframes photoWide{ 0%,11.8%{ clip-path:inset(0 100% 0 0); opacity:1 } 13.2%{ clip-path:inset(0 94.5% 0 0); opacity:1 } 14.7%{ clip-path:inset(0 86.8% 0 0); opacity:1 } 16.2%{ clip-path:inset(0 78.5% 0 0); opacity:1 } 17.6%{ clip-path:inset(0 69.6% 0 0); opacity:1 } 19.1%{ clip-path:inset(0 60.2% 0 0); opacity:1 } 20.6%{ clip-path:inset(0 50.5% 0 0); opacity:1 } 22.1%{ clip-path:inset(0 40.6% 0 0); opacity:1 } 23.5%{ clip-path:inset(0 30.8% 0 0); opacity:1 } 25.0%{ clip-path:inset(0 21.1% 0 0); opacity:1 } 26.5%{ clip-path:inset(0 11.7% 0 0); opacity:1 } 27.9%{ clip-path:inset(0 2.8% 0 0); opacity:1 } 29.4%{ clip-path:inset(0 0 0 0); opacity:1 } 88.2%{ clip-path:inset(0 0 0 0); opacity:1; animation-timing-function:cubic-bezier(.4,0,.2,1) } 97.1%,100%{ clip-path:inset(0 0 0 0); opacity:0 } }
+  @media (prefers-reduced-motion: reduce){ #stage.land .flt .bg{ animation-name:photoFade } }
   @keyframes flybyWide{ 0%{ transform:translateX(-90px); opacity:0 } 10%,88%{ opacity:1 } 100%{ transform:translateX(1880px); opacity:0 } }
   #stage.land footer{ display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:48px; row-gap:4px; padding:12px 48px 14px; }
   #stage.land .n1, #stage.land .n2{ grid-column:1; font-size:22px; min-height:30px; }
