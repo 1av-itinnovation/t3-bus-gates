@@ -509,18 +509,23 @@
     });
   }
 
+  var loading=false;
   function load(){
+    if(loading) return; loading=true;   // one check at a time
     get(DATA_URL+'?t='+Date.now())
       .then(function(s){
         var p=JSON.parse(s);
         if(!p || !Array.isArray(p.flights)) throw new Error('bad data');
-        lastGood=p; lastLoadOk=Date.now(); loadFailed=false;
+        lastLoadOk=Date.now(); loadFailed=false;
+        // never go back to older data (e.g. a slower copy arriving late)
+        if(lastGood && Date.parse(p.updated) < Date.parse(lastGood.updated)) return;
+        lastGood=p;
         trackChanges(p);
         if(pageSeen===null) pageSeen=p.page||''; else if((p.page||'')!==pageSeen) pageChanged=true;   // new page published
         try{ localStorage.setItem(STORE_KEY, s); }catch(e){}
       })
       .catch(function(){ loadFailed=true; })
-      .then(function(){ refresh(); maybeReload(); });
+      .then(function(){ loading=false; refresh(); maybeReload(); });
   }
 
   // Reload on a new page, a long outage or daily at 3 AM (only when online)
@@ -538,7 +543,9 @@
   applySettings(lastGood); fit(); tickClock(); load();
   if(document.fonts && document.fonts.ready) document.fonts.ready.then(refresh);   // refit once the font loads
   setInterval(tickClock, 1000);
-  setInterval(load, 30000);})();
+  setInterval(load, 15000);   // new data is live about 20 s after each 5J reply
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden) load(); });   // phone reopened: check at once
+})();
 </script>
 </body>
 </html>
