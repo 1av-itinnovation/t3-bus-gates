@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T12:15:58.7613005Z",
+    "updated":  "2026-12-17T12:18:00.1881704Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "9:00 PM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Bohol",
                         "gate":  "133A",
                         "time":  "9:21 PM",
-                        "departsIn":  "1 hr 6 mins",
+                        "departsIn":  "1 hr 4 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false,
@@ -75,8 +75,19 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "8:35 PM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 2269",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
+                        "gate":  "134A",
+                        "time":  "9:50 PM",
+                        "departsIn":  "1 hr 33 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
