@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T22:30:01.1978338Z",
+    "updated":  "2026-12-17T22:32:01.3767818Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "131",
                         "time":  "6:50 AM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "7:30 AM",
-                        "departsIn":  "1 hr 1 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,30 +72,8 @@
                         "destCity":  "Bacolod",
                         "gate":  "133",
                         "time":  "7:10 AM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 703",
-                        "destCode":  "DPL",
-                        "destCity":  "Dipolog",
-                        "gate":  "133A",
-                        "time":  "6:30 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 504",
-                        "destCode":  "TUG",
-                        "destCity":  "Tuguegarao",
-                        "gate":  "133B",
-                        "time":  "6:30 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -105,7 +83,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134A",
                         "time":  "8:10 AM",
-                        "departsIn":  "1 hr 41 mins",
+                        "departsIn":  "1 hr 39 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -116,8 +94,8 @@
                         "destCity":  "Tacloban",
                         "gate":  "134B",
                         "time":  "6:45 AM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
