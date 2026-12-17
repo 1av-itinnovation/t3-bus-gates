@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T00:18:54.5284023Z",
+    "updated":  "2026-12-17T00:20:00.4709206Z",
     "test":  false,
     "keepPast":  false,
     "page":  "B2ECF8CDCB6D",
@@ -50,8 +50,19 @@
                         "destCity":  "General Santos",
                         "gate":  "131",
                         "time":  "8:25 AM",
-                        "departsIn":  "8 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 3103",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
+                        "gate":  "133A",
+                        "time":  "9:15 AM",
+                        "departsIn":  "56 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,8 +72,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "8:50 AM",
-                        "departsIn":  "33 mins",
+                        "departsIn":  "31 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 375",
+                        "destCode":  "RXS",
+                        "destCity":  "Roxas",
+                        "gate":  "134B",
+                        "time":  "9:15 AM",
+                        "departsIn":  "56 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
