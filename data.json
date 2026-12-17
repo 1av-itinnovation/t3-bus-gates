@@ -1,10 +1,28 @@
 {
-    "updated":  "2026-12-17T01:48:55.0950087Z",
+    "updated":  "2026-12-17T01:50:02.0462338Z",
     "test":  false,
     "keepPast":  false,
     "page":  "EFBDD72363C9",
     "photos":  [
-
+                   "BCD",
+                   "BXU",
+                   "CEB",
+                   "CGY",
+                   "CYZ",
+                   "DGT",
+                   "DPL",
+                   "DVO",
+                   "GES",
+                   "ILO",
+                   "OZC",
+                   "PAG",
+                   "PPS",
+                   "RXS",
+                   "TAC",
+                   "TAG",
+                   "TUG",
+                   "VRC",
+                   "ZAM"
                ],
     "photosVer":  "081A36B1",
     "settings":  {
@@ -50,7 +68,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "10:05 AM",
-                        "departsIn":  "18 mins",
+                        "departsIn":  "16 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +79,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133A",
                         "time":  "10:45 AM",
-                        "departsIn":  "58 mins",
+                        "departsIn":  "56 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +90,8 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "10:35 AM",
-                        "departsIn":  "48 mins",
-                        "status":  "On Time",
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +101,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134",
                         "time":  "10:15 AM",
-                        "departsIn":  "28 mins",
+                        "departsIn":  "26 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +112,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "10:25 AM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "36 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +123,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "134B",
                         "time":  "10:15 AM",
-                        "departsIn":  "28 mins",
+                        "departsIn":  "26 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
