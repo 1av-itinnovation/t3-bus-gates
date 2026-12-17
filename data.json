@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T08:52:01.9599923Z",
+    "updated":  "2026-12-17T08:54:01.3255132Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,8 +50,19 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "132",
                         "time":  "5:20 PM",
-                        "departsIn":  "29 mins",
+                        "departsIn":  "27 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 631",
+                        "destCode":  "DGT",
+                        "destCity":  "Dumaguete",
+                        "gate":  "133A",
+                        "time":  "6:05 PM",
+                        "departsIn":  "1 hr 12 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,7 +72,18 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "5:45 PM",
-                        "departsIn":  "54 mins",
+                        "departsIn":  "52 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 477",
+                        "destCode":  "BCD",
+                        "destCity":  "Bacolod",
+                        "gate":  "134A",
+                        "time":  "5:55 PM",
+                        "departsIn":  "1 hr 2 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
