@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T02:22:02.3579848Z",
+    "updated":  "2026-12-17T02:24:02.7751830Z",
     "test":  false,
     "keepPast":  false,
     "page":  "78A1BD59FCF2",
@@ -64,12 +64,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 467",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
+                        "gate":  "131",
+                        "time":  "11:20 AM",
+                        "departsIn":  "56 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 993",
                         "destCode":  "GES",
                         "destCity":  "General Santos",
                         "gate":  "132",
                         "time":  "10:55 AM",
-                        "departsIn":  "34 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -80,7 +91,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133A",
                         "time":  "10:45 AM",
-                        "departsIn":  "24 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -91,7 +102,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "10:35 AM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -102,8 +113,8 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "10:25 AM",
-                        "departsIn":  "4 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "2 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -113,7 +124,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134B",
                         "time":  "11:05 AM",
-                        "departsIn":  "44 mins",
+                        "departsIn":  "42 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
