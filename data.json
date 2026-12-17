@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T07:42:02.3029962Z",
+    "updated":  "2026-12-17T07:44:02.9353713Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,15 +45,29 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 449",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
+                        "flightNumber":  "5J 657",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
                         "gate":  "131",
-                        "time":  "4:45 PM",
-                        "departsIn":  "1 hr 4 mins",
+                        "time":  "4:50 PM",
+                        "departsIn":  "1 hr 6 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 449",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
+                        "gate":  "132",
+                        "time":  "4:45 PM",
+                        "departsIn":  "1 hr 1 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false,
+                        "movedFrom":  [
+                                          "131"
+                                      ]
                     },
                     {
                         "flightNumber":  "5J 1833",
@@ -61,7 +75,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133A",
                         "time":  "4:05 PM",
-                        "departsIn":  "24 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +86,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "3:45 PM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +97,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "4:15 PM",
-                        "departsIn":  "34 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +108,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134B",
                         "time":  "4:10 PM",
-                        "departsIn":  "29 mins",
+                        "departsIn":  "27 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
