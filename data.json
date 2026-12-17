@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T14:45:59.1117716Z",
+    "updated":  "2026-12-17T14:47:58.9366394Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,19 +50,8 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "11:15 PM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 951",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "132",
-                        "time":  "10:45 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +61,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "10:50 PM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +72,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "11:40 PM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "53 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false,
@@ -97,7 +86,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134",
                         "time":  "12:00 AM",
-                        "departsIn":  "1 hr 15 mins",
+                        "departsIn":  "1 hr 13 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
