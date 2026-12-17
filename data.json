@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T00:00:55.2228717Z",
+    "updated":  "2026-12-17T00:02:03.5374487Z",
     "test":  false,
     "keepPast":  false,
     "page":  "B2ECF8CDCB6D",
@@ -50,7 +50,7 @@
                         "destCity":  "General Santos",
                         "gate":  "131",
                         "time":  "8:25 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,8 +61,8 @@
                         "destCity":  "Cebu",
                         "gate":  "133",
                         "time":  "8:05 AM",
-                        "departsIn":  "6 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "4 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +72,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "8:15 AM",
-                        "departsIn":  "16 mins",
+                        "departsIn":  "14 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,19 +83,19 @@
                         "destCity":  "Virac",
                         "gate":  "134",
                         "time":  "8:10 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 475",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
+                        "flightNumber":  "5J 623",
+                        "destCode":  "DGT",
+                        "destCity":  "Dumaguete",
                         "gate":  "134B",
-                        "time":  "7:59 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "8:05 AM",
+                        "departsIn":  "4 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
