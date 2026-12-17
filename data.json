@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T07:18:01.6614096Z",
+    "updated":  "2026-12-17T07:20:03.4902280Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "131",
                         "time":  "3:20 PM",
-                        "departsIn":  "3 mins",
+                        "departsIn":  "1 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "132",
                         "time":  "3:37 PM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "17 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +72,8 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133A",
                         "time":  "4:05 PM",
-                        "departsIn":  "48 mins",
-                        "status":  "On Time",
+                        "departsIn":  "45 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,8 +83,19 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "3:45 PM",
-                        "departsIn":  "28 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 457",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
+                        "gate":  "134A",
+                        "time":  "4:15 PM",
+                        "departsIn":  "55 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +105,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134B",
                         "time":  "4:10 PM",
-                        "departsIn":  "53 mins",
+                        "departsIn":  "50 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
