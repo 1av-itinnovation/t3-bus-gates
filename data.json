@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T02:16:01.4307308Z",
+    "updated":  "2026-12-17T02:18:01.1475055Z",
     "test":  false,
     "keepPast":  false,
     "page":  "78A1BD59FCF2",
@@ -69,7 +69,7 @@
                         "destCity":  "General Santos",
                         "gate":  "132",
                         "time":  "10:55 AM",
-                        "departsIn":  "40 mins",
+                        "departsIn":  "38 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -80,7 +80,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133A",
                         "time":  "10:45 AM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -91,19 +91,8 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "10:35 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 897",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
-                        "gate":  "134",
-                        "time":  "10:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -113,19 +102,19 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "10:25 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 506",
-                        "destCode":  "TUG",
-                        "destCity":  "Tuguegarao",
+                        "flightNumber":  "5J 791",
+                        "destCode":  "BXU",
+                        "destCity":  "Butuan",
                         "gate":  "134B",
-                        "time":  "10:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "11:05 AM",
+                        "departsIn":  "48 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
