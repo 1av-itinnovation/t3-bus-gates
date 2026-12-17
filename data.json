@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T01:52:55.3595573Z",
+    "updated":  "2026-12-17T01:54:02.4264363Z",
     "test":  false,
     "keepPast":  false,
     "page":  "EFBDD72363C9",
@@ -68,7 +68,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "10:05 AM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -79,7 +79,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133A",
                         "time":  "10:45 AM",
-                        "departsIn":  "54 mins",
+                        "departsIn":  "51 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -90,7 +90,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "10:35 AM",
-                        "departsIn":  "44 mins",
+                        "departsIn":  "42 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -101,7 +101,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134",
                         "time":  "10:15 AM",
-                        "departsIn":  "24 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -112,7 +112,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "10:25 AM",
-                        "departsIn":  "34 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -123,7 +123,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "134B",
                         "time":  "10:15 AM",
-                        "departsIn":  "24 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
