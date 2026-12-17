@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T05:54:01.8388824Z",
+    "updated":  "2026-12-17T05:56:02.7517425Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "131",
                         "time":  "2:20 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "132",
                         "time":  "1:55 PM",
-                        "departsIn":  "2 mins",
+                        "departsIn":  "0 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
                         "time":  "2:10 PM",
-                        "departsIn":  "17 mins",
+                        "departsIn":  "15 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133B",
                         "time":  "2:17 PM",
-                        "departsIn":  "24 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134A",
                         "time":  "2:20 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
