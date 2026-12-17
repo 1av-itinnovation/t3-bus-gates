@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T03:36:04.0811921Z",
+    "updated":  "2026-12-17T03:38:02.4494705Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -49,10 +49,10 @@
                         "destCode":  "MPH",
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "131",
-                        "time":  "12:20 PM",
-                        "departsIn":  "44 mins",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
+                        "time":  "12:31 PM",
+                        "departsIn":  "54 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
@@ -61,19 +61,8 @@
                         "destCity":  "Cauayan",
                         "gate":  "133",
                         "time":  "11:55 AM",
-                        "departsIn":  "19 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 483",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
-                        "gate":  "133B",
-                        "time":  "11:35 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +72,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "134B",
                         "time":  "11:45 AM",
-                        "departsIn":  "9 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
