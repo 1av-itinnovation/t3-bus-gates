@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T08:38:01.3964408Z",
+    "updated":  "2026-12-17T08:40:02.2534963Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "131",
                         "time":  "4:50 PM",
-                        "departsIn":  "13 mins",
+                        "departsIn":  "11 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "4:45 PM",
-                        "departsIn":  "8 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false,
@@ -75,8 +75,19 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "4:50 PM",
-                        "departsIn":  "13 mins",
+                        "departsIn":  "11 mins",
                         "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 569",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "133B",
+                        "time":  "5:45 PM",
+                        "departsIn":  "1 hr 6 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
