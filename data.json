@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T10:11:59.5930505Z",
+    "updated":  "2026-12-17T10:13:59.1846611Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "6:20 PM",
-                        "departsIn":  "9 mins",
+                        "departsIn":  "7 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "132",
                         "time":  "6:38 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "6:55 PM",
-                        "departsIn":  "44 mins",
+                        "departsIn":  "42 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133B",
                         "time":  "6:25 PM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "6:40 PM",
-                        "departsIn":  "29 mins",
+                        "departsIn":  "27 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
