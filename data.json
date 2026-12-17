@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T13:00:00.9220405Z",
+    "updated":  "2026-12-17T13:02:05.2704300Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,13 +45,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 471",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
-                        "gate":  "131",
-                        "time":  "9:00 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "flightNumber":  "5J 951",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
+                        "gate":  "132",
+                        "time":  "10:45 PM",
+                        "departsIn":  "1 hr 43 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,7 +61,7 @@
                         "destCity":  "Bohol",
                         "gate":  "133A",
                         "time":  "9:21 PM",
-                        "departsIn":  "22 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false,
@@ -75,7 +75,7 @@
                         "destCity":  "Bohol",
                         "gate":  "133B",
                         "time":  "9:30 PM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -86,7 +86,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "9:50 PM",
-                        "departsIn":  "51 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
