@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T11:43:59.8585898Z",
+    "updated":  "2026-12-17T11:46:00.3957652Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "9:00 PM",
-                        "departsIn":  "1 hr 17 mins",
+                        "departsIn":  "1 hr 15 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "132",
                         "time":  "8:10 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -71,10 +71,10 @@
                         "destCode":  "TAG",
                         "destCity":  "Bohol",
                         "gate":  "133",
-                        "time":  "8:20 PM",
-                        "departsIn":  "37 mins",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
+                        "time":  "9:20 PM",
+                        "departsIn":  "1 hr 35 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
@@ -83,7 +83,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "8:35 PM",
-                        "departsIn":  "52 mins",
+                        "departsIn":  "50 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "7:50 PM",
-                        "departsIn":  "7 mins",
+                        "departsIn":  "5 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
