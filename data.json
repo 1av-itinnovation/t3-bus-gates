@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T16:30:00.8558596Z",
+    "updated":  "2026-12-17T16:32:00.1408758Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,13 +45,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 967",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
+                        "flightNumber":  "5J 2515",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
                         "gate":  "132",
-                        "time":  "12:30 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "2:45 AM",
+                        "departsIn":  "2 hr 14 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
