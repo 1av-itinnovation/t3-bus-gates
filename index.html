@@ -13,7 +13,7 @@
   :root{ --yellow:#F6DF45; --blue:#0068D0; --blue-d:#004FA0; --accent:#FBE122; --red:#D0021B; --ink:#333; --muted:#555; }
   *{ box-sizing:border-box; }
   html,body{ margin:0; height:100%; background:#000; font-family:'Open Sans',system-ui,sans-serif; font-variant-numeric:tabular-nums; overflow:hidden; }
-  #wrap{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; }
+  #wrap{ position:fixed; top:0; right:0; bottom:0; left:0; display:flex; align-items:center; justify-content:center; }
   /* 1080x1920 design, scaled to fit the screen */
   #stage{ width:1080px; height:1920px; transform-origin:center center; background:var(--yellow); color:var(--ink); display:flex; flex-direction:column; }
 
@@ -65,13 +65,13 @@
      (photos from the Cebu Pacific website, stored in assets/cities) */
   .flt.pv{ position:relative; }
   .flt.pv > span{ position:relative; z-index:1; text-shadow:0 2px 6px rgba(0,0,0,.55); }
-  .flt .bg{ position:absolute; inset:0; z-index:0; pointer-events:none; animation:photo 3.4s linear var(--v,var(--d,0s)) 1 both; }
+  .flt .bg{ position:absolute; top:0; right:0; bottom:0; left:0; z-index:0; pointer-events:none; animation:photo 4.9s linear var(--v,var(--d,0s)) 1 both; }
   .flt .bg img{ display:block; width:100%; height:100%; object-fit:cover; }
-  .flt .bg::after{ content:''; position:absolute; inset:0; background:linear-gradient(90deg, rgba(0,50,120,.70), rgba(0,50,120,.25) 70%, rgba(0,50,120,.10)); }
-  /* 0.36-1.08 s uncovered behind the plane, held, then a fast fade back to blue (3.0-3.3 s) */
-  @keyframes photo{ 0%,10.6%{ clip-path:inset(0 100% 0 0); opacity:1; animation-timing-function:ease-in-out } 31.8%{ clip-path:inset(0 0 0 0); opacity:1 } 88.2%{ clip-path:inset(0 0 0 0); opacity:1; animation-timing-function:cubic-bezier(.4,0,.2,1) } 97.1%,100%{ clip-path:inset(0 0 0 0); opacity:0 } }
+  .flt .bg::after{ content:''; position:absolute; top:0; right:0; bottom:0; left:0; background:linear-gradient(90deg, rgba(0,50,120,.70), rgba(0,50,120,.25) 70%, rgba(0,50,120,.10)); }
+  /* 0.36-1.08 s uncovered behind the plane, held about 3.5 s, then a fast fade back to blue (4.5-4.8 s) */
+  @keyframes photo{ 0%,7.3%{ clip-path:inset(0 100% 0 0); opacity:1; animation-timing-function:ease-in-out } 22.0%{ clip-path:inset(0 0 0 0); opacity:1 } 91.8%{ clip-path:inset(0 0 0 0); opacity:1; animation-timing-function:cubic-bezier(.4,0,.2,1) } 98.0%,100%{ clip-path:inset(0 0 0 0); opacity:0 } }
   /* screens set to reduce animations: the photo just fades in and out (no movement) */
-  @keyframes photoFade{ 0%,10.6%{ opacity:0 } 31.8%,88.2%{ opacity:1; animation-timing-function:cubic-bezier(.4,0,.2,1) } 97.1%,100%{ opacity:0 } }
+  @keyframes photoFade{ 0%,7.3%{ opacity:0 } 22.0%,91.8%{ opacity:1; animation-timing-function:cubic-bezier(.4,0,.2,1) } 98.0%,100%{ opacity:0 } }
   @media (prefers-reduced-motion: reduce){ .flt .bg{ animation-name:photoFade } }
   .flt .city{ font-size:calc(26px*var(--s)); font-weight:700; overflow:hidden; text-overflow:ellipsis; }
   .flt .code{ font-weight:600; opacity:.9; }
@@ -115,7 +115,7 @@
 
   /* Change animations. --d = time since the change, so they don't restart on redraw */
   .gate.chg .flt{ position:relative; }
-  .gate.chg .flt::after{ content:''; position:absolute; inset:0; pointer-events:none; background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%); animation:sweep 1.8s ease-in-out var(--d,0s) 2 both; }
+  .gate.chg .flt::after{ content:''; position:absolute; top:0; right:0; bottom:0; left:0; pointer-events:none; background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%); animation:sweep 1.8s ease-in-out var(--d,0s) 2 both; }
   @keyframes sweep{ from{ transform:translateX(-100%) } to{ transform:translateX(100%) } }
   .gate.new .now{ animation:slidein .9s ease-out calc(var(--d,0s) + .4s) 1 both; }
   @keyframes slidein{ from{ opacity:0; transform:translateX(60px) } to{ opacity:1; transform:none } }
@@ -128,7 +128,7 @@
 
   /* Opening on page load: a plane flies across, then the rows rise in (about 2.5 s) */
   #stage{ position:relative; }
-  #intro{ position:absolute; inset:0; z-index:50; background:var(--blue); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; pointer-events:none; animation:introOut .5s ease-in 1.9s 1 both; }
+  #intro{ position:absolute; top:0; right:0; bottom:0; left:0; z-index:50; background:var(--blue); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; pointer-events:none; animation:introOut .5s ease-in 1.9s 1 both; }
   #intro .sky{ position:relative; width:760px; height:150px; }
   #intro .trail{ position:absolute; left:0; top:96px; width:100%; height:5px; background:repeating-linear-gradient(90deg, var(--accent) 0 20px, transparent 20px 36px); transform-origin:left center; animation:trail 1.5s ease-in-out 1 both; }
   #intro .plane{ position:absolute; left:0; top:28px; fill:var(--accent); animation:planeFly 1.5s ease-in-out 1 both; }
@@ -191,7 +191,7 @@
   /* landscape photo: uncovered right behind the faster plane (steps match flybyWide), photo centred in the wide tile */
   #stage.land .flt .bg{ animation-name:photoWide; }
   #stage.land .flt .bg img{ object-position:50% 55%; }
-  @keyframes photoWide{ 0%,11.8%{ clip-path:inset(0 100% 0 0); opacity:1 } 13.2%{ clip-path:inset(0 94.5% 0 0); opacity:1 } 14.7%{ clip-path:inset(0 86.8% 0 0); opacity:1 } 16.2%{ clip-path:inset(0 78.5% 0 0); opacity:1 } 17.6%{ clip-path:inset(0 69.6% 0 0); opacity:1 } 19.1%{ clip-path:inset(0 60.2% 0 0); opacity:1 } 20.6%{ clip-path:inset(0 50.5% 0 0); opacity:1 } 22.1%{ clip-path:inset(0 40.6% 0 0); opacity:1 } 23.5%{ clip-path:inset(0 30.8% 0 0); opacity:1 } 25.0%{ clip-path:inset(0 21.1% 0 0); opacity:1 } 26.5%{ clip-path:inset(0 11.7% 0 0); opacity:1 } 27.9%{ clip-path:inset(0 2.8% 0 0); opacity:1 } 29.4%{ clip-path:inset(0 0 0 0); opacity:1 } 88.2%{ clip-path:inset(0 0 0 0); opacity:1; animation-timing-function:cubic-bezier(.4,0,.2,1) } 97.1%,100%{ clip-path:inset(0 0 0 0); opacity:0 } }
+  @keyframes photoWide{ 0%,8.2%{ clip-path:inset(0 100% 0 0); opacity:1 } 9.2%{ clip-path:inset(0 94.5% 0 0); opacity:1 } 10.2%{ clip-path:inset(0 86.8% 0 0); opacity:1 } 11.2%{ clip-path:inset(0 78.5% 0 0); opacity:1 } 12.2%{ clip-path:inset(0 69.6% 0 0); opacity:1 } 13.3%{ clip-path:inset(0 60.2% 0 0); opacity:1 } 14.3%{ clip-path:inset(0 50.5% 0 0); opacity:1 } 15.3%{ clip-path:inset(0 40.6% 0 0); opacity:1 } 16.3%{ clip-path:inset(0 30.8% 0 0); opacity:1 } 17.3%{ clip-path:inset(0 21.1% 0 0); opacity:1 } 18.4%{ clip-path:inset(0 11.7% 0 0); opacity:1 } 19.4%{ clip-path:inset(0 2.8% 0 0); opacity:1 } 20.4%{ clip-path:inset(0 0 0 0); opacity:1 } 91.8%{ clip-path:inset(0 0 0 0); opacity:1; animation-timing-function:cubic-bezier(.4,0,.2,1) } 98.0%,100%{ clip-path:inset(0 0 0 0); opacity:0 } }
   @media (prefers-reduced-motion: reduce){ #stage.land .flt .bg{ animation-name:photoFade } }
   @keyframes flybyWide{ 0%{ transform:translateX(-90px); opacity:0 } 10%,88%{ opacity:1 } 100%{ transform:translateX(1880px); opacity:0 } }
   #stage.land footer{ display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:48px; row-gap:4px; padding:12px 48px 14px; }
@@ -499,10 +499,14 @@
   }
 
   function get(url){
-    var ctl=new AbortController(), timer=setTimeout(function(){ ctl.abort(); }, LOAD_TIMEOUT_MS);
-    return fetch(url, {cache:'no-store', signal:ctl.signal})
-      .then(function(r){ if(!r.ok) throw new Error('http '+r.status); return r.text(); })
-      .finally(function(){ clearTimeout(timer); });
+    // works on older screen browsers too (no AbortController or finally needed)
+    return new Promise(function(ok, fail){
+      var ctl=(typeof AbortController==='function')? new AbortController() : null, done=false;
+      var timer=setTimeout(function(){ if(done) return; done=true; if(ctl) ctl.abort(); fail(new Error('timeout')); }, LOAD_TIMEOUT_MS);
+      fetch(url, ctl? {cache:'no-store', signal:ctl.signal} : {cache:'no-store'})
+        .then(function(r){ if(!r.ok) throw new Error('http '+r.status); return r.text(); })
+        .then(function(s){ if(!done){ done=true; clearTimeout(timer); ok(s); } }, function(e){ if(!done){ done=true; clearTimeout(timer); fail(e); } });
+    });
   }
 
   function load(){
