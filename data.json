@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T22:26:01.3650303Z",
+    "updated":  "2026-12-17T22:28:01.3320239Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "131",
                         "time":  "6:50 AM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "7:30 AM",
-                        "departsIn":  "1 hr 5 mins",
+                        "departsIn":  "1 hr 3 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133",
                         "time":  "7:10 AM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Dipolog",
                         "gate":  "133A",
                         "time":  "6:30 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "133B",
                         "time":  "6:30 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -104,10 +104,10 @@
                         "destCode":  "CGY",
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134A",
-                        "time":  "7:20 AM",
-                        "departsIn":  "55 mins",
-                        "status":  "On Time",
-                        "retimed":  false,
+                        "time":  "8:10 AM",
+                        "departsIn":  "1 hr 43 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
@@ -116,7 +116,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134B",
                         "time":  "6:45 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
