@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T03:52:02.2763660Z",
+    "updated":  "2026-12-17T03:54:02.5437357Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -49,8 +49,8 @@
                         "destCode":  "MPH",
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "131",
-                        "time":  "12:31 PM",
-                        "departsIn":  "40 mins",
+                        "time":  "12:21 PM",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "12:40 PM",
-                        "departsIn":  "49 mins",
+                        "departsIn":  "47 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "133",
                         "time":  "11:55 AM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
