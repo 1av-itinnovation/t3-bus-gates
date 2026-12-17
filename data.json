@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T00:50:54.5441830Z",
+    "updated":  "2026-12-17T00:52:02.6080157Z",
     "test":  false,
     "keepPast":  false,
     "page":  "B2ECF8CDCB6D",
@@ -50,7 +50,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "132",
                         "time":  "9:20 AM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,19 +61,19 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "9:15 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 899",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
+                        "flightNumber":  "5J 635",
+                        "destCode":  "PPS",
+                        "destCity":  "Puerto Princesa",
                         "gate":  "134A",
-                        "time":  "8:50 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "9:35 AM",
+                        "departsIn":  "44 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +83,7 @@
                         "destCity":  "Roxas",
                         "gate":  "134B",
                         "time":  "9:15 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
