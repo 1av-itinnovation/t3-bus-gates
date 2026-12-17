@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T04:48:01.2924147Z",
+    "updated":  "2026-12-17T04:50:03.8585064Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "131",
                         "time":  "1:15 PM",
-                        "departsIn":  "28 mins",
+                        "departsIn":  "26 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "132",
                         "time":  "1:55 PM",
-                        "departsIn":  "1 hr 8 mins",
+                        "departsIn":  "1 hr 6 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +72,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "1:10 PM",
-                        "departsIn":  "23 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 327",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
+                        "gate":  "133B",
+                        "time":  "2:00 PM",
+                        "departsIn":  "1 hr 11 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +94,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134A",
                         "time":  "1:05 PM",
-                        "departsIn":  "18 mins",
+                        "departsIn":  "16 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
