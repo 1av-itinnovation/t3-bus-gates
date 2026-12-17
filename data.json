@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T03:20:01.7245026Z",
+    "updated":  "2026-12-17T03:22:01.8360343Z",
     "test":  false,
     "keepPast":  false,
     "page":  "78A1BD59FCF2",
@@ -45,23 +45,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 467",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
-                        "gate":  "131",
-                        "time":  "11:20 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 192",
                         "destCode":  "CYZ",
                         "destCity":  "Cauayan",
                         "gate":  "133",
                         "time":  "11:55 AM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +61,8 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "11:35 AM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +72,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "11:30 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +83,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "134B",
                         "time":  "11:45 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
