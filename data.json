@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T11:14:02.0058921Z",
+    "updated":  "2026-12-17T11:16:01.4611169Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,12 +45,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 471",
+                        "destCode":  "BCD",
+                        "destCity":  "Bacolod",
+                        "gate":  "131",
+                        "time":  "9:00 PM",
+                        "departsIn":  "1 hr 45 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 651",
                         "destCode":  "TAC",
                         "destCity":  "Tacloban",
                         "gate":  "132",
                         "time":  "8:10 PM",
-                        "departsIn":  "57 mins",
+                        "departsIn":  "55 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -61,7 +72,18 @@
                         "destCity":  "Bohol",
                         "gate":  "133",
                         "time":  "8:20 PM",
-                        "departsIn":  "1 hr 6 mins",
+                        "departsIn":  "1 hr 5 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 567",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "133B",
+                        "time":  "8:35 PM",
+                        "departsIn":  "1 hr 20 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -71,8 +93,8 @@
                         "destCode":  "ILO",
                         "destCity":  "Iloilo",
                         "gate":  "134A",
-                        "time":  "7:52 PM",
-                        "departsIn":  "39 mins",
+                        "time":  "7:50 PM",
+                        "departsIn":  "35 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
