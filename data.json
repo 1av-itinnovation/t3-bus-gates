@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T08:46:02.5082568Z",
+    "updated":  "2026-12-17T08:48:02.2775910Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,24 +50,21 @@
                         "destCity":  "Tacloban",
                         "gate":  "131",
                         "time":  "4:50 PM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 449",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
+                        "flightNumber":  "5J 1721",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
                         "gate":  "132",
-                        "time":  "4:45 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "5:20 PM",
+                        "departsIn":  "33 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
-                        "cancelled":  false,
-                        "movedFrom":  [
-                                          "131"
-                                      ]
+                        "cancelled":  false
                     },
                     {
                         "flightNumber":  "5J 391",
@@ -75,7 +72,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "4:50 PM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -86,7 +83,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "5:45 PM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
