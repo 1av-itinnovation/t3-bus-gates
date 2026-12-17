@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T08:54:01.3255132Z",
+    "updated":  "2026-12-17T08:56:03.1762909Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,12 +45,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 379",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
+                        "gate":  "131",
+                        "time":  "6:20 PM",
+                        "departsIn":  "1 hr 24 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 1721",
                         "destCode":  "DRP",
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "132",
                         "time":  "5:20 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +72,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
                         "time":  "6:05 PM",
-                        "departsIn":  "1 hr 12 mins",
+                        "departsIn":  "1 hr 9 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +83,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "5:45 PM",
-                        "departsIn":  "52 mins",
+                        "departsIn":  "49 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +94,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "5:55 PM",
-                        "departsIn":  "1 hr 2 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
