@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T06:18:03.3626272Z",
+    "updated":  "2026-12-17T06:20:02.3622056Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "131",
                         "time":  "2:20 PM",
-                        "departsIn":  "3 mins",
+                        "departsIn":  "1 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "132",
                         "time":  "2:55 PM",
-                        "departsIn":  "37 mins",
+                        "departsIn":  "36 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,19 +72,19 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "3:10 PM",
-                        "departsIn":  "52 mins",
+                        "departsIn":  "51 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 327",
-                        "destCode":  "DRP",
-                        "destCity":  "Legazpi (Daraga)",
+                        "flightNumber":  "5J 857",
+                        "destCode":  "ZAM",
+                        "destCity":  "Zamboanga",
                         "gate":  "133B",
-                        "time":  "2:17 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "2:55 PM",
+                        "departsIn":  "36 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +94,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134A",
                         "time":  "2:20 PM",
-                        "departsIn":  "3 mins",
+                        "departsIn":  "1 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +105,7 @@
                         "destCity":  "Roxas",
                         "gate":  "134B",
                         "time":  "3:02 PM",
-                        "departsIn":  "44 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
