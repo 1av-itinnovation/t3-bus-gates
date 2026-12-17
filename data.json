@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T00:24:54.6931403Z",
+    "updated":  "2026-12-17T00:26:01.1829691Z",
     "test":  false,
     "keepPast":  false,
     "page":  "B2ECF8CDCB6D",
@@ -50,7 +50,7 @@
                         "destCity":  "General Santos",
                         "gate":  "131",
                         "time":  "8:25 AM",
-                        "departsIn":  "2 mins",
+                        "departsIn":  "0 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "9:15 AM",
-                        "departsIn":  "52 mins",
+                        "departsIn":  "50 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Virac",
                         "gate":  "134",
                         "time":  "8:40 AM",
-                        "departsIn":  "17 mins",
+                        "departsIn":  "15 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "8:50 AM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Roxas",
                         "gate":  "134B",
                         "time":  "9:15 AM",
-                        "departsIn":  "52 mins",
+                        "departsIn":  "50 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
