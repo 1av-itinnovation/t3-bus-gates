@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T11:12:00.9030999Z",
+    "updated":  "2026-12-17T11:14:02.0058921Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "132",
                         "time":  "8:10 PM",
-                        "departsIn":  "59 mins",
+                        "departsIn":  "57 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Bohol",
                         "gate":  "133",
                         "time":  "8:20 PM",
-                        "departsIn":  "1 hr 9 mins",
+                        "departsIn":  "1 hr 6 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "7:52 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
