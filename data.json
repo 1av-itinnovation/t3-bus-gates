@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T02:36:06.9020328Z",
+    "updated":  "2026-12-17T02:38:01.5362081Z",
     "test":  false,
     "keepPast":  false,
     "page":  "78A1BD59FCF2",
@@ -50,7 +50,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "131",
                         "time":  "11:20 AM",
-                        "departsIn":  "44 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "General Santos",
                         "gate":  "132",
                         "time":  "10:55 AM",
-                        "departsIn":  "19 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,19 +72,8 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133A",
                         "time":  "10:45 AM",
-                        "departsIn":  "9 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 789",
-                        "destCode":  "BXU",
-                        "destCity":  "Butuan",
-                        "gate":  "133B",
-                        "time":  "10:35 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +83,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134B",
                         "time":  "11:05 AM",
-                        "departsIn":  "29 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
