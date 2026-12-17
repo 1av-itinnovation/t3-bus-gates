@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-17T20:38:01.9708661Z",
+    "updated":  "2026-12-17T20:40:01.8652682Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "5:15 AM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "36 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "5:10 AM",
-                        "departsIn":  "33 mins",
+                        "departsIn":  "31 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +72,8 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133A",
                         "time":  "5:25 AM",
-                        "departsIn":  "48 mins",
-                        "status":  "On Time",
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +83,7 @@
                         "destCity":  "Roxas",
                         "gate":  "133B",
                         "time":  "5:50 AM",
-                        "departsIn":  "1 hr 13 mins",
+                        "departsIn":  "1 hr 11 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "5:40 AM",
-                        "departsIn":  "1 hr 3 mins",
+                        "departsIn":  "1 hr 1 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +105,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "134B",
                         "time":  "5:10 AM",
-                        "departsIn":  "33 mins",
+                        "departsIn":  "31 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
