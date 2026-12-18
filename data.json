@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T03:20:02.1471288Z",
+    "updated":  "2026-12-18T03:22:00.6503411Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,13 +45,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 653",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
+                        "flightNumber":  "5J 957",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
                         "gate":  "133A",
-                        "time":  "11:20 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Proceed to Gate",
+                        "time":  "12:25 PM",
+                        "departsIn":  "1 hr 4 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,7 +61,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133B",
                         "time":  "11:45 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "11:30 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134B",
                         "time":  "12:13 PM",
-                        "departsIn":  "54 mins",
+                        "departsIn":  "52 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
