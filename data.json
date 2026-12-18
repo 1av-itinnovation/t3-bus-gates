@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T16:27:59.1076850Z",
+    "updated":  "2026-12-18T16:29:58.7136231Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,9 +50,9 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "1:15 AM",
-                        "departsIn":  "48 mins",
-                        "status":  "Delayed",
-                        "retimed":  true,
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
+                        "retimed":  false,
                         "cancelled":  false
                     }
                 ]
