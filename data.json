@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T03:18:02.1132951Z",
+    "updated":  "2026-12-18T03:20:02.1471288Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,8 +50,8 @@
                         "destCity":  "Tacloban",
                         "gate":  "133A",
                         "time":  "11:20 AM",
-                        "departsIn":  "3 mins",
-                        "status":  "Gate Closed",
+                        "departsIn":  "1 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,7 +61,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133B",
                         "time":  "11:45 AM",
-                        "departsIn":  "28 mins",
+                        "departsIn":  "26 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +72,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "11:30 AM",
-                        "departsIn":  "13 mins",
+                        "departsIn":  "11 mins",
                         "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 849",
+                        "destCode":  "ZAM",
+                        "destCity":  "Zamboanga",
+                        "gate":  "134B",
+                        "time":  "12:13 PM",
+                        "departsIn":  "54 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
