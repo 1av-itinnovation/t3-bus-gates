@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T04:40:01.3727036Z",
+    "updated":  "2026-12-18T04:42:02.3166638Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,19 +50,19 @@
                         "destCity":  "Pagadian",
                         "gate":  "131",
                         "time":  "1:15 PM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 453",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
+                        "flightNumber":  "5J 615",
+                        "destCode":  "TAG",
+                        "destCity":  "Bohol",
                         "gate":  "132",
-                        "time":  "12:40 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "2:05 PM",
+                        "departsIn":  "1 hr 24 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +72,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "1:55 PM",
-                        "departsIn":  "1 hr 16 mins",
+                        "departsIn":  "1 hr 14 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "133B",
                         "time":  "2:00 PM",
-                        "departsIn":  "1 hr 21 mins",
+                        "departsIn":  "1 hr 19 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Dipolog",
                         "gate":  "134B",
                         "time":  "1:05 PM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
