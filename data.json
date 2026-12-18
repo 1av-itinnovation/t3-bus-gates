@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T23:44:01.0389904Z",
+    "updated":  "2026-12-18T23:46:01.2275903Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,23 +45,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 891",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
-                        "gate":  "131",
-                        "time":  "7:44 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 623",
                         "destCode":  "DGT",
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "8:05 AM",
-                        "departsIn":  "22 mins",
+                        "departsIn":  "20 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +61,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133",
                         "time":  "8:00 AM",
-                        "departsIn":  "17 mins",
+                        "departsIn":  "15 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +72,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "8:05 AM",
-                        "departsIn":  "22 mins",
+                        "departsIn":  "20 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +83,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "133B",
                         "time":  "7:55 AM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "10 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +94,7 @@
                         "destCity":  "Virac",
                         "gate":  "134",
                         "time":  "8:10 AM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -116,7 +105,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134A",
                         "time":  "7:50 AM",
-                        "departsIn":  "7 mins",
+                        "departsIn":  "5 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -127,7 +116,7 @@
                         "destCity":  "General Santos",
                         "gate":  "134B",
                         "time":  "8:25 AM",
-                        "departsIn":  "42 mins",
+                        "departsIn":  "40 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
