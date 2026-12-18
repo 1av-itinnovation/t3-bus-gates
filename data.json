@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T03:14:01.4744887Z",
+    "updated":  "2026-12-18T03:16:00.8388540Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133A",
                         "time":  "11:20 AM",
-                        "departsIn":  "7 mins",
+                        "departsIn":  "5 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133B",
                         "time":  "11:45 AM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "30 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +72,8 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "11:30 AM",
-                        "departsIn":  "17 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "15 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +83,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "11:15 AM",
-                        "departsIn":  "2 mins",
+                        "departsIn":  "0 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
