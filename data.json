@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T09:34:00.3715473Z",
+    "updated":  "2026-12-18T09:36:01.8264514Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "5:55 PM",
-                        "departsIn":  "22 mins",
+                        "departsIn":  "20 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "6:34 PM",
-                        "departsIn":  "1 hr 1 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133B",
                         "time":  "6:19 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "6:50 PM",
-                        "departsIn":  "1 hr 17 mins",
+                        "departsIn":  "1 hr 15 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
