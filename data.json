@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T18:16:01.4947056Z",
+    "updated":  "2026-12-18T18:18:00.7183230Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Laoag",
                         "gate":  "131",
                         "time":  "3:40 AM",
-                        "departsIn":  "1 hr 25 mins",
+                        "departsIn":  "1 hr 23 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "132",
                         "time":  "4:05 AM",
-                        "departsIn":  "1 hr 50 mins",
+                        "departsIn":  "1 hr 48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133A",
                         "time":  "3:55 AM",
-                        "departsIn":  "1 hr 40 mins",
+                        "departsIn":  "1 hr 38 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134A",
                         "time":  "4:00 AM",
-                        "departsIn":  "1 hr 45 mins",
+                        "departsIn":  "1 hr 43 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
