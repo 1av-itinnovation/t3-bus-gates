@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T09:04:00.3402489Z",
+    "updated":  "2026-12-18T09:06:01.8382622Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,18 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "5:55 PM",
-                        "departsIn":  "52 mins",
+                        "departsIn":  "50 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 459",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
+                        "gate":  "132",
+                        "time":  "6:34 PM",
+                        "departsIn":  "1 hr 29 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +72,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "5:30 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +83,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "5:05 PM",
-                        "departsIn":  "2 mins",
+                        "departsIn":  "0 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,8 +94,8 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "5:20 PM",
-                        "departsIn":  "17 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "15 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
