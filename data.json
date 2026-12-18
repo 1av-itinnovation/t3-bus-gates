@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T04:26:05.2965597Z",
+    "updated":  "2026-12-18T04:28:01.1152206Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "131",
                         "time":  "1:15 PM",
-                        "departsIn":  "49 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,18 +61,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "12:40 PM",
-                        "departsIn":  "14 mins",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 957",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "133A",
-                        "time":  "12:25 PM",
-                        "departsIn":  "0 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,8 +72,8 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133B",
                         "time":  "12:30 PM",
-                        "departsIn":  "4 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "3 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +83,7 @@
                         "destCity":  "Dipolog",
                         "gate":  "134B",
                         "time":  "1:05 PM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "38 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
