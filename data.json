@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T21:02:03.7397952Z",
+    "updated":  "2026-12-18T21:04:01.7348091Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "5:15 AM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Butuan",
                         "gate":  "132",
                         "time":  "5:05 AM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133",
                         "time":  "5:25 AM",
-                        "departsIn":  "24 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,8 +83,8 @@
                         "destCity":  "Pagadian",
                         "gate":  "133A",
                         "time":  "5:10 AM",
-                        "departsIn":  "9 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "7 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +94,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133B",
                         "time":  "5:40 AM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +105,7 @@
                         "destCity":  "General Santos",
                         "gate":  "134A",
                         "time":  "5:24 AM",
-                        "departsIn":  "23 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -116,7 +116,7 @@
                         "destCity":  "Roxas",
                         "gate":  "134B",
                         "time":  "5:50 AM",
-                        "departsIn":  "48 mins",
+                        "departsIn":  "47 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
