@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T17:15:59.4874531Z",
+    "updated":  "2026-12-18T17:17:58.8081418Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -44,16 +44,6 @@
                               }
                  },
     "flights":  [
-                    {
-                        "flightNumber":  "5J 465",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
-                        "gate":  "133A",
-                        "time":  "1:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    }
+
                 ]
 }
