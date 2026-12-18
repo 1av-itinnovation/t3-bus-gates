@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T05:16:00.2381237Z",
+    "updated":  "2026-12-18T05:18:00.4297104Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,13 +45,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 773",
-                        "destCode":  "PAG",
-                        "destCity":  "Pagadian",
+                        "flightNumber":  "5J 2633",
+                        "destCode":  "DGT",
+                        "destCity":  "Dumaguete",
                         "gate":  "131",
-                        "time":  "1:15 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "2:10 PM",
+                        "departsIn":  "53 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,7 +61,7 @@
                         "destCity":  "Bohol",
                         "gate":  "132",
                         "time":  "2:05 PM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "1:55 PM",
-                        "departsIn":  "40 mins",
+                        "departsIn":  "38 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "133B",
                         "time":  "2:00 PM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "2:20 PM",
-                        "departsIn":  "1 hr 5 mins",
+                        "departsIn":  "1 hr 3 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
