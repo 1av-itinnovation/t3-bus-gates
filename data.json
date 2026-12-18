@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T08:06:00.7636867Z",
+    "updated":  "2026-12-18T08:08:03.7911807Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,13 +45,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 2385",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
+                        "flightNumber":  "5J 449",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
                         "gate":  "131",
-                        "time":  "4:05 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:45 PM",
+                        "departsIn":  "37 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,8 +61,8 @@
                         "destCity":  "Butuan",
                         "gate":  "132",
                         "time":  "4:10 PM",
-                        "departsIn":  "5 mins",
-                        "status":  "Gate Closed",
+                        "departsIn":  "2 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,19 +72,19 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133A",
                         "time":  "4:30 PM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 977",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
+                        "flightNumber":  "5J 391",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
-                        "time":  "4:05 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:50 PM",
+                        "departsIn":  "42 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,8 +94,8 @@
                         "destCity":  "Iloilo",
                         "gate":  "134B",
                         "time":  "4:22 PM",
-                        "departsIn":  "17 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
