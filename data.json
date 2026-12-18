@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T09:20:00.7531681Z",
+    "updated":  "2026-12-18T09:22:01.2555076Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "5:55 PM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "6:34 PM",
-                        "departsIn":  "1 hr 15 mins",
+                        "departsIn":  "1 hr 13 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "5:30 PM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133B",
                         "time":  "6:19 PM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,19 +94,8 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "6:50 PM",
-                        "departsIn":  "1 hr 31 mins",
+                        "departsIn":  "1 hr 29 mins",
                         "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 3105",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
-                        "gate":  "134B",
-                        "time":  "5:20 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
