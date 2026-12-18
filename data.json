@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T01:24:00.5304161Z",
+    "updated":  "2026-12-18T01:26:01.2086627Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "10:05 AM",
-                        "departsIn":  "42 mins",
+                        "departsIn":  "40 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,8 +61,8 @@
                         "destCity":  "Butuan",
                         "gate":  "132",
                         "time":  "9:25 AM",
-                        "departsIn":  "2 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "0 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +72,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "10:21 AM",
-                        "departsIn":  "58 mins",
+                        "departsIn":  "56 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134A",
                         "time":  "9:45 AM",
-                        "departsIn":  "22 mins",
+                        "departsIn":  "20 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134B",
                         "time":  "9:35 AM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "10 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
