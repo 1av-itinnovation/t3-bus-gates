@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-18T13:11:59.0768659Z",
+    "updated":  "2026-12-18T13:13:58.8349673Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "131",
                         "time":  "9:50 PM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,18 +61,7 @@
                         "destCity":  "Bohol",
                         "gate":  "132",
                         "time":  "9:30 PM",
-                        "departsIn":  "19 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 559",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
-                        "gate":  "133B",
-                        "time":  "9:11 PM",
-                        "departsIn":  "0 mins",
+                        "departsIn":  "17 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
