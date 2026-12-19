@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T20:16:02.1824528Z",
+    "updated":  "2026-12-19T20:18:01.9614848Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Butuan",
                         "gate":  "131",
                         "time":  "4:35 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "132",
                         "time":  "4:32 AM",
-                        "departsIn":  "17 mins",
+                        "departsIn":  "15 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "133",
                         "time":  "5:10 AM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "53 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "4:50 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "4:25 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,19 +105,19 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "4:35 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 555",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
+                        "flightNumber":  "5J 381",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
-                        "time":  "4:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:55 AM",
+                        "departsIn":  "38 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
