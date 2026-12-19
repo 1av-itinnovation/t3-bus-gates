@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T12:20:02.3320030Z",
+    "updated":  "2026-12-19T12:21:59.3791298Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bohol",
                         "gate":  "131",
                         "time":  "9:30 PM",
-                        "departsIn":  "1 hr 10 mins",
+                        "departsIn":  "1 hr 9 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "9:50 PM",
-                        "departsIn":  "1 hr 30 mins",
+                        "departsIn":  "1 hr 29 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133",
                         "time":  "9:00 PM",
-                        "departsIn":  "40 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "10:45 PM",
-                        "departsIn":  "2 hr 25 mins",
+                        "departsIn":  "2 hr 24 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,19 +94,8 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "9:55 PM",
-                        "departsIn":  "1 hr 35 mins",
+                        "departsIn":  "1 hr 34 mins",
                         "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 615",
-                        "destCode":  "TAG",
-                        "destCity":  "Bohol",
-                        "gate":  "134A",
-                        "time":  "8:20 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -116,8 +105,8 @@
                         "destCity":  "Cebu",
                         "gate":  "134B",
                         "time":  "8:35 PM",
-                        "departsIn":  "15 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
