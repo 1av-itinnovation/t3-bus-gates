@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T10:52:00.3340353Z",
+    "updated":  "2026-12-19T10:54:00.3314393Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,8 +50,8 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "7:05 PM",
-                        "departsIn":  "14 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "12 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,7 +61,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "7:10 PM",
-                        "departsIn":  "19 mins",
+                        "departsIn":  "17 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +72,19 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "7:35 PM",
-                        "departsIn":  "44 mins",
+                        "departsIn":  "42 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 615",
+                        "destCode":  "TAG",
+                        "destCity":  "Bohol",
+                        "gate":  "134A",
+                        "time":  "8:20 PM",
+                        "departsIn":  "1 hr 27 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +94,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "6:55 PM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
