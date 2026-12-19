@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T11:25:59.5270189Z",
+    "updated":  "2026-12-19T11:28:00.4883702Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bohol",
                         "gate":  "131",
                         "time":  "9:30 PM",
-                        "departsIn":  "2 hr 5 mins",
+                        "departsIn":  "2 hr 3 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "9:50 PM",
-                        "departsIn":  "2 hr 25 mins",
+                        "departsIn":  "2 hr 23 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133",
                         "time":  "9:00 PM",
-                        "departsIn":  "1 hr 35 mins",
+                        "departsIn":  "1 hr 33 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "7:35 PM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "9:55 PM",
-                        "departsIn":  "2 hr 30 mins",
+                        "departsIn":  "2 hr 28 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +105,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134A",
                         "time":  "8:20 PM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "53 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -116,7 +116,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134B",
                         "time":  "8:35 PM",
-                        "departsIn":  "1 hr 10 mins",
+                        "departsIn":  "1 hr 8 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
