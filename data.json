@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T08:54:00.7514288Z",
+    "updated":  "2026-12-19T08:56:01.9080941Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "131",
                         "time":  "5:20 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "132",
                         "time":  "5:55 PM",
-                        "departsIn":  "1 hr 2 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133",
                         "time":  "6:20 PM",
-                        "departsIn":  "1 hr 27 mins",
+                        "departsIn":  "1 hr 24 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134B",
                         "time":  "6:05 PM",
-                        "departsIn":  "1 hr 12 mins",
+                        "departsIn":  "1 hr 9 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
