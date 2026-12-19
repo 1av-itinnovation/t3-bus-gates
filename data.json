@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T20:02:03.0506397Z",
+    "updated":  "2026-12-19T20:04:03.6187120Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "131",
                         "time":  "4:05 AM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -60,7 +60,7 @@
                         "destCode":  "BCD",
                         "destCity":  "Bacolod",
                         "gate":  "132",
-                        "time":  "4:30 AM",
+                        "time":  "4:32 AM",
                         "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
@@ -72,7 +72,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "4:10 AM",
-                        "departsIn":  "9 mins",
+                        "departsIn":  "7 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,8 +83,8 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "4:25 AM",
-                        "departsIn":  "24 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "22 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +94,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "4:35 AM",
-                        "departsIn":  "34 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +105,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134B",
                         "time":  "4:15 AM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
