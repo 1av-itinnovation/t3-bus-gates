@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T08:46:00.3936910Z",
+    "updated":  "2026-12-19T08:48:00.2168245Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "131",
                         "time":  "5:20 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,18 @@
                         "destCity":  "Bacolod",
                         "gate":  "132",
                         "time":  "5:55 PM",
-                        "departsIn":  "1 hr 10 mins",
+                        "departsIn":  "1 hr 8 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 379",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
+                        "gate":  "133",
+                        "time":  "6:20 PM",
+                        "departsIn":  "1 hr 33 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,19 +83,8 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "4:50 PM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 449",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
-                        "gate":  "133B",
-                        "time":  "4:45 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,8 +94,8 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "4:52 PM",
-                        "departsIn":  "7 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "5 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -105,7 +105,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134B",
                         "time":  "6:05 PM",
-                        "departsIn":  "1 hr 20 mins",
+                        "departsIn":  "1 hr 18 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
