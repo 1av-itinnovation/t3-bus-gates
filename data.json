@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T22:12:03.9557987Z",
+    "updated":  "2026-12-19T22:14:01.9795141Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "131",
                         "time":  "6:30 AM",
-                        "departsIn":  "18 mins",
+                        "departsIn":  "17 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,8 +61,19 @@
                         "destCity":  "Bacolod",
                         "gate":  "132",
                         "time":  "6:20 AM",
-                        "departsIn":  "8 mins",
+                        "departsIn":  "7 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 399",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
+                        "gate":  "133",
+                        "time":  "7:05 AM",
+                        "departsIn":  "52 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +83,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133A",
                         "time":  "7:01 AM",
-                        "departsIn":  "49 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,8 +94,19 @@
                         "destCity":  "Dipolog",
                         "gate":  "133B",
                         "time":  "6:15 AM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 3961",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
+                        "gate":  "134A",
+                        "time":  "7:20 AM",
+                        "departsIn":  "1 hr 7 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +116,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "134B",
                         "time":  "6:32 AM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
