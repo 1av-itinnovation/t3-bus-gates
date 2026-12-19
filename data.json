@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T00:13:59.7624830Z",
+    "updated":  "2026-12-19T00:15:59.9802069Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,8 +50,8 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "131",
                         "time":  "8:15 AM",
-                        "departsIn":  "2 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "0 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,7 +61,18 @@
                         "destCity":  "Roxas",
                         "gate":  "132",
                         "time":  "9:15 AM",
-                        "departsIn":  "1 hr 2 mins",
+                        "departsIn":  "1 hr 0 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 2511",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "133A",
+                        "time":  "9:25 AM",
+                        "departsIn":  "1 hr 10 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +83,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "9:15 AM",
-                        "departsIn":  "1 hr 2 mins",
+                        "departsIn":  "1 hr 0 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +94,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "9:25 AM",
-                        "departsIn":  "1 hr 12 mins",
+                        "departsIn":  "1 hr 10 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -94,7 +105,7 @@
                         "destCity":  "General Santos",
                         "gate":  "134B",
                         "time":  "8:25 AM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "10 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
