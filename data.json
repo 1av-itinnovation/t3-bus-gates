@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T04:30:00.8704680Z",
+    "updated":  "2026-12-19T04:32:01.2840023Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,19 +50,19 @@
                         "destCity":  "Pagadian",
                         "gate":  "131",
                         "time":  "1:15 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 565",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
-                        "gate":  "133A",
-                        "time":  "12:30 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Proceed to Gate",
+                        "flightNumber":  "5J 993",
+                        "destCode":  "GES",
+                        "destCity":  "General Santos",
+                        "gate":  "133B",
+                        "time":  "1:40 PM",
+                        "departsIn":  "1 hr 9 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +72,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "12:40 PM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
