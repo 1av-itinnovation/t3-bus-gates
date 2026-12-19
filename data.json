@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T04:40:00.7657660Z",
+    "updated":  "2026-12-19T04:42:00.6659780Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "131",
                         "time":  "1:15 PM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,19 +61,8 @@
                         "destCity":  "General Santos",
                         "gate":  "133B",
                         "time":  "1:40 PM",
-                        "departsIn":  "1 hr 1 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 655",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
-                        "gate":  "134A",
-                        "time":  "12:40 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
