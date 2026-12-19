@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T23:56:02.6891904Z",
+    "updated":  "2026-12-19T23:58:02.0460542Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Virac",
                         "gate":  "131",
                         "time":  "8:10 AM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "8:05 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,19 +72,8 @@
                         "destCity":  "General Santos",
                         "gate":  "133A",
                         "time":  "8:25 AM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 3443",
-                        "destCode":  "PAG",
-                        "destCity":  "Pagadian",
-                        "gate":  "133B",
-                        "time":  "7:55 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +83,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134A",
                         "time":  "8:05 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +94,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134B",
                         "time":  "8:40 AM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
