@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T22:10:01.1580232Z",
+    "updated":  "2026-12-19T22:12:03.9557987Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "131",
                         "time":  "6:30 AM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "132",
                         "time":  "6:20 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133A",
                         "time":  "7:01 AM",
-                        "departsIn":  "52 mins",
+                        "departsIn":  "49 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,18 +83,7 @@
                         "destCity":  "Dipolog",
                         "gate":  "133B",
                         "time":  "6:15 AM",
-                        "departsIn":  "6 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 889",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
-                        "gate":  "134A",
-                        "time":  "6:10 AM",
-                        "departsIn":  "1 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +94,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "134B",
                         "time":  "6:32 AM",
-                        "departsIn":  "23 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
