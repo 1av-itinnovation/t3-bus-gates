@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T21:10:00.7200649Z",
+    "updated":  "2026-12-19T21:12:00.9458986Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "General Santos",
                         "gate":  "131",
                         "time":  "5:20 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,19 +61,8 @@
                         "destCity":  "Roxas",
                         "gate":  "132",
                         "time":  "5:50 AM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 771",
-                        "destCode":  "PAG",
-                        "destCity":  "Pagadian",
-                        "gate":  "133",
-                        "time":  "5:10 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,19 +72,19 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133A",
                         "time":  "5:25 AM",
-                        "departsIn":  "16 mins",
+                        "departsIn":  "14 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 625",
-                        "destCode":  "DGT",
-                        "destCity":  "Dumaguete",
+                        "flightNumber":  "5J 919",
+                        "destCode":  "MPH",
+                        "destCity":  "Boracay (Caticlan)",
                         "gate":  "133B",
-                        "time":  "5:10 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "5:40 AM",
+                        "departsIn":  "29 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -105,7 +94,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134A",
                         "time":  "5:15 AM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -116,7 +105,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "134B",
                         "time":  "6:00 AM",
-                        "departsIn":  "51 mins",
+                        "departsIn":  "49 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
