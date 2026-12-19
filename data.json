@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T01:00:01.8086214Z",
+    "updated":  "2026-12-19T01:02:02.3869308Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "131",
                         "time":  "9:20 AM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,8 +61,8 @@
                         "destCity":  "Roxas",
                         "gate":  "132",
                         "time":  "9:15 AM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,18 +72,18 @@
                         "destCity":  "Butuan",
                         "gate":  "133",
                         "time":  "9:45 AM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 551",
+                        "flightNumber":  "5J 2511",
                         "destCode":  "CEB",
                         "destCity":  "Cebu",
                         "gate":  "133A",
-                        "time":  "9:00 AM",
-                        "departsIn":  "1 mins",
+                        "time":  "9:25 AM",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,8 +94,8 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "9:15 AM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -105,7 +105,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "9:25 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -116,7 +116,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134B",
                         "time":  "9:35 AM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
