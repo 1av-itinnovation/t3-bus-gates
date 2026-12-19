@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-19T05:02:01.4473605Z",
+    "updated":  "2026-12-19T05:04:01.7734977Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "131",
                         "time":  "1:15 PM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "2:20 PM",
-                        "departsIn":  "1 hr 19 mins",
+                        "departsIn":  "1 hr 17 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133A",
                         "time":  "2:09 PM",
-                        "departsIn":  "1 hr 8 mins",
+                        "departsIn":  "1 hr 6 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "General Santos",
                         "gate":  "133B",
                         "time":  "1:40 PM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134A",
                         "time":  "2:10 PM",
-                        "departsIn":  "1 hr 9 mins",
+                        "departsIn":  "1 hr 7 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +105,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "2:20 PM",
-                        "departsIn":  "1 hr 19 mins",
+                        "departsIn":  "1 hr 17 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
