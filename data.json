@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T04:02:02.9644295Z",
+    "updated":  "2026-12-20T04:04:02.8061065Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "131",
                         "time":  "12:40 PM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "1:10 PM",
-                        "departsIn":  "1 hr 9 mins",
+                        "departsIn":  "1 hr 7 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "12:23 PM",
-                        "departsIn":  "22 mins",
+                        "departsIn":  "20 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "1:05 PM",
-                        "departsIn":  "1 hr 4 mins",
+                        "departsIn":  "1 hr 2 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -93,8 +93,8 @@
                         "destCode":  "DGT",
                         "destCity":  "Dumaguete",
                         "gate":  "134A",
-                        "time":  "12:27 PM",
-                        "departsIn":  "26 mins",
+                        "time":  "12:31 PM",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
