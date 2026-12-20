@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T07:30:01.2652055Z",
+    "updated":  "2026-12-20T07:32:00.2227307Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,19 +50,19 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "4:05 PM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 1833",
-                        "destCode":  "PPS",
-                        "destCity":  "Puerto Princesa",
+                        "flightNumber":  "5J 391",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
                         "gate":  "132",
-                        "time":  "3:30 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Proceed to Gate",
+                        "time":  "4:50 PM",
+                        "departsIn":  "1 hr 19 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +72,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133",
                         "time":  "4:30 PM",
-                        "departsIn":  "1 hr 1 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "4:15 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,8 +94,8 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "3:45 PM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -105,7 +105,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134A",
                         "time":  "4:10 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -116,7 +116,7 @@
                         "destCity":  "Kalibo",
                         "gate":  "134B",
                         "time":  "4:05 PM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
