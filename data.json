@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T19:40:02.7324286Z",
+    "updated":  "2026-12-20T19:41:58.2673725Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "4:15 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,19 +61,19 @@
                         "destCity":  "Zamboanga",
                         "gate":  "132",
                         "time":  "4:00 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 404",
-                        "destCode":  "LAO",
-                        "destCity":  "Laoag",
+                        "flightNumber":  "5J 965",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
                         "gate":  "133A",
-                        "time":  "3:40 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:25 AM",
+                        "departsIn":  "44 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +83,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133B",
                         "time":  "4:05 AM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "3:55 AM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "14 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +105,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "4:10 AM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
