@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T11:49:59.8409382Z",
+    "updated":  "2026-12-20T11:52:00.1163816Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bohol",
                         "gate":  "131",
                         "time":  "8:20 PM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133",
                         "time":  "8:45 PM",
-                        "departsIn":  "56 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "8:30 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -82,10 +82,10 @@
                         "destCode":  "BCD",
                         "destCity":  "Bacolod",
                         "gate":  "133B",
-                        "time":  "9:00 PM",
-                        "departsIn":  "1 hr 11 mins",
-                        "status":  "Delayed",
-                        "retimed":  true,
+                        "time":  "8:38 PM",
+                        "departsIn":  "47 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
                         "cancelled":  false
                     },
                     {
@@ -94,7 +94,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "8:15 PM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
