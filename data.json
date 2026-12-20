@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T00:36:01.4339987Z",
+    "updated":  "2026-12-20T00:38:02.5026987Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "131",
                         "time":  "9:20 AM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "8:50 AM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133A",
                         "time":  "9:25 AM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134A",
                         "time":  "9:35 AM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134B",
                         "time":  "8:40 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
