@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T11:42:00.1462879Z",
+    "updated":  "2026-12-20T11:44:00.2408931Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bohol",
                         "gate":  "131",
                         "time":  "8:20 PM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -60,10 +60,10 @@
                         "destCode":  "BCD",
                         "destCity":  "Bacolod",
                         "gate":  "133B",
-                        "time":  "8:40 PM",
-                        "departsIn":  "59 mins",
-                        "status":  "On Time",
-                        "retimed":  false,
+                        "time":  "9:00 PM",
+                        "departsIn":  "1 hr 17 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
@@ -72,7 +72,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "8:15 PM",
-                        "departsIn":  "34 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
