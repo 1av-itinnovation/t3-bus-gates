@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T08:30:01.9325278Z",
+    "updated":  "2026-12-20T08:32:01.3784516Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,30 +50,19 @@
                         "destCity":  "Iloilo",
                         "gate":  "131",
                         "time":  "5:30 PM",
-                        "departsIn":  "1 hr 1 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 1833",
-                        "destCode":  "PPS",
-                        "destCity":  "Puerto Princesa",
+                        "flightNumber":  "5J 391",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
                         "gate":  "132",
-                        "time":  "4:30 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 319",
-                        "destCode":  "DRP",
-                        "destCity":  "Legazpi (Daraga)",
-                        "gate":  "133",
-                        "time":  "4:30 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:50 PM",
+                        "departsIn":  "19 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -82,10 +71,10 @@
                         "destCode":  "DGT",
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
-                        "time":  "5:15 PM",
-                        "departsIn":  "46 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
+                        "time":  "5:45 PM",
+                        "departsIn":  "1 hr 14 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
@@ -94,7 +83,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133B",
                         "time":  "4:56 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +94,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134B",
                         "time":  "4:50 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
