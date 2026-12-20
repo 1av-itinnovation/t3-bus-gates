@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T03:44:01.0423391Z",
+    "updated":  "2026-12-20T03:50:00.6120316Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,19 +50,19 @@
                         "destCity":  "Cauayan",
                         "gate":  "131",
                         "time":  "11:55 AM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 783",
-                        "destCode":  "OZC",
-                        "destCity":  "Ozamiz",
+                        "flightNumber":  "5J 909",
+                        "destCode":  "MPH",
+                        "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
-                        "time":  "11:45 AM",
-                        "departsIn":  "2 mins",
-                        "status":  "Gate Closed",
+                        "time":  "1:10 PM",
+                        "departsIn":  "1 hr 21 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,8 +72,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "12:29 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "40 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 3085",
+                        "destCode":  "BXU",
+                        "destCity":  "Butuan",
+                        "gate":  "133B",
+                        "time":  "1:05 PM",
+                        "departsIn":  "1 hr 16 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +94,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134A",
                         "time":  "12:27 PM",
-                        "departsIn":  "44 mins",
+                        "departsIn":  "38 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
