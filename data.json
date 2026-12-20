@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T08:52:01.4518229Z",
+    "updated":  "2026-12-20T08:54:00.7006993Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -49,8 +49,8 @@
                         "destCode":  "ILO",
                         "destCity":  "Iloilo",
                         "gate":  "131",
-                        "time":  "6:15 PM",
-                        "departsIn":  "1 hr 24 mins",
+                        "time":  "6:14 PM",
+                        "departsIn":  "1 hr 21 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -61,7 +61,18 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "6:05 PM",
-                        "departsIn":  "1 hr 14 mins",
+                        "departsIn":  "1 hr 12 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 651",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
+                        "gate":  "133",
+                        "time":  "6:15 PM",
+                        "departsIn":  "1 hr 22 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +83,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
                         "time":  "5:45 PM",
-                        "departsIn":  "54 mins",
+                        "departsIn":  "52 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -83,8 +94,19 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133B",
                         "time":  "4:56 PM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 459",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
+                        "gate":  "134A",
+                        "time":  "6:10 PM",
+                        "departsIn":  "1 hr 17 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +116,7 @@
                         "destCity":  "Kalibo",
                         "gate":  "134B",
                         "time":  "5:40 PM",
-                        "departsIn":  "49 mins",
+                        "departsIn":  "47 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
