@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T20:56:01.8855995Z",
+    "updated":  "2026-12-20T20:58:01.8924336Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "5:30 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "General Santos",
                         "gate":  "132",
                         "time":  "5:20 AM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +72,8 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133",
                         "time":  "5:10 AM",
-                        "departsIn":  "15 mins",
-                        "status":  "Gate Closed",
+                        "departsIn":  "13 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,8 +83,8 @@
                         "destCity":  "Pagadian",
                         "gate":  "133A",
                         "time":  "5:10 AM",
-                        "departsIn":  "15 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "13 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +94,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133B",
                         "time":  "5:25 AM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,19 +105,19 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "5:15 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 381",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
+                        "flightNumber":  "5J 325",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
                         "gate":  "134B",
-                        "time":  "4:55 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "5:40 AM",
+                        "departsIn":  "43 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
