@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T10:18:01.5603469Z",
+    "updated":  "2026-12-20T10:20:00.8370880Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,24 +45,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 461",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
-                        "gate":  "131",
-                        "time":  "6:17 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 389",
                         "destCode":  "CGY",
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "7:05 PM",
-                        "departsIn":  "48 mins",
-                        "status":  "On Time",
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +61,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "6:55 PM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "36 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +72,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "6:40 PM",
-                        "departsIn":  "23 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +83,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134A",
                         "time":  "7:25 PM",
-                        "departsIn":  "1 hr 8 mins",
+                        "departsIn":  "1 hr 6 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +94,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "6:20 PM",
-                        "departsIn":  "3 mins",
+                        "departsIn":  "1 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
