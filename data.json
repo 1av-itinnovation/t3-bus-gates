@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T11:44:00.2408931Z",
+    "updated":  "2026-12-20T11:49:59.8409382Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,29 @@
                         "destCity":  "Bohol",
                         "gate":  "131",
                         "time":  "8:20 PM",
-                        "departsIn":  "37 mins",
+                        "departsIn":  "31 mins",
+                        "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 559",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "133",
+                        "time":  "8:45 PM",
+                        "departsIn":  "56 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 959",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
+                        "gate":  "133A",
+                        "time":  "8:30 PM",
+                        "departsIn":  "41 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +83,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "9:00 PM",
-                        "departsIn":  "1 hr 17 mins",
+                        "departsIn":  "1 hr 11 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -72,7 +94,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "8:15 PM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "26 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
