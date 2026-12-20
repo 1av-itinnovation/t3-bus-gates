@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T22:16:01.2756185Z",
+    "updated":  "2026-12-20T22:18:00.9845639Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "132",
                         "time":  "6:20 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133",
                         "time":  "7:45 AM",
-                        "departsIn":  "1 hr 30 mins",
+                        "departsIn":  "1 hr 28 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "133A",
                         "time":  "6:30 AM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,19 +83,19 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "6:45 AM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 703",
-                        "destCode":  "DPL",
-                        "destCity":  "Dipolog",
+                        "flightNumber":  "5J 399",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
-                        "time":  "6:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Proceed to Gate",
+                        "time":  "7:20 AM",
+                        "departsIn":  "1 hr 3 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
