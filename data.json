@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T08:56:00.7042424Z",
+    "updated":  "2026-12-20T08:58:00.2357431Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "131",
                         "time":  "6:14 PM",
-                        "departsIn":  "1 hr 19 mins",
+                        "departsIn":  "1 hr 17 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "6:05 PM",
-                        "departsIn":  "1 hr 10 mins",
+                        "departsIn":  "1 hr 8 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133",
                         "time":  "6:15 PM",
-                        "departsIn":  "1 hr 20 mins",
+                        "departsIn":  "1 hr 18 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,19 +83,19 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
                         "time":  "5:45 PM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "48 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 639",
-                        "destCode":  "PPS",
-                        "destCity":  "Puerto Princesa",
+                        "flightNumber":  "5J 477",
+                        "destCode":  "BCD",
+                        "destCity":  "Bacolod",
                         "gate":  "133B",
-                        "time":  "4:56 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "5:55 PM",
+                        "departsIn":  "58 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -105,7 +105,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "6:10 PM",
-                        "departsIn":  "1 hr 15 mins",
+                        "departsIn":  "1 hr 13 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -116,7 +116,7 @@
                         "destCity":  "Kalibo",
                         "gate":  "134B",
                         "time":  "5:40 PM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
