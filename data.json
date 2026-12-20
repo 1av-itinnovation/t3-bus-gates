@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T06:06:01.6174108Z",
+    "updated":  "2026-12-20T06:08:02.2075697Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "131",
                         "time":  "2:55 PM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,19 +61,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133",
                         "time":  "2:20 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 377",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
+                        "flightNumber":  "5J 627",
+                        "destCode":  "DGT",
+                        "destCity":  "Dumaguete",
                         "gate":  "133A",
-                        "time":  "2:05 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "3:20 PM",
+                        "departsIn":  "1 hr 13 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +83,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133B",
                         "time":  "2:55 PM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "3:10 PM",
-                        "departsIn":  "1 hr 5 mins",
+                        "departsIn":  "1 hr 3 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +105,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134B",
                         "time":  "2:10 PM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
