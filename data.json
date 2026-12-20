@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T11:26:00.3837744Z",
+    "updated":  "2026-12-20T11:28:01.4339020Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,18 +50,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "131",
                         "time":  "7:35 PM",
-                        "departsIn":  "10 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 573",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
-                        "gate":  "134A",
-                        "time":  "7:25 PM",
-                        "departsIn":  "0 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +61,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "8:00 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
