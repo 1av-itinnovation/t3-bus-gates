@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T22:46:02.3068511Z",
+    "updated":  "2026-12-20T22:48:00.8717137Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "131",
                         "time":  "7:55 AM",
-                        "departsIn":  "1 hr 10 mins",
+                        "departsIn":  "1 hr 8 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "132",
                         "time":  "7:10 AM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133",
                         "time":  "7:45 AM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,19 +83,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "7:30 AM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 2901",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
+                        "flightNumber":  "5J 1837",
+                        "destCode":  "PPS",
+                        "destCity":  "Puerto Princesa",
                         "gate":  "134A",
-                        "time":  "6:45 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "7:50 AM",
+                        "departsIn":  "1 hr 3 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -105,7 +105,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "7:20 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
