@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T23:20:02.4691039Z",
+    "updated":  "2026-12-20T23:22:03.0246669Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "131",
                         "time":  "7:55 AM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Virac",
                         "gate":  "132",
                         "time":  "8:10 AM",
-                        "departsIn":  "51 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +72,8 @@
                         "destCity":  "Tacloban",
                         "gate":  "133",
                         "time":  "7:35 AM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +83,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "7:30 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134",
                         "time":  "8:05 AM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,19 +105,19 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134A",
                         "time":  "7:50 AM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 399",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
+                        "flightNumber":  "5J 683",
+                        "destCode":  "TAG",
+                        "destCity":  "Bohol",
                         "gate":  "134B",
-                        "time":  "7:20 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "7:55 AM",
+                        "departsIn":  "34 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
