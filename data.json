@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T15:59:58.3329507Z",
+    "updated":  "2026-12-20T16:01:58.8105992Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -44,16 +44,6 @@
                               }
                  },
     "flights":  [
-                    {
-                        "flightNumber":  "5J 553",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
-                        "gate":  "134A",
-                        "time":  "12:00 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    }
+
                 ]
 }
