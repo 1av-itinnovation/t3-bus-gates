@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T03:20:00.6453438Z",
+    "updated":  "2026-12-20T03:22:02.7396374Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "131",
                         "time":  "11:55 AM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "132",
                         "time":  "11:45 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,19 +72,30 @@
                         "destCity":  "Bacolod",
                         "gate":  "133",
                         "time":  "11:35 AM",
-                        "departsIn":  "16 mins",
+                        "departsIn":  "14 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 653",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
+                        "flightNumber":  "5J 903",
+                        "destCode":  "MPH",
+                        "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
-                        "time":  "11:20 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "12:29 PM",
+                        "departsIn":  "1 hr 8 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 2627",
+                        "destCode":  "DGT",
+                        "destCity":  "Dumaguete",
+                        "gate":  "134A",
+                        "time":  "12:27 PM",
+                        "departsIn":  "1 hr 6 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +105,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134B",
                         "time":  "11:30 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
