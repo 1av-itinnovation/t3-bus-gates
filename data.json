@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T14:29:58.0189381Z",
+    "updated":  "2026-12-20T14:31:58.4122057Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "11:40 PM",
-                        "departsIn":  "1 hr 11 mins",
+                        "departsIn":  "1 hr 9 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,19 +61,19 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "11:15 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 967",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
+                        "flightNumber":  "5J 553",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
                         "gate":  "134A",
-                        "time":  "10:30 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "12:00 AM",
+                        "departsIn":  "1 hr 29 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
