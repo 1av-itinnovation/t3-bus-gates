@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T00:50:02.3602155Z",
+    "updated":  "2026-12-20T00:52:01.0609725Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,19 +50,19 @@
                         "destCity":  "Cauayan",
                         "gate":  "131",
                         "time":  "9:20 AM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 899",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
+                        "flightNumber":  "5J 397",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
                         "gate":  "132",
-                        "time":  "8:50 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "9:45 AM",
+                        "departsIn":  "54 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +72,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133A",
                         "time":  "9:25 AM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134A",
                         "time":  "9:35 AM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "9:40 AM",
-                        "departsIn":  "51 mins",
+                        "departsIn":  "49 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
