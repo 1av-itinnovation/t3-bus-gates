@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T13:55:59.4337243Z",
+    "updated":  "2026-12-20T13:57:59.2447572Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,19 +50,30 @@
                         "destCity":  "Bohol",
                         "gate":  "131",
                         "time":  "10:13 PM",
-                        "departsIn":  "18 mins",
+                        "departsIn":  "16 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 2503",
+                        "flightNumber":  "5J 575",
                         "destCode":  "CEB",
                         "destCity":  "Cebu",
                         "gate":  "132",
-                        "time":  "9:55 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "11:40 PM",
+                        "departsIn":  "1 hr 43 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 583",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "133B",
+                        "time":  "11:15 PM",
+                        "departsIn":  "1 hr 18 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +83,7 @@
                         "destCity":  "Davao",
                         "gate":  "134A",
                         "time":  "10:30 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
