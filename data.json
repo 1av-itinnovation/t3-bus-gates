@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-20T12:09:59.9596187Z",
+    "updated":  "2026-12-20T12:12:00.3280477Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Bohol",
                         "gate":  "131",
                         "time":  "8:20 PM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133",
                         "time":  "8:45 PM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "8:30 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "9:00 PM",
-                        "departsIn":  "51 mins",
+                        "departsIn":  "49 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "8:15 PM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
