@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T12:36:01.7533753Z",
+    "updated":  "2026-12-21T12:37:59.8595700Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,23 +45,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 471",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
-                        "gate":  "131",
-                        "time":  "8:35 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 2717",
                         "destCode":  "TAG",
                         "destCity":  "Bohol",
                         "gate":  "133B",
                         "time":  "9:30 PM",
-                        "departsIn":  "54 mins",
+                        "departsIn":  "53 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +61,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "9:55 PM",
-                        "departsIn":  "1 hr 19 mins",
+                        "departsIn":  "1 hr 18 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +72,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "9:00 PM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
