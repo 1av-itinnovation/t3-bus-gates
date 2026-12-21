@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T21:16:02.5427895Z",
+    "updated":  "2026-12-21T21:18:02.0149811Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,19 +50,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "131",
                         "time":  "5:40 AM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 475",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
+                        "flightNumber":  "5J 3551",
+                        "destCode":  "ZAM",
+                        "destCity":  "Zamboanga",
                         "gate":  "132",
-                        "time":  "5:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "5:55 AM",
+                        "departsIn":  "38 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +72,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133A",
                         "time":  "5:40 AM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "General Santos",
                         "gate":  "133B",
                         "time":  "5:20 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "134A",
                         "time":  "5:25 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +105,7 @@
                         "destCity":  "Roxas",
                         "gate":  "134B",
                         "time":  "5:50 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
