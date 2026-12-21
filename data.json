@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T18:32:02.2264394Z",
+    "updated":  "2026-12-21T18:34:01.4812844Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "4:10 AM",
-                        "departsIn":  "1 hr 39 mins",
+                        "departsIn":  "1 hr 37 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Laoag",
                         "gate":  "132",
                         "time":  "3:40 AM",
-                        "departsIn":  "1 hr 9 mins",
+                        "departsIn":  "1 hr 7 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134A",
                         "time":  "4:00 AM",
-                        "departsIn":  "1 hr 29 mins",
+                        "departsIn":  "1 hr 27 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "4:25 AM",
-                        "departsIn":  "1 hr 54 mins",
+                        "departsIn":  "1 hr 52 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
