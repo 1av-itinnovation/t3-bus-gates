@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T17:48:00.8980023Z",
+    "updated":  "2026-12-21T17:50:01.9863386Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Laoag",
                         "gate":  "132",
                         "time":  "3:40 AM",
-                        "departsIn":  "1 hr 53 mins",
+                        "departsIn":  "1 hr 51 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
