@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T04:22:02.7464841Z",
+    "updated":  "2026-12-21T04:24:02.5012938Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,13 +45,24 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 903",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
+                        "flightNumber":  "5J 2267",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
+                        "gate":  "131",
+                        "time":  "1:55 PM",
+                        "departsIn":  "1 hr 32 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 773",
+                        "destCode":  "PAG",
+                        "destCity":  "Pagadian",
                         "gate":  "132",
-                        "time":  "12:22 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "1:15 PM",
+                        "departsIn":  "52 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,7 +72,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "12:25 PM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +83,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "1:10 PM",
-                        "departsIn":  "49 mins",
+                        "departsIn":  "47 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +94,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134B",
                         "time":  "12:40 PM",
-                        "departsIn":  "19 mins",
+                        "departsIn":  "17 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
