@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T03:44:01.3992469Z",
+    "updated":  "2026-12-21T03:50:01.0087538Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,19 +50,8 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "12:21 PM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 783",
-                        "destCode":  "OZC",
-                        "destCity":  "Ozamiz",
-                        "gate":  "133",
-                        "time":  "11:45 AM",
-                        "departsIn":  "2 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +61,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "12:25 PM",
-                        "departsIn":  "42 mins",
+                        "departsIn":  "36 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +72,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "134A",
                         "time":  "11:55 AM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +83,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134B",
                         "time":  "12:40 PM",
-                        "departsIn":  "57 mins",
+                        "departsIn":  "51 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
