@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T04:40:01.8081525Z",
+    "updated":  "2026-12-21T04:42:00.0193882Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "131",
                         "time":  "1:55 PM",
-                        "departsIn":  "1 hr 16 mins",
+                        "departsIn":  "1 hr 14 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "132",
                         "time":  "1:15 PM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "General Santos",
                         "gate":  "133B",
                         "time":  "1:40 PM",
-                        "departsIn":  "1 hr 1 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,19 +83,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "1:10 PM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 453",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
+                        "flightNumber":  "5J 508",
+                        "destCode":  "TUG",
+                        "destCity":  "Tuguegarao",
                         "gate":  "134B",
-                        "time":  "12:40 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "2:00 PM",
+                        "departsIn":  "1 hr 19 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
