@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T15:01:58.8220093Z",
+    "updated":  "2026-12-21T15:03:58.5696823Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,23 +45,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 951",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "131",
-                        "time":  "11:02 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 953",
                         "destCode":  "DVO",
                         "destCity":  "Davao",
                         "gate":  "132",
                         "time":  "11:40 PM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +61,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "11:25 PM",
-                        "departsIn":  "24 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +72,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134A",
                         "time":  "11:15 PM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
