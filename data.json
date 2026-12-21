@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T15:39:58.8300844Z",
+    "updated":  "2026-12-21T15:41:58.0722817Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -44,16 +44,6 @@
                               }
                  },
     "flights":  [
-                    {
-                        "flightNumber":  "5J 953",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "132",
-                        "time":  "11:40 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    }
+
                 ]
 }
