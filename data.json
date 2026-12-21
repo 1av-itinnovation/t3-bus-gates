@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T03:36:01.1281689Z",
+    "updated":  "2026-12-21T03:38:02.5503585Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "12:21 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133",
                         "time":  "11:45 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "12:25 PM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,19 +83,19 @@
                         "destCity":  "Cauayan",
                         "gate":  "134A",
                         "time":  "11:55 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 483",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
+                        "flightNumber":  "5J 453",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
                         "gate":  "134B",
-                        "time":  "11:35 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "12:40 PM",
+                        "departsIn":  "1 hr 3 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
