@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T17:52:00.2985171Z",
+    "updated":  "2026-12-21T17:54:00.3941107Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,23 +45,23 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 404",
-                        "destCode":  "LAO",
-                        "destCity":  "Laoag",
-                        "gate":  "132",
-                        "time":  "3:40 AM",
-                        "departsIn":  "1 hr 49 mins",
+                        "flightNumber":  "5J 383",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
+                        "gate":  "131",
+                        "time":  "4:10 AM",
+                        "departsIn":  "2 hr 17 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 649",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
-                        "gate":  "133B",
-                        "time":  "3:55 AM",
-                        "departsIn":  "2 hr 4 mins",
+                        "flightNumber":  "5J 404",
+                        "destCode":  "LAO",
+                        "destCity":  "Laoag",
+                        "gate":  "132",
+                        "time":  "3:40 AM",
+                        "departsIn":  "1 hr 47 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134A",
                         "time":  "4:00 AM",
-                        "departsIn":  "2 hr 9 mins",
+                        "departsIn":  "2 hr 7 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
