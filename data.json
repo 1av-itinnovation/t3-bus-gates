@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T10:48:02.7608538Z",
+    "updated":  "2026-12-21T10:50:01.5483920Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,12 +45,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 471",
+                        "destCode":  "BCD",
+                        "destCity":  "Bacolod",
+                        "gate":  "131",
+                        "time":  "8:35 PM",
+                        "departsIn":  "1 hr 45 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 981",
                         "destCode":  "DVO",
                         "destCity":  "Davao",
                         "gate":  "132",
                         "time":  "7:25 PM",
-                        "departsIn":  "37 mins",
+                        "departsIn":  "36 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +72,7 @@
                         "destCity":  "Bohol",
                         "gate":  "133B",
                         "time":  "8:20 PM",
-                        "departsIn":  "1 hr 32 mins",
+                        "departsIn":  "1 hr 31 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +83,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "7:17 PM",
-                        "departsIn":  "29 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
