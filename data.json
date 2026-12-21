@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T02:06:01.3175265Z",
+    "updated":  "2026-12-21T02:08:01.9531151Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Butuan",
                         "gate":  "131",
                         "time":  "10:35 AM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "27 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "10:15 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "7 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "11:30 AM",
-                        "departsIn":  "1 hr 25 mins",
+                        "departsIn":  "1 hr 22 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "133B",
                         "time":  "10:25 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "17 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,19 +94,19 @@
                         "destCity":  "Cebu",
                         "gate":  "134A",
                         "time":  "10:10 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 3555",
-                        "destCode":  "ZAM",
-                        "destCity":  "Zamboanga",
+                        "flightNumber":  "5J 971",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
                         "gate":  "134B",
-                        "time":  "10:05 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "10:55 AM",
+                        "departsIn":  "47 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
