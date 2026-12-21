@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T10:26:01.5156787Z",
+    "updated":  "2026-12-21T10:28:01.2418485Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Davao",
                         "gate":  "132",
                         "time":  "7:25 PM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133A",
                         "time":  "6:40 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,19 +72,19 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "6:40 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 459",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
+                        "flightNumber":  "5J 389",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
-                        "time":  "6:25 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "7:15 PM",
+                        "departsIn":  "48 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
