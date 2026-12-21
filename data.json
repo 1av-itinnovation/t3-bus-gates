@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T05:10:02.9697770Z",
+    "updated":  "2026-12-21T05:12:04.6700633Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "131",
                         "time":  "1:55 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "132",
                         "time":  "1:15 PM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,19 +72,19 @@
                         "destCity":  "General Santos",
                         "gate":  "133B",
                         "time":  "1:40 PM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 909",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
+                        "flightNumber":  "5J 2633",
+                        "destCode":  "DGT",
+                        "destCity":  "Dumaguete",
                         "gate":  "134A",
-                        "time":  "1:10 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "2:10 PM",
+                        "departsIn":  "58 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -94,7 +94,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "134B",
                         "time":  "2:00 PM",
-                        "departsIn":  "51 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
