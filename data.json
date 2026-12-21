@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T04:10:03.2468560Z",
+    "updated":  "2026-12-21T04:12:03.0140269Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "12:22 PM",
-                        "departsIn":  "13 mins",
+                        "departsIn":  "11 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,8 +61,8 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "12:25 PM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -72,7 +72,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "1:10 PM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134B",
                         "time":  "12:40 PM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
