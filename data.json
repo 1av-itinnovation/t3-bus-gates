@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T13:00:00.7553094Z",
+    "updated":  "2026-12-21T13:02:00.0321780Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -45,12 +45,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 967",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
+                        "gate":  "133A",
+                        "time":  "10:20 PM",
+                        "departsIn":  "1 hr 19 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 2717",
                         "destCode":  "TAG",
                         "destCity":  "Bohol",
                         "gate":  "133B",
                         "time":  "9:30 PM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,19 +72,8 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "9:55 PM",
-                        "departsIn":  "56 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 979",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "134B",
-                        "time":  "9:00 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
