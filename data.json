@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T06:00:01.6144507Z",
+    "updated":  "2026-12-21T06:02:01.8239947Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "2:55 PM",
-                        "departsIn":  "56 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "2:20 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "General Santos",
                         "gate":  "133A",
                         "time":  "3:10 PM",
-                        "departsIn":  "1 hr 11 mins",
+                        "departsIn":  "1 hr 9 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "2:55 PM",
-                        "departsIn":  "56 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,19 +94,19 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134A",
                         "time":  "2:10 PM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 508",
-                        "destCode":  "TUG",
-                        "destCity":  "Tuguegarao",
+                        "flightNumber":  "5J 357",
+                        "destCode":  "RXS",
+                        "destCity":  "Roxas",
                         "gate":  "134B",
-                        "time":  "2:00 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "3:00 PM",
+                        "departsIn":  "59 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
