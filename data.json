@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T10:09:59.1245081Z",
+    "updated":  "2026-12-21T10:12:02.2880480Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,8 +50,8 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "6:15 PM",
-                        "departsIn":  "6 mins",
-                        "status":  "Gate Closed",
+                        "departsIn":  "4 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,7 +61,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133A",
                         "time":  "6:40 PM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "6:20 PM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -82,7 +82,7 @@
                         "destCode":  "TAC",
                         "destCity":  "Tacloban",
                         "gate":  "134A",
-                        "time":  "6:38 PM",
+                        "time":  "6:40 PM",
                         "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
@@ -94,8 +94,8 @@
                         "destCity":  "Iloilo",
                         "gate":  "134B",
                         "time":  "6:25 PM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
