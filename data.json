@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-21T23:30:01.4552489Z",
+    "updated":  "2026-12-21T23:32:00.9343747Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "7:50 AM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "132",
                         "time":  "8:00 AM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "133",
                         "time":  "7:55 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,19 +83,19 @@
                         "destCity":  "Virac",
                         "gate":  "133A",
                         "time":  "8:10 AM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 891",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
+                        "flightNumber":  "5J 551",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
                         "gate":  "133B",
-                        "time":  "7:30 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "8:05 AM",
+                        "departsIn":  "34 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -105,7 +105,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "7:35 AM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -116,7 +116,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134B",
                         "time":  "7:55 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
