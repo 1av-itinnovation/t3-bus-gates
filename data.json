@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T02:10:01.4017572Z",
+    "updated":  "2026-12-22T02:12:01.8485116Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "131",
                         "time":  "10:45 AM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,19 +61,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "10:15 AM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 585",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
+                        "flightNumber":  "5J 2627",
+                        "destCode":  "DGT",
+                        "destCity":  "Dumaguete",
                         "gate":  "133",
-                        "time":  "10:10 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "11:20 AM",
+                        "departsIn":  "1 hr 9 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +83,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133A",
                         "time":  "10:35 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +94,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "133B",
                         "time":  "10:15 AM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +105,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "10:25 AM",
-                        "departsIn":  "16 mins",
+                        "departsIn":  "14 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -116,7 +116,7 @@
                         "destCity":  "General Santos",
                         "gate":  "134B",
                         "time":  "10:55 AM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
