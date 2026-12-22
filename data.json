@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T20:22:04.1853445Z",
+    "updated":  "2026-12-22T20:24:02.7827871Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -48,13 +48,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 321",
-                        "destCode":  "DRP",
-                        "destCity":  "Legazpi (Daraga)",
+                        "flightNumber":  "5J 3191",
+                        "destCode":  "OZC",
+                        "destCity":  "Ozamiz",
                         "gate":  "131",
-                        "time":  "4:22 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "5:25 AM",
+                        "departsIn":  "1 hr 2 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -64,7 +64,7 @@
                         "destCity":  "Davao",
                         "gate":  "132",
                         "time":  "4:25 AM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -75,8 +75,8 @@
                         "destCity":  "Iloilo",
                         "gate":  "133",
                         "time":  "4:35 AM",
-                        "departsIn":  "14 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "12 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -86,7 +86,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "4:55 AM",
-                        "departsIn":  "34 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -97,7 +97,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "4:30 AM",
-                        "departsIn":  "9 mins",
+                        "departsIn":  "7 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -108,7 +108,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134A",
                         "time":  "4:30 AM",
-                        "departsIn":  "9 mins",
+                        "departsIn":  "7 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -119,7 +119,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134B",
                         "time":  "5:10 AM",
-                        "departsIn":  "49 mins",
+                        "departsIn":  "47 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
