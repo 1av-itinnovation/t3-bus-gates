@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T13:24:00.1122692Z",
+    "updated":  "2026-12-22T13:25:59.7237603Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -48,12 +48,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 951",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
+                        "gate":  "131",
+                        "time":  "10:45 PM",
+                        "departsIn":  "1 hr 20 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 2269",
                         "destCode":  "ILO",
                         "destCity":  "Iloilo",
                         "gate":  "133",
                         "time":  "9:50 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -64,7 +75,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "9:55 PM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "30 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -75,7 +86,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134A",
                         "time":  "9:30 PM",
-                        "departsIn":  "7 mins",
+                        "departsIn":  "5 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
