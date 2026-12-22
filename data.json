@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T04:38:00.6966540Z",
+    "updated":  "2026-12-22T04:40:02.8672508Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "131",
                         "time":  "1:15 PM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "36 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Davao",
                         "gate":  "132",
                         "time":  "1:40 PM",
-                        "departsIn":  "1 hr 3 mins",
+                        "departsIn":  "1 hr 1 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +72,19 @@
                         "destCity":  "Butuan",
                         "gate":  "133A",
                         "time":  "1:05 PM",
-                        "departsIn":  "28 mins",
+                        "departsIn":  "26 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 327",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
+                        "gate":  "133B",
+                        "time":  "2:00 PM",
+                        "departsIn":  "1 hr 20 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,8 +94,19 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "12:40 PM",
-                        "departsIn":  "3 mins",
+                        "departsIn":  "1 mins",
                         "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 508",
+                        "destCode":  "TUG",
+                        "destCity":  "Tuguegarao",
+                        "gate":  "134B",
+                        "time":  "1:55 PM",
+                        "departsIn":  "1 hr 15 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
