@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T09:45:59.2349815Z",
+    "updated":  "2026-12-22T09:48:01.1135338Z",
     "test":  false,
     "keepPast":  false,
     "page":  "E9C35D4AE91D",
@@ -53,7 +53,7 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "6:15 PM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -64,7 +64,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "6:20 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -75,7 +75,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133",
                         "time":  "6:10 PM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -86,19 +86,19 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
                         "time":  "6:12 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 569",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
+                        "flightNumber":  "5J 459",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
                         "gate":  "133B",
-                        "time":  "5:45 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "6:25 PM",
+                        "departsIn":  "38 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -108,7 +108,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "5:55 PM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -119,7 +119,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "5:49 PM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
