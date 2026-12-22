@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T21:26:02.2629689Z",
+    "updated":  "2026-12-22T21:28:02.0701733Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -48,13 +48,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 3191",
-                        "destCode":  "OZC",
-                        "destCity":  "Ozamiz",
+                        "flightNumber":  "5J 889",
+                        "destCode":  "MPH",
+                        "destCity":  "Boracay (Caticlan)",
                         "gate":  "131",
-                        "time":  "5:25 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "6:10 AM",
+                        "departsIn":  "43 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -64,7 +64,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "132",
                         "time":  "5:55 AM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -75,7 +75,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "5:40 AM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -86,7 +86,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133B",
                         "time":  "5:55 AM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -97,7 +97,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134A",
                         "time":  "6:05 AM",
-                        "departsIn":  "40 mins",
+                        "departsIn":  "38 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -108,7 +108,7 @@
                         "destCity":  "Roxas",
                         "gate":  "134B",
                         "time":  "6:05 AM",
-                        "departsIn":  "40 mins",
+                        "departsIn":  "38 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
