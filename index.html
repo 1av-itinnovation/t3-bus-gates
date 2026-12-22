@@ -267,7 +267,8 @@
       drop: 180,      // clear all flights
       late: 5,        // past departure
       gone: 30,       // removed
-      soon: 10        // countdown turns yellow
+      soon: 10,       // countdown turns yellow
+      boarding: 45    // 5J's "Proceed to Gate" shows as text.nowBoarding from this many minutes (departsIn)
     },
     text: {
       title:'Bus Gate Flights', subtitle:'NAIA Terminal 3 · Departures', live:'Live', fetching:'Fetching new updates…',
@@ -276,10 +277,11 @@
       noFlights:'No flights yet', noFlightsHint:'Flights appear about 1 hour before departure', waiting:'Waiting for flight updates',
       confirmGate:'Please confirm your gate',
       footer1:'Only passengers on these flights should proceed to the bus gates.',
-      footer2:'Your gate number will be shown *1 hour before* your flight departs.'   // *text* = highlighted
+      footer2:'Your gate number will be shown *1 hour before* your flight departs.',   // *text* = highlighted
+      nowBoarding:'Prepare for Boarding'
     }
   };
-  var GATES, MIN, TEXT;
+  var GATES, MIN, TEXT, BOARDING=false;   // BOARDING: "Prepare for Boarding" switch (board-settings.json showNowBoarding)
   var DATA_URL = 'data.json';
   var RELOAD_MINUTES = 10;      // reload if no data this long
   var LOAD_TIMEOUT_MS = 15000;
@@ -335,6 +337,7 @@
     GATES = GATES.slice().sort(function(a,b){ return a.localeCompare(b,'en',{numeric:true}); });   // always A-Z
     MIN={}; for(k in DEFAULTS.minutes){ v=s.minutes && s.minutes[k]; MIN[k]= typeof v==='number' && v>0? v : DEFAULTS.minutes[k]; }
     TEXT={}; for(k in DEFAULTS.text){ v=s.text && s.text[k]; TEXT[k]= typeof v==='string' && v? v : DEFAULTS.text[k]; }
+    BOARDING = s.nowBoarding===true;
     ['title','subtitle','footer1','footer2'].forEach(function(id){
       var e=document.getElementById(id); e.textContent='';
       TEXT[id].split('*').forEach(function(part,i){ e.appendChild(el('span', i%2? 'hl' : null, part)); });
@@ -430,6 +433,11 @@
       // status exactly as the endpoint sends it (data over 30 min old: ask to confirm instead)
       var status = next.status;
       if(old && !next.cancelled) status = '';   // old data: no status (5J has not confirmed it); the top notice asks to check the airport screens
+      // countdown exactly as 5J sends it (departsIn); none when data is over the stale limit
+      var din = (!next.cancelled && age<=MIN.stale && typeof next.departsIn==='string')? /^(?:(\d{1,2}) hrs? )?(\d{1,3}) mins?$/.exec(next.departsIn) : null;
+      var sm = din? (+(din[1]||0))*60 + (+din[2]) : 0;
+      // 5J's "Proceed to Gate" within the boarding minutes (by 5J's departsIn) shows as text.nowBoarding; data keeps 5J's word
+      if(BOARDING && din && sm<=MIN.boarding && /^proceed to gate$/i.test(status||'')) status = TEXT.nowBoarding;
       var crit = !old && /gate.?closed|cancel/i.test(status||'');   // 5J's own status
       if(status) flt.appendChild(el('span','st'+(crit?' crit':''), status));
       now.appendChild(flt);
@@ -440,9 +448,6 @@
       var tp = timeParts(next.time), tb = el('div','tb');
       var tv = el('span','tv'+(next.cancelled?' off':''), tp.main); tm.appendChild(tv);
       if(tp.ap) tv.appendChild(el('span','ap',tp.ap));
-      // countdown exactly as 5J sends it (departsIn); none at 0 mins or when data is over the stale limit
-      var din = (!next.cancelled && age<=MIN.stale && typeof next.departsIn==='string')? /^(?:(\d{1,2}) hrs? )?(\d{1,3}) mins?$/.exec(next.departsIn) : null;
-      var sm = din? (+(din[1]||0))*60 + (+din[2]) : 0;
       if(sm>0) tb.appendChild(el('span','chip'+(sm<=MIN.soon?' soon':''), 'In '+next.departsIn));
       tm.appendChild(tb);
       now.appendChild(tm);
