@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T01:20:01.6863729Z",
+    "updated":  "2026-12-22T01:22:01.7070435Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Butuan",
                         "gate":  "131",
                         "time":  "9:45 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "10:15 AM",
-                        "departsIn":  "56 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133",
                         "time":  "10:10 AM",
-                        "departsIn":  "51 mins",
+                        "departsIn":  "49 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133A",
                         "time":  "9:25 AM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,19 +94,19 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "133B",
                         "time":  "10:15 AM",
-                        "departsIn":  "56 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 196",
-                        "destCode":  "CYZ",
-                        "destCity":  "Cauayan",
+                        "flightNumber":  "5J 451",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
                         "gate":  "134A",
-                        "time":  "9:20 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "10:25 AM",
+                        "departsIn":  "1 hr 4 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -116,7 +116,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134B",
                         "time":  "10:05 AM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
