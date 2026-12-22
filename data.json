@@ -1,8 +1,8 @@
 {
-    "updated":  "2026-12-22T09:42:00.9003678Z",
+    "updated":  "2026-12-22T09:44:01.9840045Z",
     "test":  false,
     "keepPast":  false,
-    "page":  "4100C642E0F0",
+    "page":  "E9C35D4AE91D",
     "photos":  [
 
                ],
@@ -25,7 +25,8 @@
                                      "drop":  180,
                                      "late":  5,
                                      "gone":  30,
-                                     "soon":  10
+                                     "soon":  10,
+                                     "boarding":  45
                                  },
                      "text":  {
                                   "title":  "Bus Gate Flights",
@@ -40,8 +41,10 @@
                                   "checkStaff":  "Check with gate staff",
                                   "confirmGate":  "Please confirm your gate",
                                   "footer1":  "Only passengers on these flights should proceed to the bus gates.",
-                                  "footer2":  "Your gate number will be shown *1 hour before* your flight departs."
-                              }
+                                  "footer2":  "Your gate number will be shown *1 hour before* your flight departs.",
+                                  "nowBoarding":  "Prepare for Boarding"
+                              },
+                     "nowBoarding":  true
                  },
     "flights":  [
                     {
@@ -50,7 +53,7 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "6:15 PM",
-                        "departsIn":  "34 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +64,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "6:20 PM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +75,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133",
                         "time":  "6:10 PM",
-                        "departsIn":  "29 mins",
+                        "departsIn":  "27 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -82,8 +85,8 @@
                         "destCode":  "DGT",
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
-                        "time":  "6:05 PM",
-                        "departsIn":  "24 mins",
+                        "time":  "6:12 PM",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,7 +97,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "5:45 PM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -105,7 +108,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "5:55 PM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -116,7 +119,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "5:49 PM",
-                        "departsIn":  "8 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
