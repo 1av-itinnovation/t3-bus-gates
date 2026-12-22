@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T10:02:01.4587241Z",
+    "updated":  "2026-12-22T10:04:02.3443067Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -44,7 +44,7 @@
                                   "footer2":  "Your gate number will be shown *1 hour before* your flight departs.",
                                   "nowBoarding":  "Prepare for Boarding"
                               },
-                     "nowBoarding":  true
+                     "nowBoarding":  false
                  },
     "flights":  [
                     {
@@ -53,7 +53,7 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "6:15 PM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -64,7 +64,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "6:20 PM",
-                        "departsIn":  "19 mins",
+                        "departsIn":  "17 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -75,7 +75,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133",
                         "time":  "6:10 PM",
-                        "departsIn":  "9 mins",
+                        "departsIn":  "7 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -86,7 +86,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
                         "time":  "6:12 PM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -97,7 +97,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133B",
                         "time":  "6:25 PM",
-                        "departsIn":  "24 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -108,7 +108,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134B",
                         "time":  "6:40 PM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
