@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T07:46:02.2851958Z",
+    "updated":  "2026-12-22T07:48:02.1068068Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,7 +50,7 @@
                         "destCity":  "Kalibo",
                         "gate":  "131",
                         "time":  "4:05 PM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -61,7 +61,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "132",
                         "time":  "4:05 PM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,7 +72,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133",
                         "time":  "4:45 PM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -83,7 +83,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "4:10 PM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,19 +94,8 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "4:15 PM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 487",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
-                        "gate":  "134B",
-                        "time":  "3:45 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
