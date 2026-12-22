@@ -52,14 +52,14 @@
   .tile > *{ white-space:nowrap; line-height:1.15; }
   .flt .city, .flt .st{ line-height:1.4; }   /* room for g and y */
   .badge{ width:256px; flex-shrink:0; }
-  .badge .k{ font-size:max(16px,calc(16px*var(--s))); font-weight:700; letter-spacing:.06em; color:var(--muted); }
+  .badge .k{ font-size:calc(16px*var(--s)); font-size:max(16px,calc(16px*var(--s))); font-weight:700; letter-spacing:.06em; color:var(--muted); }
   /* gate, flight and time share one size */
   .no, .fno, .tv{ font-size:calc(45px*var(--s)); font-weight:800; letter-spacing:-.01em; }
   .badge .no{ color:var(--blue); }
   .badge .k.re, .badge .was{ color:var(--red); }
-  .badge .was{ font-size:max(16px,calc(17px*var(--s))); font-weight:700; }
+  .badge .was{ font-size:calc(17px*var(--s)); font-size:max(16px,calc(17px*var(--s))); font-weight:700; }
 
-  .now{ flex:1; min-width:0; display:grid; grid-template-columns:minmax(0,1fr) 256px; gap:14px; }
+  .now{ flex:1; min-width:0; display:grid; grid-template-columns:minmax(0,1fr) 256px; grid-gap:14px; gap:14px; }
   .flt{ background:var(--blue); color:#fff; }
   /* New flight (and every flight once after a page load): the plane uncovers the city photo across the whole tile, it stays a few seconds, then fades back to blue (once)
      (photos from the Cebu Pacific website, stored in assets/cities) */
@@ -76,9 +76,9 @@
   .flt .city{ font-size:calc(26px*var(--s)); font-weight:700; overflow:hidden; text-overflow:ellipsis; }
   .flt .code{ font-weight:600; opacity:.9; }
   .flt .st{ font-size:calc(21px*var(--s)); font-weight:700; color:var(--accent); overflow:hidden; text-overflow:ellipsis; }
-  .time .tl{ font-size:max(16px,calc(17px*var(--s))); font-weight:600; color:var(--muted); }
+  .time .tl{ font-size:calc(17px*var(--s)); font-size:max(16px,calc(17px*var(--s))); font-weight:600; color:var(--muted); }
   .time .tl.re{ font-weight:700; color:var(--red); }
-  .time .tb{ display:flex; align-items:center; gap:8px; font-size:max(17px,calc(17px*var(--s))); font-weight:600; color:var(--muted); }
+  .time .tb{ display:flex; align-items:center; gap:8px; font-size:calc(17px*var(--s)); font-size:max(17px,calc(17px*var(--s))); font-weight:600; color:var(--muted); }
   .chip{ padding:.2em .45em; border-radius:6px; font-size:.95em; font-weight:700; background:#E8F2FD; color:var(--blue); }
   .chip.soon{ background:var(--accent); color:var(--ink); }
   .flt.off{ background:#5A6472; }
@@ -151,7 +151,7 @@
 
   /* Flight leaving a gate (departed or no longer sent by 5J): plane takes off, old flight fades away, next one comes in (once) */
   .gate.left{ position:relative; }
-  .gate .dep{ position:absolute; top:0; bottom:0; left:270px; right:0; z-index:4; display:grid; grid-template-columns:minmax(0,1fr) 256px; gap:14px; pointer-events:none; animation:depOut 1s ease-in calc(var(--l,0s) + .4s) 1 both; }
+  .gate .dep{ position:absolute; top:0; bottom:0; left:270px; right:0; z-index:4; display:grid; grid-template-columns:minmax(0,1fr) 256px; grid-gap:14px; gap:14px; pointer-events:none; animation:depOut 1s ease-in calc(var(--l,0s) + .4s) 1 both; }
   #stage.dense .gate .dep{ left:246px; grid-template-columns:minmax(0,1fr) 232px; }
   @keyframes depOut{ 0%{ opacity:1; transform:none } 100%{ opacity:0; transform:translateX(90px); visibility:hidden } }
   .gate .tko{ position:absolute; left:300px; top:50%; margin-top:-30px; width:60px; height:60px; z-index:6; pointer-events:none; animation:takeoff 1.7s ease-in var(--l,0s) 1 both; }
@@ -171,18 +171,18 @@
   #stage.land .warn{ margin:10px 48px 0; padding:10px 24px; font-size:22px; }
   #stage.land .nextbar{ padding:8px 48px 0; } #stage.land .nextbar .inner{ height:54px; }
   #stage.land main{ padding:10px 48px; gap:9px; }
-  #stage.land .tile{ grid-template-rows:none; grid-auto-rows:auto; row-gap:2px; }
+  #stage.land .tile{ grid-template-rows:none; grid-auto-rows:auto; grid-row-gap:2px; row-gap:2px; }
   #stage.land .no, #stage.land .fno, #stage.land .tv{ font-size:calc(48px*var(--s)); }
   #stage.land .badge .k{ font-size:calc(17px*var(--s)); }
   /* flight tile: number, city, then status on the right */
-  #stage.land .flt{ grid-template-columns:auto minmax(0,1fr) auto; grid-template-rows:1fr; column-gap:calc(30px*var(--s)); }
+  #stage.land .flt{ grid-template-columns:auto minmax(0,1fr) auto; grid-template-rows:1fr; grid-column-gap:calc(30px*var(--s)); column-gap:calc(30px*var(--s)); }
   #stage.land .flt .fno{ grid-column:1; grid-row:1; }
   #stage.land .flt .city{ grid-column:2; grid-row:1; font-size:calc(31px*var(--s)); }
   #stage.land .flt .st{ grid-column:3; grid-row:1; justify-self:end; font-size:calc(27px*var(--s)); }
   #stage.land .flt .st.crit{ margin-left:0; }
   /* time tile: label above, time and countdown side by side */
   #stage.land .now, #stage.land .gate .dep{ grid-template-columns:minmax(0,1fr) 420px; }
-  #stage.land .time{ grid-template-columns:auto minmax(0,1fr); column-gap:18px; }
+  #stage.land .time{ grid-template-columns:auto minmax(0,1fr); grid-column-gap:18px; column-gap:18px; }
   #stage.land .time .tl{ grid-column:1 / span 2; font-size:calc(18px*var(--s)); }
   #stage.land .time .tb{ font-size:calc(21px*var(--s)); }
   #stage.land .empty .e1{ font-size:calc(30px*var(--s)); } #stage.land .empty .e2{ font-size:calc(22px*var(--s)); }
@@ -194,11 +194,20 @@
   @keyframes photoWide{ 0%,8.2%{ clip-path:inset(0 100% 0 0); opacity:1 } 9.2%{ clip-path:inset(0 94.5% 0 0); opacity:1 } 10.2%{ clip-path:inset(0 86.8% 0 0); opacity:1 } 11.2%{ clip-path:inset(0 78.5% 0 0); opacity:1 } 12.2%{ clip-path:inset(0 69.6% 0 0); opacity:1 } 13.3%{ clip-path:inset(0 60.2% 0 0); opacity:1 } 14.3%{ clip-path:inset(0 50.5% 0 0); opacity:1 } 15.3%{ clip-path:inset(0 40.6% 0 0); opacity:1 } 16.3%{ clip-path:inset(0 30.8% 0 0); opacity:1 } 17.3%{ clip-path:inset(0 21.1% 0 0); opacity:1 } 18.4%{ clip-path:inset(0 11.7% 0 0); opacity:1 } 19.4%{ clip-path:inset(0 2.8% 0 0); opacity:1 } 20.4%{ clip-path:inset(0 0 0 0); opacity:1 } 91.8%{ clip-path:inset(0 0 0 0); opacity:1; animation-timing-function:cubic-bezier(.4,0,.2,1) } 98.0%,100%{ clip-path:inset(0 0 0 0); opacity:0 } }
   @media (prefers-reduced-motion: reduce){ #stage.land .flt .bg{ animation-name:photoFade } }
   @keyframes flybyWide{ 0%{ transform:translateX(-90px); opacity:0 } 10%,88%{ opacity:1 } 100%{ transform:translateX(1880px); opacity:0 } }
-  #stage.land footer{ display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:48px; row-gap:4px; padding:12px 48px 14px; }
+  #stage.land footer{ display:grid; grid-template-columns:minmax(0,1fr) auto; grid-column-gap:48px; grid-row-gap:4px; column-gap:48px; row-gap:4px; padding:12px 48px 14px; }
   #stage.land .n1, #stage.land .n2{ grid-column:1; font-size:22px; min-height:30px; }
   #stage.land .legend{ grid-column:2; grid-row:1 / span 2; flex-direction:column; align-items:flex-end; justify-content:center; gap:8px; height:auto; margin:0; font-size:20px; }
   #stage.land .legend .r{ font-size:20px; }
-  #stage.land .tag{ height:30px; display:inline-flex; align-items:center; }</style>
+  #stage.land .tag{ height:30px; display:inline-flex; align-items:center; }
+  /* Old browsers without flexbox gap (Chrome before 84, e.g. one gate Pi): same spacing with margins */
+  .nogap .brand > * + *{ margin-left:24px; } .nogap .brand > .logo-txt{ margin-left:0; } .nogap .clockbox > * + *{ margin-top:8px; } .nogap .meta > * + *{ margin-left:18px; } .nogap .live > * + *{ margin-left:8px; }
+  .nogap .warn > * + *{ margin-left:16px; } .nogap .nextbar .inner > * + *{ margin-left:16px; }
+  .nogap main > * + *{ margin-top:16px; } .nogap #stage.dense main > * + *{ margin-top:12px; } .nogap #stage.land main > * + *{ margin-top:9px; }
+  .nogap .gate > .badge{ margin-right:14px; } .nogap .tb > * + *{ margin-left:8px; } .nogap .empty > * + *{ margin-left:24px; }
+  .nogap footer > * + *{ margin-top:18px; } .nogap #stage.dense footer > * + *{ margin-top:8px; } .nogap #stage.land footer > * + *{ margin-top:0; }
+  .nogap footer > .legend{ margin-top:28px; } .nogap #stage.dense footer > .legend{ margin-top:12px; } .nogap #stage.land footer > .legend{ margin-top:0; }
+  .nogap .n1 > * + *, .nogap .n2 > * + *{ margin-left:16px; } .nogap .legend > * + *{ margin-left:24px; } .nogap .legend .l > * + *{ margin-left:32px; } .nogap .legend .tag{ margin-right:12px; }
+  .nogap #stage.land .legend > * + *{ margin-left:0; margin-top:8px; }</style>
 </head>
 <body>
 <div id="wrap"><div id="stage">
@@ -257,6 +266,8 @@
 <script>
 (function(){
   "use strict";
+  // no flexbox gap (old browser): turn on the margin spacing (html.nogap)
+  (function(){ var t=document.createElement('div'); t.style.display='flex'; t.style.flexDirection='column'; t.style.rowGap='1px'; t.appendChild(document.createElement('div')); t.appendChild(document.createElement('div')); document.body.appendChild(t); var ok=t.scrollHeight===1; document.body.removeChild(t); if(!ok) document.documentElement.className+=' nogap'; })();
   // Defaults. The real settings come with data.json.
   var DEFAULTS = {
     gates: ['131','132','133','133A','133B','134','134A','134B'],
