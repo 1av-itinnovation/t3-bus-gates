@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T22:10:01.7883278Z",
+    "updated":  "2026-12-22T22:12:01.0582905Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -48,13 +48,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 889",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
+                        "flightNumber":  "5J 2501",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
                         "gate":  "131",
-                        "time":  "6:10 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "7:05 AM",
+                        "departsIn":  "54 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -64,7 +64,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "132",
                         "time":  "6:30 AM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -75,7 +75,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133",
                         "time":  "7:24 AM",
-                        "departsIn":  "1 hr 15 mins",
+                        "departsIn":  "1 hr 13 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -86,7 +86,7 @@
                         "destCity":  "Dipolog",
                         "gate":  "133A",
                         "time":  "6:15 AM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -97,7 +97,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133B",
                         "time":  "6:45 AM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -108,7 +108,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134A",
                         "time":  "6:50 AM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -119,7 +119,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134B",
                         "time":  "6:20 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
