@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T12:20:00.0236124Z",
+    "updated":  "2026-12-22T12:22:00.1287451Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -48,12 +48,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 615",
+                        "destCode":  "TAG",
+                        "destCity":  "Bohol",
+                        "gate":  "131",
+                        "time":  "9:11 PM",
+                        "departsIn":  "50 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 567",
                         "destCode":  "CEB",
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "8:35 PM",
-                        "departsIn":  "16 mins",
+                        "departsIn":  "14 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -64,7 +75,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "9:00 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -75,7 +86,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134A",
                         "time":  "9:30 PM",
-                        "departsIn":  "1 hr 11 mins",
+                        "departsIn":  "1 hr 9 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
