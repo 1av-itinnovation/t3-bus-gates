@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-22T08:30:00.4159786Z",
+    "updated":  "2026-12-22T08:32:01.3675890Z",
     "test":  false,
     "keepPast":  false,
     "page":  "4100C642E0F0",
@@ -50,8 +50,8 @@
                         "destCity":  "Tacloban",
                         "gate":  "131",
                         "time":  "4:50 PM",
-                        "departsIn":  "21 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "19 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -61,7 +61,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "132",
                         "time":  "5:20 PM",
-                        "departsIn":  "51 mins",
+                        "departsIn":  "49 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -72,8 +72,8 @@
                         "destCity":  "Iloilo",
                         "gate":  "133",
                         "time":  "4:45 PM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -83,7 +83,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133A",
                         "time":  "4:48 PM",
-                        "departsIn":  "19 mins",
+                        "departsIn":  "17 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -94,9 +94,20 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "5:45 PM",
-                        "departsIn":  "1 hr 16 mins",
+                        "departsIn":  "1 hr 14 mins",
                         "status":  "On Time",
                         "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 391",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
+                        "gate":  "134B",
+                        "time":  "5:31 PM",
+                        "departsIn":  "1 hr 0 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     }
                 ]
