@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T16:57:59.5460630Z",
+    "updated":  "2026-12-23T17:00:00.0835494Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Laoag",
                         "gate":  "131",
                         "time":  "3:40 AM",
-                        "departsIn":  "2 hr 43 mins",
+                        "departsIn":  "2 hr 41 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "3:45 AM",
-                        "departsIn":  "2 hr 48 mins",
+                        "departsIn":  "2 hr 46 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "3:55 AM",
-                        "departsIn":  "2 hr 58 mins",
+                        "departsIn":  "2 hr 56 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
