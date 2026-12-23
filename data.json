@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T00:58:01.8419091Z",
+    "updated":  "2026-12-23T01:00:01.7418395Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -53,7 +53,7 @@
                         "destCity":  "Butuan",
                         "gate":  "132",
                         "time":  "9:25 AM",
-                        "departsIn":  "28 mins",
+                        "departsIn":  "26 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -64,7 +64,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "9:15 AM",
-                        "departsIn":  "18 mins",
+                        "departsIn":  "16 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -75,8 +75,8 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134A",
                         "time":  "9:45 AM",
-                        "departsIn":  "48 mins",
-                        "status":  "On Time",
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -86,7 +86,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "134B",
                         "time":  "9:20 AM",
-                        "departsIn":  "23 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
