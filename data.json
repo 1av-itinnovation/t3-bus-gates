@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T08:36:01.3695630Z",
+    "updated":  "2026-12-23T08:38:01.8363444Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "131",
                         "time":  "4:50 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "5:30 PM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "53 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "5:20 PM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "5:55 PM",
-                        "departsIn":  "1 hr 20 mins",
+                        "departsIn":  "1 hr 18 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -117,8 +117,8 @@
                         "destCode":  "ILO",
                         "destCity":  "Iloilo",
                         "gate":  "134A",
-                        "time":  "5:09 PM",
-                        "departsIn":  "34 mins",
+                        "time":  "5:10 PM",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "4:50 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
