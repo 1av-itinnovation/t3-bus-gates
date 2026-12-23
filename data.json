@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T22:32:05.3617955Z",
+    "updated":  "2026-12-23T22:34:02.7597046Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "131",
                         "time":  "7:30 AM",
-                        "departsIn":  "58 mins",
+                        "departsIn":  "57 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "132",
                         "time":  "7:35 AM",
-                        "departsIn":  "1 hr 3 mins",
+                        "departsIn":  "1 hr 2 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,8 +96,19 @@
                         "destCity":  "Tacloban",
                         "gate":  "133A",
                         "time":  "6:45 AM",
-                        "departsIn":  "13 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 683",
+                        "destCode":  "TAG",
+                        "destCity":  "Bohol",
+                        "gate":  "133B",
+                        "time":  "7:55 AM",
+                        "departsIn":  "1 hr 21 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +118,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "7:10 AM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +129,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "7:20 AM",
-                        "departsIn":  "48 mins",
+                        "departsIn":  "47 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
