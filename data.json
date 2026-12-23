@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T22:06:03.2160602Z",
+    "updated":  "2026-12-23T22:08:02.9996328Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "6:30 AM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,19 +85,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133",
                         "time":  "6:10 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 3551",
-                        "destCode":  "ZAM",
-                        "destCity":  "Zamboanga",
+                        "flightNumber":  "5J 2901",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
                         "gate":  "133A",
-                        "time":  "6:05 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "6:45 AM",
+                        "departsIn":  "38 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,18 +107,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "6:20 AM",
-                        "departsIn":  "15 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 587",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
-                        "gate":  "134",
-                        "time":  "6:05 AM",
-                        "departsIn":  "0 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +118,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "7:10 AM",
-                        "departsIn":  "1 hr 4 mins",
+                        "departsIn":  "1 hr 3 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -140,7 +129,7 @@
                         "destCity":  "Dipolog",
                         "gate":  "134B",
                         "time":  "6:20 AM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
