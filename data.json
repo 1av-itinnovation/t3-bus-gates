@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T06:22:00.3175063Z",
+    "updated":  "2026-12-23T06:24:01.5102142Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "General Santos",
                         "gate":  "131",
                         "time":  "3:10 PM",
-                        "departsIn":  "49 mins",
+                        "departsIn":  "47 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "2:55 PM",
-                        "departsIn":  "34 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133",
                         "time":  "3:20 PM",
-                        "departsIn":  "59 mins",
+                        "departsIn":  "57 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "3:10 PM",
-                        "departsIn":  "49 mins",
+                        "departsIn":  "47 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133B",
                         "time":  "2:55 PM",
-                        "departsIn":  "34 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Roxas",
                         "gate":  "134A",
                         "time":  "3:00 PM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
