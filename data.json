@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T18:28:01.5068388Z",
+    "updated":  "2026-12-23T18:30:02.6877412Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Laoag",
                         "gate":  "131",
                         "time":  "3:40 AM",
-                        "departsIn":  "1 hr 13 mins",
+                        "departsIn":  "1 hr 11 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "132",
                         "time":  "4:00 AM",
-                        "departsIn":  "1 hr 33 mins",
+                        "departsIn":  "1 hr 31 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133",
                         "time":  "4:10 AM",
-                        "departsIn":  "1 hr 43 mins",
+                        "departsIn":  "1 hr 41 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "3:45 AM",
-                        "departsIn":  "1 hr 18 mins",
+                        "departsIn":  "1 hr 16 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133B",
                         "time":  "4:05 AM",
-                        "departsIn":  "1 hr 38 mins",
+                        "departsIn":  "1 hr 36 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "3:55 AM",
-                        "departsIn":  "1 hr 28 mins",
+                        "departsIn":  "1 hr 26 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -140,7 +140,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134B",
                         "time":  "4:15 AM",
-                        "departsIn":  "1 hr 48 mins",
+                        "departsIn":  "1 hr 46 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
