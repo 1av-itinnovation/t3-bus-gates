@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T01:04:02.0031537Z",
+    "updated":  "2026-12-23T01:06:02.9162022Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -53,8 +53,19 @@
                         "destCity":  "Butuan",
                         "gate":  "132",
                         "time":  "9:25 AM",
-                        "departsIn":  "22 mins",
+                        "departsIn":  "20 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 897",
+                        "destCode":  "MPH",
+                        "destCity":  "Boracay (Caticlan)",
+                        "gate":  "133",
+                        "time":  "10:15 AM",
+                        "departsIn":  "1 hr 10 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -64,7 +75,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "9:15 AM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "10 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -75,7 +86,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133B",
                         "time":  "10:25 AM",
-                        "departsIn":  "1 hr 22 mins",
+                        "departsIn":  "1 hr 20 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -86,7 +97,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134A",
                         "time":  "9:45 AM",
-                        "departsIn":  "42 mins",
+                        "departsIn":  "40 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -97,7 +108,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "134B",
                         "time":  "9:20 AM",
-                        "departsIn":  "17 mins",
+                        "departsIn":  "15 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
