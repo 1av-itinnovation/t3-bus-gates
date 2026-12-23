@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T05:06:01.7203473Z",
+    "updated":  "2026-12-23T05:07:59.1277081Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "131",
                         "time":  "1:15 PM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "1:55 PM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,19 +96,19 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "1:40 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 705",
-                        "destCode":  "DPL",
-                        "destCity":  "Dipolog",
+                        "flightNumber":  "5J 508",
+                        "destCode":  "TUG",
+                        "destCity":  "Tuguegarao",
                         "gate":  "133B",
-                        "time":  "1:05 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "2:00 PM",
+                        "departsIn":  "53 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,8 +118,8 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "1:10 PM",
-                        "departsIn":  "5 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "3 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -129,7 +129,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134B",
                         "time":  "2:05 PM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
