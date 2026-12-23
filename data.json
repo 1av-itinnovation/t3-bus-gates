@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T03:16:04.6550179Z",
+    "updated":  "2026-12-23T03:18:02.5286055Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -53,19 +53,19 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "11:35 AM",
-                        "departsIn":  "19 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 385",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
+                        "flightNumber":  "5J 453",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
                         "gate":  "132",
-                        "time":  "11:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "12:40 PM",
+                        "departsIn":  "1 hr 23 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -75,7 +75,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133A",
                         "time":  "11:45 AM",
-                        "departsIn":  "29 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -86,7 +86,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133B",
                         "time":  "11:20 AM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -97,7 +97,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "11:30 AM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -108,7 +108,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "134B",
                         "time":  "12:30 PM",
-                        "departsIn":  "1 hr 14 mins",
+                        "departsIn":  "1 hr 13 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
