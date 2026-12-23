@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T00:28:01.8743637Z",
+    "updated":  "2026-12-23T00:30:02.4955474Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -53,7 +53,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "131",
                         "time":  "8:50 AM",
-                        "departsIn":  "23 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -64,7 +64,7 @@
                         "destCity":  "Butuan",
                         "gate":  "132",
                         "time":  "9:25 AM",
-                        "departsIn":  "58 mins",
+                        "departsIn":  "56 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -75,8 +75,8 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "9:15 AM",
-                        "departsIn":  "48 mins",
-                        "status":  "On Time",
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -86,7 +86,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134A",
                         "time":  "8:40 AM",
-                        "departsIn":  "13 mins",
+                        "departsIn":  "11 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -97,7 +97,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "134B",
                         "time":  "9:20 AM",
-                        "departsIn":  "53 mins",
+                        "departsIn":  "51 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
