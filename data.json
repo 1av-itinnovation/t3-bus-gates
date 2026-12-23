@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T16:47:59.0156018Z",
+    "updated":  "2026-12-23T16:49:59.9194273Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -68,6 +68,27 @@
                      "nowBoarding":  false
                  },
     "flights":  [
-
+                    {
+                        "flightNumber":  "5J 404",
+                        "destCode":  "LAO",
+                        "destCity":  "Laoag",
+                        "gate":  "131",
+                        "time":  "3:40 AM",
+                        "departsIn":  "2 hr 51 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 563",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "133A",
+                        "time":  "3:45 AM",
+                        "departsIn":  "2 hr 56 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    }
                 ]
 }
