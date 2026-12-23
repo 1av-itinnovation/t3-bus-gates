@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T07:10:02.7266658Z",
+    "updated":  "2026-12-23T07:12:01.2096895Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,13 +69,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 991",
-                        "destCode":  "GES",
-                        "destCity":  "General Santos",
+                        "flightNumber":  "5J 1833",
+                        "destCode":  "PPS",
+                        "destCity":  "Puerto Princesa",
                         "gate":  "131",
-                        "time":  "3:10 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:05 PM",
+                        "departsIn":  "54 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +85,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "4:30 PM",
-                        "departsIn":  "1 hr 20 mins",
+                        "departsIn":  "1 hr 19 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,19 +96,19 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133",
                         "time":  "3:20 PM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 455",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
+                        "flightNumber":  "5J 787",
+                        "destCode":  "BXU",
+                        "destCity":  "Butuan",
                         "gate":  "133A",
-                        "time":  "3:10 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:10 PM",
+                        "departsIn":  "59 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,7 +118,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "3:45 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Kalibo",
                         "gate":  "134A",
                         "time":  "3:50 PM",
-                        "departsIn":  "40 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -140,7 +140,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "4:05 PM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
