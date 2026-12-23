@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T17:09:58.6122041Z",
+    "updated":  "2026-12-23T17:11:59.3467100Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,18 @@
                         "destCity":  "Laoag",
                         "gate":  "131",
                         "time":  "3:40 AM",
-                        "departsIn":  "2 hr 31 mins",
+                        "departsIn":  "2 hr 29 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 847",
+                        "destCode":  "ZAM",
+                        "destCity":  "Zamboanga",
+                        "gate":  "132",
+                        "time":  "4:00 AM",
+                        "departsIn":  "2 hr 49 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +96,18 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "3:45 AM",
-                        "departsIn":  "2 hr 36 mins",
+                        "departsIn":  "2 hr 34 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 321",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
+                        "gate":  "133B",
+                        "time":  "4:05 AM",
+                        "departsIn":  "2 hr 54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +118,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "3:55 AM",
-                        "departsIn":  "2 hr 46 mins",
+                        "departsIn":  "2 hr 44 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
