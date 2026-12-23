@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T13:49:58.5936580Z",
+    "updated":  "2026-12-23T13:51:58.6170279Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,19 +74,8 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "10:50 PM",
-                        "departsIn":  "1 hr 1 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 2717",
-                        "destCode":  "TAG",
-                        "destCity":  "Bohol",
-                        "gate":  "132",
-                        "time":  "9:50 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +85,7 @@
                         "destCity":  "Davao",
                         "gate":  "133",
                         "time":  "10:40 PM",
-                        "departsIn":  "51 mins",
+                        "departsIn":  "49 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -107,19 +96,8 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "11:25 PM",
-                        "departsIn":  "1 hr 36 mins",
+                        "departsIn":  "1 hr 34 mins",
                         "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 951",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "133B",
-                        "time":  "9:50 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -129,7 +107,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "9:55 PM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
