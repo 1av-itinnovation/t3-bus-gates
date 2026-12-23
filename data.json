@@ -1,10 +1,31 @@
 {
-    "updated":  "2026-12-23T03:34:03.3331928Z",
+    "updated":  "2026-12-23T03:36:02.3337488Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
     "photos":  [
-
+                   "BCD",
+                   "BXU",
+                   "CEB",
+                   "CGY",
+                   "CYZ",
+                   "DGT",
+                   "DPL",
+                   "DRP",
+                   "DVO",
+                   "GES",
+                   "ILO",
+                   "KLO",
+                   "MPH",
+                   "OZC",
+                   "PAG",
+                   "PPS",
+                   "RXS",
+                   "TAC",
+                   "TAG",
+                   "TUG",
+                   "VRC",
+                   "ZAM"
                ],
     "photosVer":  "B05CD881",
     "settings":  {
@@ -53,7 +74,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "11:35 AM",
-                        "departsIn":  "2 mins",
+                        "departsIn":  "0 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -64,7 +85,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "12:40 PM",
-                        "departsIn":  "1 hr 6 mins",
+                        "departsIn":  "1 hr 5 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -75,7 +96,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133A",
                         "time":  "11:45 AM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "10 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -86,7 +107,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "12:10 PM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "35 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -97,7 +118,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "134B",
                         "time":  "12:30 PM",
-                        "departsIn":  "57 mins",
+                        "departsIn":  "55 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
