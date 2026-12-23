@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-23T10:06:00.9685066Z",
+    "updated":  "2026-12-23T10:08:01.7088207Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "131",
                         "time":  "6:10 PM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "6:50 PM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133",
                         "time":  "6:15 PM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "9:14 PM",
-                        "departsIn":  "3 hr 8 mins",
+                        "departsIn":  "3 hr 6 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "7:25 PM",
-                        "departsIn":  "1 hr 20 mins",
+                        "departsIn":  "1 hr 18 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,19 +129,19 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134A",
                         "time":  "7:00 PM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "53 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 621",
-                        "destCode":  "TAG",
-                        "destCity":  "Bohol",
+                        "flightNumber":  "5J 471",
+                        "destCode":  "BCD",
+                        "destCity":  "Bacolod",
                         "gate":  "134B",
-                        "time":  "6:05 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "8:35 PM",
+                        "departsIn":  "2 hr 27 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
