@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T21:30:02.3488341Z",
+    "updated":  "2026-12-24T21:32:02.0080240Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "6:05 AM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "5:40 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "6:10 AM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Roxas",
                         "gate":  "133B",
                         "time":  "5:50 AM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Dipolog",
                         "gate":  "134A",
                         "time":  "6:15 AM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134B",
                         "time":  "5:55 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
