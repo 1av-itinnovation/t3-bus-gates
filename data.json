@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T08:46:00.9491833Z",
+    "updated":  "2026-12-24T08:48:01.2556632Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "4:50 PM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "132",
                         "time":  "5:20 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "5:45 PM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,18 +107,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133B",
                         "time":  "4:50 PM",
-                        "departsIn":  "5 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 449",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
-                        "gate":  "134A",
-                        "time":  "4:45 PM",
-                        "departsIn":  "0 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
