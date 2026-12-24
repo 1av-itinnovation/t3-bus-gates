@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T18:54:02.2505690Z",
+    "updated":  "2026-12-24T18:56:02.2369302Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,8 @@
                         "destCity":  "Laoag",
                         "gate":  "131",
                         "time":  "3:40 AM",
-                        "departsIn":  "47 mins",
-                        "status":  "On Time",
+                        "departsIn":  "45 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +85,18 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "132",
                         "time":  "4:05 AM",
-                        "departsIn":  "1 hr 12 mins",
+                        "departsIn":  "1 hr 10 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 473",
+                        "destCode":  "BCD",
+                        "destCity":  "Bacolod",
+                        "gate":  "133",
+                        "time":  "4:30 AM",
+                        "departsIn":  "1 hr 35 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +107,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133A",
                         "time":  "3:55 AM",
-                        "departsIn":  "1 hr 2 mins",
+                        "departsIn":  "1 hr 0 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +118,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "4:10 AM",
-                        "departsIn":  "1 hr 17 mins",
+                        "departsIn":  "1 hr 15 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +129,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134A",
                         "time":  "4:00 AM",
-                        "departsIn":  "1 hr 7 mins",
+                        "departsIn":  "1 hr 5 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +140,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "4:25 AM",
-                        "departsIn":  "1 hr 32 mins",
+                        "departsIn":  "1 hr 30 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
