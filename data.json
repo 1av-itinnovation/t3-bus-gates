@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T10:20:00.7997205Z",
+    "updated":  "2026-12-24T10:22:00.7184273Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "6:55 PM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,19 +85,8 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "7:10 PM",
-                        "departsIn":  "51 mins",
+                        "departsIn":  "49 mins",
                         "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 379",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
-                        "gate":  "133",
-                        "time":  "6:20 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +96,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133A",
                         "time":  "6:40 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
