@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T16:53:59.1080171Z",
+    "updated":  "2026-12-24T16:56:01.2807049Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,12 +69,56 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 404",
+                        "destCode":  "LAO",
+                        "destCity":  "Laoag",
+                        "gate":  "131",
+                        "time":  "3:40 AM",
+                        "departsIn":  "2 hr 45 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 2515",
                         "destCode":  "CEB",
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "2:45 AM",
-                        "departsIn":  "1 hr 52 mins",
+                        "departsIn":  "1 hr 50 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 649",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
+                        "gate":  "133A",
+                        "time":  "3:55 AM",
+                        "departsIn":  "2 hr 59 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 383",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
+                        "gate":  "133B",
+                        "time":  "4:10 AM",
+                        "departsIn":  "3 hr 14 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 847",
+                        "destCode":  "ZAM",
+                        "destCity":  "Zamboanga",
+                        "gate":  "134A",
+                        "time":  "4:00 AM",
+                        "departsIn":  "3 hr 4 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
