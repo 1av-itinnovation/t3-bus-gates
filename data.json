@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T13:33:59.2309705Z",
+    "updated":  "2026-12-24T13:35:59.3289177Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "131",
                         "time":  "9:50 PM",
-                        "departsIn":  "17 mins",
+                        "departsIn":  "15 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,8 +85,19 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "9:55 PM",
-                        "departsIn":  "22 mins",
+                        "departsIn":  "20 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 951",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
+                        "gate":  "134A",
+                        "time":  "10:45 PM",
+                        "departsIn":  "1 hr 10 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
