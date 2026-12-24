@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T00:16:02.1466618Z",
+    "updated":  "2026-12-24T00:18:01.6876753Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Roxas",
                         "gate":  "131",
                         "time":  "9:15 AM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,19 +85,8 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "9:25 AM",
-                        "departsIn":  "1 hr 10 mins",
+                        "departsIn":  "1 hr 8 mins",
                         "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 901",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
-                        "gate":  "133",
-                        "time":  "8:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,8 +96,8 @@
                         "destCity":  "General Santos",
                         "gate":  "133A",
                         "time":  "8:25 AM",
-                        "departsIn":  "10 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "8 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,7 +107,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "133B",
                         "time":  "9:20 AM",
-                        "departsIn":  "1 hr 5 mins",
+                        "departsIn":  "1 hr 3 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +118,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "9:15 AM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
