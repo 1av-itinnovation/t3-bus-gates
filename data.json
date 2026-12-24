@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T10:56:00.5332874Z",
+    "updated":  "2026-12-24T10:58:00.7711540Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,23 +69,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 959",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "131",
-                        "time":  "6:55 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 629",
                         "destCode":  "DGT",
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "7:10 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
