@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T10:50:01.0536119Z",
+    "updated":  "2026-12-24T10:52:02.0223551Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "6:55 PM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "7:10 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
