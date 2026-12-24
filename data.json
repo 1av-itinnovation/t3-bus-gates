@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T04:16:02.2842331Z",
+    "updated":  "2026-12-24T04:18:02.1079076Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "133A",
                         "time":  "1:15 PM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,19 +85,19 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "1:05 PM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 957",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
+                        "flightNumber":  "5J 993",
+                        "destCode":  "GES",
+                        "destCity":  "General Santos",
                         "gate":  "134A",
-                        "time":  "12:15 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "1:40 PM",
+                        "departsIn":  "1 hr 23 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
