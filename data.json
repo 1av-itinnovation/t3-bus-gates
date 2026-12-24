@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T21:16:02.7762260Z",
+    "updated":  "2026-12-24T21:18:03.6041681Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "General Santos",
                         "gate":  "131",
                         "time":  "5:20 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "5:40 AM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133A",
                         "time":  "5:25 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Roxas",
                         "gate":  "133B",
                         "time":  "5:50 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,19 +118,19 @@
                         "destCity":  "Dipolog",
                         "gate":  "134A",
                         "time":  "6:15 AM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "57 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 475",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
+                        "flightNumber":  "5J 3551",
+                        "destCode":  "ZAM",
+                        "destCity":  "Zamboanga",
                         "gate":  "134B",
-                        "time":  "5:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "5:55 AM",
+                        "departsIn":  "37 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
