@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T02:48:01.7636579Z",
+    "updated":  "2026-12-24T02:50:03.6019806Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,8 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "11:35 AM",
-                        "departsIn":  "48 mins",
-                        "status":  "On Time",
+                        "departsIn":  "45 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +85,7 @@
                         "destCity":  "Butuan",
                         "gate":  "132",
                         "time":  "11:05 AM",
-                        "departsIn":  "18 mins",
+                        "departsIn":  "15 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "11:15 AM",
-                        "departsIn":  "28 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "11:20 AM",
-                        "departsIn":  "33 mins",
+                        "departsIn":  "30 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134B",
                         "time":  "11:30 AM",
-                        "departsIn":  "43 mins",
+                        "departsIn":  "40 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
