@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T06:08:02.9800445Z",
+    "updated":  "2026-12-24T06:12:01.8925377Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,19 +74,19 @@
                         "destCity":  "Roxas",
                         "gate":  "131",
                         "time":  "3:00 PM",
-                        "departsIn":  "52 mins",
+                        "departsIn":  "49 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 2633",
+                        "flightNumber":  "5J 627",
                         "destCode":  "DGT",
                         "destCity":  "Dumaguete",
                         "gate":  "132",
-                        "time":  "2:10 PM",
-                        "departsIn":  "3 mins",
-                        "status":  "Gate Closed",
+                        "time":  "3:20 PM",
+                        "departsIn":  "1 hr 9 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +96,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "2:20 PM",
-                        "departsIn":  "13 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "2:15 PM",
-                        "departsIn":  "8 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,8 +118,8 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134A",
                         "time":  "2:55 PM",
-                        "departsIn":  "47 mins",
-                        "status":  "On Time",
+                        "departsIn":  "44 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -129,8 +129,8 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134B",
                         "time":  "2:55 PM",
-                        "departsIn":  "47 mins",
-                        "status":  "On Time",
+                        "departsIn":  "44 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
