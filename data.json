@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T03:50:02.1674576Z",
+    "updated":  "2026-12-24T03:52:02.7458504Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,8 @@
                         "destCity":  "Cauayan",
                         "gate":  "132",
                         "time":  "11:55 AM",
-                        "departsIn":  "6 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "4 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +85,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "1:05 PM",
-                        "departsIn":  "1 hr 16 mins",
+                        "departsIn":  "1 hr 13 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Davao",
                         "gate":  "134A",
                         "time":  "12:15 PM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134B",
                         "time":  "12:10 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
