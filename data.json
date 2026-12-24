@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T07:34:01.1504129Z",
+    "updated":  "2026-12-24T07:36:03.7455998Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "131",
                         "time":  "4:05 PM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "4:15 PM",
-                        "departsIn":  "42 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133A",
                         "time":  "4:30 PM",
-                        "departsIn":  "57 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "4:10 PM",
-                        "departsIn":  "37 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Kalibo",
                         "gate":  "134A",
                         "time":  "4:05 PM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134B",
                         "time":  "3:45 PM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
