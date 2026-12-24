@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T03:08:03.6300987Z",
+    "updated":  "2026-12-24T03:10:02.0719042Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "11:35 AM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "26 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,8 +85,8 @@
                         "destCity":  "Cauayan",
                         "gate":  "132",
                         "time":  "11:55 AM",
-                        "departsIn":  "47 mins",
-                        "status":  "On Time",
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +96,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "11:15 AM",
-                        "departsIn":  "7 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "11:20 AM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "11 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134B",
                         "time":  "11:30 AM",
-                        "departsIn":  "22 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
