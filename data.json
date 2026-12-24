@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T17:26:01.2644064Z",
+    "updated":  "2026-12-24T17:28:00.9557926Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Laoag",
                         "gate":  "131",
                         "time":  "3:40 AM",
-                        "departsIn":  "2 hr 15 mins",
+                        "departsIn":  "2 hr 13 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "2:45 AM",
-                        "departsIn":  "1 hr 20 mins",
+                        "departsIn":  "1 hr 18 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133A",
                         "time":  "3:55 AM",
-                        "departsIn":  "2 hr 30 mins",
+                        "departsIn":  "2 hr 28 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "4:10 AM",
-                        "departsIn":  "2 hr 45 mins",
+                        "departsIn":  "2 hr 43 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134A",
                         "time":  "4:00 AM",
-                        "departsIn":  "2 hr 35 mins",
+                        "departsIn":  "2 hr 33 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "4:25 AM",
-                        "departsIn":  "3 hr 0 mins",
+                        "departsIn":  "2 hr 58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
