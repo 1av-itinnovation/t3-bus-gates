@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-24T10:58:00.7711540Z",
+    "updated":  "2026-12-24T11:00:00.3919374Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,8 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "7:10 PM",
-                        "departsIn":  "13 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "11 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
