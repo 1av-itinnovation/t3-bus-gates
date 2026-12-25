@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T08:28:01.0164093Z",
+    "updated":  "2026-12-25T08:29:57.9105499Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -73,8 +73,8 @@
                         "destCode":  "DRP",
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "131",
-                        "time":  "4:48 PM",
-                        "departsIn":  "21 mins",
+                        "time":  "5:02 PM",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "5:20 PM",
-                        "departsIn":  "53 mins",
+                        "departsIn":  "51 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "4:50 PM",
-                        "departsIn":  "23 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
