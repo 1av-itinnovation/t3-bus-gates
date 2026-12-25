@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T15:45:56.9140517Z",
+    "updated":  "2026-12-25T15:55:57.6767649Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -68,16 +68,6 @@
                      "nowBoarding":  false
                  },
     "flights":  [
-                    {
-                        "flightNumber":  "5J 575",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
-                        "gate":  "133B",
-                        "time":  "11:45 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    }
+
                 ]
 }
