@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T08:26:01.2394949Z",
+    "updated":  "2026-12-25T08:28:01.0164093Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "131",
                         "time":  "4:48 PM",
-                        "departsIn":  "23 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "5:20 PM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "53 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,8 +96,8 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "4:50 PM",
-                        "departsIn":  "25 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "23 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
