@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T05:28:00.6861970Z",
+    "updated":  "2026-12-25T05:30:01.0393375Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "131",
                         "time":  "2:05 PM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "36 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Bohol",
                         "gate":  "132",
                         "time":  "2:05 PM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "36 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "133A",
                         "time":  "2:00 PM",
-                        "departsIn":  "33 mins",
+                        "departsIn":  "31 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133B",
                         "time":  "2:10 PM",
-                        "departsIn":  "43 mins",
+                        "departsIn":  "41 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "General Santos",
                         "gate":  "134A",
                         "time":  "1:40 PM",
-                        "departsIn":  "13 mins",
+                        "departsIn":  "11 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134B",
                         "time":  "2:20 PM",
-                        "departsIn":  "53 mins",
+                        "departsIn":  "51 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
