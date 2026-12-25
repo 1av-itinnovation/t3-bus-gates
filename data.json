@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T00:22:01.6904277Z",
+    "updated":  "2026-12-25T00:24:00.8860032Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "8:40 AM",
-                        "departsIn":  "19 mins",
+                        "departsIn":  "17 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "General Santos",
                         "gate":  "132",
                         "time":  "8:25 AM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "8:50 AM",
-                        "departsIn":  "29 mins",
+                        "departsIn":  "27 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "9:25 AM",
-                        "departsIn":  "1 hr 4 mins",
+                        "departsIn":  "1 hr 2 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
