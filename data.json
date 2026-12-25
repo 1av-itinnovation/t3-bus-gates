@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T06:47:57.7800972Z",
+    "updated":  "2026-12-25T06:50:01.6386756Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "2:55 PM",
-                        "departsIn":  "8 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,8 +85,19 @@
                         "destCity":  "General Santos",
                         "gate":  "132",
                         "time":  "3:10 PM",
-                        "departsIn":  "23 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 977",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
+                        "gate":  "133A",
+                        "time":  "4:05 PM",
+                        "departsIn":  "1 hr 16 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +107,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133B",
                         "time":  "3:10 PM",
-                        "departsIn":  "23 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +118,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134A",
                         "time":  "2:55 PM",
-                        "departsIn":  "8 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +129,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134B",
                         "time":  "3:20 PM",
-                        "departsIn":  "33 mins",
+                        "departsIn":  "31 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
