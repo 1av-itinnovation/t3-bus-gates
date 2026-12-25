@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T07:50:00.4789477Z",
+    "updated":  "2026-12-25T07:51:59.8459701Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,14 +69,14 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 331",
-                        "destCode":  "KLO",
-                        "destCity":  "Kalibo",
+                        "flightNumber":  "5J 319",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
                         "gate":  "131",
-                        "time":  "3:50 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
+                        "time":  "4:48 PM",
+                        "departsIn":  "57 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
@@ -85,8 +85,8 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "132",
                         "time":  "4:05 PM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,8 +96,8 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "4:05 PM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +107,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "4:10 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "4:50 PM",
-                        "departsIn":  "1 hr 1 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -128,8 +128,8 @@
                         "destCode":  "ILO",
                         "destCity":  "Iloilo",
                         "gate":  "134B",
-                        "time":  "4:16 PM",
-                        "departsIn":  "27 mins",
+                        "time":  "4:19 PM",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
