@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T02:22:01.3808106Z",
+    "updated":  "2026-12-25T02:24:01.1216308Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "10:55 AM",
-                        "departsIn":  "34 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133",
                         "time":  "11:05 AM",
-                        "departsIn":  "44 mins",
+                        "departsIn":  "42 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133A",
                         "time":  "11:00 AM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133B",
                         "time":  "10:25 AM",
-                        "departsIn":  "4 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134B",
                         "time":  "10:35 AM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
