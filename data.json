@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T08:50:01.1839935Z",
+    "updated":  "2026-12-25T08:52:01.3254942Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "131",
                         "time":  "5:02 PM",
-                        "departsIn":  "13 mins",
+                        "departsIn":  "11 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133A",
                         "time":  "5:55 PM",
-                        "departsIn":  "1 hr 6 mins",
+                        "departsIn":  "1 hr 4 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,19 +96,19 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "5:20 PM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 657",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
+                        "flightNumber":  "5J 459",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
                         "gate":  "134A",
-                        "time":  "4:50 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "6:25 PM",
+                        "departsIn":  "1 hr 34 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
