@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T08:29:57.9105499Z",
+    "updated":  "2026-12-25T08:32:00.8525793Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,19 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "131",
                         "time":  "5:02 PM",
-                        "departsIn":  "33 mins",
+                        "departsIn":  "31 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 477",
+                        "destCode":  "BCD",
+                        "destCity":  "Bacolod",
+                        "gate":  "133A",
+                        "time":  "5:55 PM",
+                        "departsIn":  "1 hr 24 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +96,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "5:20 PM",
-                        "departsIn":  "51 mins",
+                        "departsIn":  "49 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +107,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "4:50 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
