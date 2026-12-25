@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T03:56:00.6284452Z",
+    "updated":  "2026-12-25T03:58:00.4474230Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,19 +74,8 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "131",
                         "time":  "12:30 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 192",
-                        "destCode":  "CYZ",
-                        "destCity":  "Cauayan",
-                        "gate":  "132",
-                        "time":  "11:55 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +85,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "12:40 PM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +96,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133B",
                         "time":  "12:05 PM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +107,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134B",
                         "time":  "12:10 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
