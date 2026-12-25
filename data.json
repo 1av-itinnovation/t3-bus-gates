@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-25T07:18:03.4837099Z",
+    "updated":  "2026-12-25T07:20:01.2205084Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Kalibo",
                         "gate":  "131",
                         "time":  "3:50 PM",
-                        "departsIn":  "33 mins",
+                        "departsIn":  "31 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,8 +85,8 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "132",
                         "time":  "4:05 PM",
-                        "departsIn":  "48 mins",
-                        "status":  "On Time",
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,8 +96,8 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "4:05 PM",
-                        "departsIn":  "48 mins",
-                        "status":  "On Time",
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +107,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "4:10 PM",
-                        "departsIn":  "53 mins",
+                        "departsIn":  "51 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "3:45 PM",
-                        "departsIn":  "28 mins",
+                        "departsIn":  "26 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134B",
                         "time":  "3:20 PM",
-                        "departsIn":  "3 mins",
+                        "departsIn":  "1 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
