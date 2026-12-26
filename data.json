@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-26T05:24:00.9559580Z",
+    "updated":  "2026-12-26T05:26:03.8993239Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "131",
                         "time":  "2:55 PM",
-                        "departsIn":  "1 hr 32 mins",
+                        "departsIn":  "1 hr 29 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133A",
                         "time":  "2:00 PM",
-                        "departsIn":  "37 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,8 +96,8 @@
                         "destCity":  "General Santos",
                         "gate":  "133B",
                         "time":  "1:40 PM",
-                        "departsIn":  "17 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +107,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134B",
                         "time":  "2:20 PM",
-                        "departsIn":  "57 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
