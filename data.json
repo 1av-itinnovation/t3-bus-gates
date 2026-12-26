@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-26T07:20:01.8436716Z",
+    "updated":  "2026-12-26T07:22:02.1722974Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "131",
                         "time":  "4:05 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,19 +85,19 @@
                         "destCity":  "Bacolod",
                         "gate":  "133A",
                         "time":  "4:05 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 627",
-                        "destCode":  "DGT",
-                        "destCity":  "Dumaguete",
+                        "flightNumber":  "5J 787",
+                        "destCode":  "BXU",
+                        "destCity":  "Butuan",
                         "gate":  "133B",
-                        "time":  "3:20 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:10 PM",
+                        "departsIn":  "49 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +107,7 @@
                         "destCity":  "Kalibo",
                         "gate":  "134B",
                         "time":  "4:05 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
