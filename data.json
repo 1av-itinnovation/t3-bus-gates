@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-26T03:06:02.1460068Z",
+    "updated":  "2026-12-26T03:08:02.7706640Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,12 +69,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 385",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
+                        "flightNumber":  "5J 451",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
                         "gate":  "131",
                         "time":  "11:15 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "11:30 AM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133B",
                         "time":  "11:45 AM",
-                        "departsIn":  "40 mins",
+                        "departsIn":  "38 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,19 +107,19 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "11:20 AM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 791",
-                        "destCode":  "BXU",
-                        "destCity":  "Butuan",
+                        "flightNumber":  "5J 192",
+                        "destCode":  "CYZ",
+                        "destCity":  "Cauayan",
                         "gate":  "134B",
-                        "time":  "11:05 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "11:55 AM",
+                        "departsIn":  "48 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
