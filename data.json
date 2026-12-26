@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-26T04:44:02.0280964Z",
+    "updated":  "2026-12-26T04:46:02.4018557Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "132",
                         "time":  "1:15 PM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "30 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133A",
                         "time":  "2:00 PM",
-                        "departsIn":  "1 hr 17 mins",
+                        "departsIn":  "1 hr 14 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "General Santos",
                         "gate":  "133B",
                         "time":  "1:40 PM",
-                        "departsIn":  "57 mins",
+                        "departsIn":  "55 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "1:10 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134B",
                         "time":  "2:20 PM",
-                        "departsIn":  "1 hr 37 mins",
+                        "departsIn":  "1 hr 34 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
