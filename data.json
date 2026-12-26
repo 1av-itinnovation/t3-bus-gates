@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-26T00:10:00.7975048Z",
+    "updated":  "2026-12-26T00:12:01.3542017Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,12 +69,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 2511",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "131",
+                        "time":  "9:25 AM",
+                        "departsIn":  "1 hr 14 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 901",
                         "destCode":  "MPH",
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "8:15 AM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,19 +96,19 @@
                         "destCity":  "General Santos",
                         "gate":  "133A",
                         "time":  "8:25 AM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 821",
-                        "destCode":  "VRC",
-                        "destCity":  "Virac",
+                        "flightNumber":  "5J 375",
+                        "destCode":  "RXS",
+                        "destCity":  "Roxas",
                         "gate":  "133B",
-                        "time":  "8:10 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "9:15 AM",
+                        "departsIn":  "1 hr 4 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +118,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "8:50 AM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
