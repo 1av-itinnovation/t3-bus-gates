@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-26T11:04:02.8506459Z",
+    "updated":  "2026-12-26T11:05:58.6130945Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,12 +69,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 615",
+                        "destCode":  "TAG",
+                        "destCity":  "Bohol",
+                        "gate":  "132",
+                        "time":  "8:20 PM",
+                        "departsIn":  "1 hr 15 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 629",
                         "destCode":  "DGT",
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
                         "time":  "7:10 PM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "5 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
