@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-26T11:36:00.9386686Z",
+    "updated":  "2026-12-26T11:38:00.3485074Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "9:00 PM",
-                        "departsIn":  "1 hr 25 mins",
+                        "departsIn":  "1 hr 23 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Bohol",
                         "gate":  "132",
                         "time":  "8:20 PM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "8:35 PM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
