@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-26T07:10:01.1348345Z",
+    "updated":  "2026-12-26T07:11:59.0545939Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,19 +74,8 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "131",
                         "time":  "4:05 PM",
-                        "departsIn":  "56 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 455",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
-                        "gate":  "132",
-                        "time":  "3:10 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +85,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133A",
                         "time":  "4:05 PM",
-                        "departsIn":  "56 mins",
+                        "departsIn":  "54 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -107,7 +96,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133B",
                         "time":  "3:20 PM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +107,7 @@
                         "destCity":  "Kalibo",
                         "gate":  "134B",
                         "time":  "4:05 PM",
-                        "departsIn":  "56 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
