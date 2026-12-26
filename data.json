@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-26T08:06:01.4952356Z",
+    "updated":  "2026-12-26T08:08:01.5305751Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,35 +69,24 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 1833",
-                        "destCode":  "PPS",
-                        "destCity":  "Puerto Princesa",
-                        "gate":  "131",
-                        "time":  "4:05 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 391",
                         "destCode":  "CGY",
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "4:50 PM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 487",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
+                        "flightNumber":  "5J 319",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
                         "gate":  "133A",
-                        "time":  "4:05 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:30 PM",
+                        "departsIn":  "23 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +96,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133B",
                         "time":  "4:10 PM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,19 +107,19 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "4:45 PM",
-                        "departsIn":  "40 mins",
+                        "departsIn":  "38 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 331",
-                        "destCode":  "KLO",
-                        "destCity":  "Kalibo",
+                        "flightNumber":  "5J 1721",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
                         "gate":  "134B",
-                        "time":  "4:05 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "5:20 PM",
+                        "departsIn":  "1 hr 13 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
