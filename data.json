@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-26T17:46:01.8465581Z",
+    "updated":  "2026-12-26T17:48:01.6416989Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,12 +69,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 649",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
+                        "gate":  "132",
+                        "time":  "3:55 AM",
+                        "departsIn":  "2 hr 8 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 2515",
                         "destCode":  "CEB",
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "2:45 AM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
