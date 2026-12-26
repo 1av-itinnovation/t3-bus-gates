@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-26T13:06:00.0465880Z",
+    "updated":  "2026-12-26T13:08:00.2022204Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -73,10 +73,10 @@
                         "destCode":  "TAG",
                         "destCity":  "Bohol",
                         "gate":  "132",
-                        "time":  "9:30 PM",
-                        "departsIn":  "25 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
+                        "time":  "10:40 PM",
+                        "departsIn":  "1 hr 33 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
@@ -85,7 +85,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "9:55 PM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "9:50 PM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
