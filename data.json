@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T00:26:02.1688050Z",
+    "updated":  "2026-12-27T00:28:01.3501059Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,19 +74,8 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "8:40 AM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 995",
-                        "destCode":  "GES",
-                        "destCity":  "General Santos",
-                        "gate":  "133",
-                        "time":  "8:25 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +85,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "133A",
                         "time":  "9:20 AM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "53 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -106,10 +95,10 @@
                         "destCode":  "RXS",
                         "destCity":  "Roxas",
                         "gate":  "133B",
-                        "time":  "8:40 AM",
-                        "departsIn":  "15 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
+                        "time":  "9:15 AM",
+                        "departsIn":  "48 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
@@ -118,7 +107,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134A",
                         "time":  "9:25 AM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
