@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T03:44:02.3062726Z",
+    "updated":  "2026-12-27T03:50:01.0904049Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "131",
                         "time":  "12:10 PM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 993",
+                        "destCode":  "GES",
+                        "destCity":  "General Santos",
+                        "gate":  "132",
+                        "time":  "1:40 PM",
+                        "departsIn":  "1 hr 51 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +96,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "133A",
                         "time":  "11:55 AM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,19 +107,30 @@
                         "destCity":  "Tacloban",
                         "gate":  "133B",
                         "time":  "12:15 PM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "26 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 783",
-                        "destCode":  "OZC",
-                        "destCity":  "Ozamiz",
+                        "flightNumber":  "5J 957",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
                         "gate":  "134A",
-                        "time":  "11:45 AM",
-                        "departsIn":  "2 mins",
-                        "status":  "Gate Closed",
+                        "time":  "12:55 PM",
+                        "departsIn":  "1 hr 6 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 909",
+                        "destCode":  "MPH",
+                        "destCity":  "Boracay (Caticlan)",
+                        "gate":  "134B",
+                        "time":  "1:10 PM",
+                        "departsIn":  "1 hr 21 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
