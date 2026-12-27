@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T16:57:58.7325488Z",
+    "updated":  "2026-12-27T16:59:59.4229510Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,29 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "2:45 AM",
-                        "departsIn":  "1 hr 48 mins",
+                        "departsIn":  "1 hr 46 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 404",
+                        "destCode":  "LAO",
+                        "destCity":  "Laoag",
+                        "gate":  "133A",
+                        "time":  "3:40 AM",
+                        "departsIn":  "2 hr 41 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 649",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
+                        "gate":  "134A",
+                        "time":  "3:55 AM",
+                        "departsIn":  "2 hr 56 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
