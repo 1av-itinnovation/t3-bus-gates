@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T03:00:00.9389659Z",
+    "updated":  "2026-12-27T03:02:00.6031577Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,8 @@
                         "destCity":  "Tacloban",
                         "gate":  "131",
                         "time":  "11:20 AM",
-                        "departsIn":  "21 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "19 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +85,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "132",
                         "time":  "11:35 AM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,8 +96,8 @@
                         "destCity":  "Butuan",
                         "gate":  "133A",
                         "time":  "11:05 AM",
-                        "departsIn":  "6 mins",
-                        "status":  "Gate Closed",
+                        "departsIn":  "4 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,18 +107,18 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133B",
                         "time":  "11:30 AM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 853",
-                        "destCode":  "ZAM",
-                        "destCity":  "Zamboanga",
+                        "flightNumber":  "5J 783",
+                        "destCode":  "OZC",
+                        "destCity":  "Ozamiz",
                         "gate":  "134A",
-                        "time":  "11:00 AM",
-                        "departsIn":  "1 mins",
+                        "time":  "11:45 AM",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
