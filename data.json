@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T11:54:00.4211801Z",
+    "updated":  "2026-12-27T11:56:00.7162561Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "8:35 PM",
-                        "departsIn":  "42 mins",
+                        "departsIn":  "40 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Bohol",
                         "gate":  "132",
                         "time":  "8:22 PM",
-                        "departsIn":  "29 mins",
+                        "departsIn":  "27 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "8:00 PM",
-                        "departsIn":  "7 mins",
+                        "departsIn":  "5 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "8:45 PM",
-                        "departsIn":  "52 mins",
+                        "departsIn":  "50 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Davao",
                         "gate":  "134A",
                         "time":  "9:00 PM",
-                        "departsIn":  "1 hr 7 mins",
+                        "departsIn":  "1 hr 5 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
