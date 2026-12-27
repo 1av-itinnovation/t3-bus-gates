@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T10:41:59.9029922Z",
+    "updated":  "2026-12-27T10:44:00.0115802Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,19 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "7:25 PM",
-                        "departsIn":  "44 mins",
+                        "departsIn":  "42 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 981",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
+                        "gate":  "133A",
+                        "time":  "8:00 PM",
+                        "departsIn":  "1 hr 17 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
