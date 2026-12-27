@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T00:40:00.4673879Z",
+    "updated":  "2026-12-27T00:42:01.1586184Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,23 +69,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 3103",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
-                        "gate":  "132",
-                        "time":  "8:40 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 196",
                         "destCode":  "CYZ",
                         "destCity":  "Cauayan",
                         "gate":  "133A",
                         "time":  "9:20 AM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +85,7 @@
                         "destCity":  "Roxas",
                         "gate":  "133B",
                         "time":  "9:15 AM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +96,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134A",
                         "time":  "9:25 AM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +107,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134B",
                         "time":  "10:10 AM",
-                        "departsIn":  "1 hr 31 mins",
+                        "departsIn":  "1 hr 29 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
