@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T06:10:00.1431477Z",
+    "updated":  "2026-12-27T06:12:01.1141875Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,12 +69,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 357",
+                        "destCode":  "RXS",
+                        "destCity":  "Roxas",
+                        "gate":  "131",
+                        "time":  "3:05 PM",
+                        "departsIn":  "54 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 627",
                         "destCode":  "DGT",
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "3:20 PM",
-                        "departsIn":  "1 hr 11 mins",
+                        "departsIn":  "1 hr 9 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,8 +96,8 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133",
                         "time":  "2:20 PM",
-                        "departsIn":  "11 mins",
-                        "status":  "Gate Closed",
+                        "departsIn":  "9 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,19 +107,19 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133A",
                         "time":  "2:55 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 2633",
-                        "destCode":  "DGT",
-                        "destCity":  "Dumaguete",
+                        "flightNumber":  "5J 455",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
                         "gate":  "133B",
-                        "time":  "2:10 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "3:10 PM",
+                        "departsIn":  "59 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,7 +129,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134A",
                         "time":  "3:30 PM",
-                        "departsIn":  "1 hr 21 mins",
+                        "departsIn":  "1 hr 19 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +140,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134B",
                         "time":  "2:55 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
