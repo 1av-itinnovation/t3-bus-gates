@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T06:50:00.6007330Z",
+    "updated":  "2026-12-27T06:52:01.8274524Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Roxas",
                         "gate":  "131",
                         "time":  "3:04 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,8 +85,19 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "3:20 PM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 331",
+                        "destCode":  "KLO",
+                        "destCity":  "Kalibo",
+                        "gate":  "133",
+                        "time":  "4:05 PM",
+                        "departsIn":  "1 hr 13 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +107,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133A",
                         "time":  "2:55 PM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +118,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133B",
                         "time":  "3:10 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +129,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134A",
                         "time":  "3:30 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +140,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134B",
                         "time":  "2:55 PM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
