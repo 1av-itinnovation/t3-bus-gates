@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T10:20:02.3128094Z",
+    "updated":  "2026-12-27T10:21:58.5029196Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,19 +74,8 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "6:40 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 379",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
-                        "gate":  "134B",
-                        "time":  "6:20 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
