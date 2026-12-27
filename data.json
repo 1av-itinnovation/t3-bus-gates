@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T10:27:59.9560357Z",
+    "updated":  "2026-12-27T10:29:58.1576747Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "6:40 PM",
-                        "departsIn":  "13 mins",
+                        "departsIn":  "11 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
