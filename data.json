@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T01:16:01.8925553Z",
+    "updated":  "2026-12-27T01:18:01.2183684Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Butuan",
                         "gate":  "131",
                         "time":  "10:35 AM",
-                        "departsIn":  "1 hr 20 mins",
+                        "departsIn":  "1 hr 18 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "132",
                         "time":  "10:23 AM",
-                        "departsIn":  "1 hr 8 mins",
+                        "departsIn":  "1 hr 6 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -96,19 +96,19 @@
                         "destCity":  "Cauayan",
                         "gate":  "133A",
                         "time":  "9:20 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 373",
-                        "destCode":  "RXS",
-                        "destCity":  "Roxas",
+                        "flightNumber":  "5J 397",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
-                        "time":  "9:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "9:45 AM",
+                        "departsIn":  "28 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,7 +118,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134A",
                         "time":  "9:25 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134B",
                         "time":  "10:10 AM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "53 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
