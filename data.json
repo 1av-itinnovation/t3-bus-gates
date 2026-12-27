@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T22:30:01.0664450Z",
+    "updated":  "2026-12-27T22:32:00.6037056Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,19 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "7:10 AM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 1837",
+                        "destCode":  "PPS",
+                        "destCity":  "Puerto Princesa",
+                        "gate":  "132",
+                        "time":  "7:50 AM",
+                        "departsIn":  "1 hr 19 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +96,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133",
                         "time":  "7:30 AM",
-                        "departsIn":  "1 hr 1 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +107,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133A",
                         "time":  "6:55 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,20 +118,9 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134A",
                         "time":  "7:30 AM",
-                        "departsIn":  "1 hr 1 mins",
+                        "departsIn":  "59 mins",
                         "status":  "Delayed",
                         "retimed":  true,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 504",
-                        "destCode":  "TUG",
-                        "destCity":  "Tuguegarao",
-                        "gate":  "134B",
-                        "time":  "6:30 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
                         "cancelled":  false
                     }
                 ]
