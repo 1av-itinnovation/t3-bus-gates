@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T11:26:00.2262365Z",
+    "updated":  "2026-12-27T11:27:59.8240054Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,23 +69,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 573",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
-                        "gate":  "131",
-                        "time":  "7:25 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 2715",
                         "destCode":  "TAG",
                         "destCity":  "Bohol",
                         "gate":  "132",
                         "time":  "8:20 PM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "53 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +85,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "8:00 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
