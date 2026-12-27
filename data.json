@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T22:50:00.9543844Z",
+    "updated":  "2026-12-27T22:52:00.6505291Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "7:10 AM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "132",
                         "time":  "7:50 AM",
-                        "departsIn":  "1 hr 1 mins",
+                        "departsIn":  "59 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133",
                         "time":  "7:30 AM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133A",
                         "time":  "6:55 AM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "8:05 AM",
-                        "departsIn":  "1 hr 16 mins",
+                        "departsIn":  "1 hr 14 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,8 +129,8 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134A",
                         "time":  "7:30 AM",
-                        "departsIn":  "41 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "39 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
