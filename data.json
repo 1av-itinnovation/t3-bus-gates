@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-27T10:40:00.1316962Z",
+    "updated":  "2026-12-27T10:41:59.9029922Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,18 +74,7 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "7:25 PM",
-                        "departsIn":  "46 mins",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 479",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
-                        "gate":  "133B",
-                        "time":  "6:40 PM",
-                        "departsIn":  "1 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
