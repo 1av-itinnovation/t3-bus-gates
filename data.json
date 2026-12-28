@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T03:56:01.6464240Z",
+    "updated":  "2026-12-28T03:58:01.1154438Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,13 +69,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 192",
-                        "destCode":  "CYZ",
-                        "destCity":  "Cauayan",
+                        "flightNumber":  "5J 909",
+                        "destCode":  "MPH",
+                        "destCity":  "Boracay (Caticlan)",
                         "gate":  "131",
-                        "time":  "11:55 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "1:10 PM",
+                        "departsIn":  "1 hr 13 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +85,18 @@
                         "destCity":  "Dipolog",
                         "gate":  "133A",
                         "time":  "1:05 PM",
-                        "departsIn":  "1 hr 10 mins",
+                        "departsIn":  "1 hr 8 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 993",
+                        "destCode":  "GES",
+                        "destCity":  "General Santos",
+                        "gate":  "133B",
+                        "time":  "1:40 PM",
+                        "departsIn":  "1 hr 43 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +107,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "12:10 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +118,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134B",
                         "time":  "12:30 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
