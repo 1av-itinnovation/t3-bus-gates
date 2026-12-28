@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T13:55:58.4129448Z",
+    "updated":  "2026-12-28T13:57:57.5726888Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,13 +69,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 2269",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
+                        "flightNumber":  "5J 2509",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
                         "gate":  "131",
-                        "time":  "9:55 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "11:15 PM",
+                        "departsIn":  "1 hr 18 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +85,7 @@
                         "destCity":  "Bohol",
                         "gate":  "132",
                         "time":  "11:00 PM",
-                        "departsIn":  "1 hr 5 mins",
+                        "departsIn":  "1 hr 3 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "10:45 PM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "10:20 PM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Davao",
                         "gate":  "134A",
                         "time":  "11:40 PM",
-                        "departsIn":  "1 hr 45 mins",
+                        "departsIn":  "1 hr 43 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
