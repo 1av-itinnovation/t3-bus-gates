@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T14:59:58.3670717Z",
+    "updated":  "2026-12-28T15:02:00.1443610Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,18 +74,7 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "11:15 PM",
-                        "departsIn":  "16 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 2717",
-                        "destCode":  "TAG",
-                        "destCity":  "Bohol",
-                        "gate":  "132",
-                        "time":  "11:00 PM",
-                        "departsIn":  "1 mins",
+                        "departsIn":  "14 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +85,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133A",
                         "time":  "11:25 PM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +96,7 @@
                         "destCity":  "Davao",
                         "gate":  "134A",
                         "time":  "11:40 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
