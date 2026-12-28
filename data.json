@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T12:19:59.9050326Z",
+    "updated":  "2026-12-28T12:22:01.1017388Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,13 +69,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 2715",
-                        "destCode":  "TAG",
-                        "destCity":  "Bohol",
+                        "flightNumber":  "5J 2269",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
                         "gate":  "131",
-                        "time":  "8:20 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "9:55 PM",
+                        "departsIn":  "1 hr 33 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +85,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "9:00 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134B",
                         "time":  "8:35 PM",
-                        "departsIn":  "16 mins",
+                        "departsIn":  "14 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
