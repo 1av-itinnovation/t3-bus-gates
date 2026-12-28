@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T05:28:01.6198066Z",
+    "updated":  "2026-12-28T05:30:00.7316796Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,19 @@
                         "destCity":  "Dumaguete",
                         "gate":  "131",
                         "time":  "2:10 PM",
-                        "departsIn":  "43 mins",
+                        "departsIn":  "41 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 357",
+                        "destCode":  "RXS",
+                        "destCity":  "Roxas",
+                        "gate":  "132",
+                        "time":  "3:00 PM",
+                        "departsIn":  "1 hr 31 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +96,7 @@
                         "destCity":  "General Santos",
                         "gate":  "133B",
                         "time":  "1:40 PM",
-                        "departsIn":  "13 mins",
+                        "departsIn":  "11 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +107,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "2:20 PM",
-                        "departsIn":  "53 mins",
+                        "departsIn":  "51 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +118,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134B",
                         "time":  "1:55 PM",
-                        "departsIn":  "28 mins",
+                        "departsIn":  "26 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
