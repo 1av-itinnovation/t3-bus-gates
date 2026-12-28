@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T00:54:00.9467515Z",
+    "updated":  "2026-12-28T00:56:03.5380890Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,18 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "9:45 AM",
-                        "departsIn":  "52 mins",
+                        "departsIn":  "49 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 585",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "132",
+                        "time":  "10:10 AM",
+                        "departsIn":  "1 hr 14 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +96,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "133B",
                         "time":  "9:20 AM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +107,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134A",
                         "time":  "10:06 AM",
-                        "departsIn":  "1 hr 13 mins",
+                        "departsIn":  "1 hr 10 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +118,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134B",
                         "time":  "9:25 AM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
