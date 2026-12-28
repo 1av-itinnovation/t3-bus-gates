@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T11:18:00.5714158Z",
+    "updated":  "2026-12-28T11:19:59.4093722Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Bohol",
                         "gate":  "131",
                         "time":  "8:20 PM",
-                        "departsIn":  "1 hr 3 mins",
+                        "departsIn":  "1 hr 1 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,8 +85,19 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "7:25 PM",
-                        "departsIn":  "8 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 979",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
+                        "gate":  "133B",
+                        "time":  "9:00 PM",
+                        "departsIn":  "1 hr 41 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
