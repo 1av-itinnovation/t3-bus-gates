@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T09:56:00.5050508Z",
+    "updated":  "2026-12-28T09:58:00.6130286Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "6:20 PM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "132",
                         "time":  "6:10 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,19 +96,8 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "7:25 PM",
-                        "departsIn":  "1 hr 30 mins",
+                        "departsIn":  "1 hr 28 mins",
                         "status":  "On Time",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 477",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
-                        "gate":  "133B",
-                        "time":  "5:55 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,7 +107,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "6:40 PM",
-                        "departsIn":  "45 mins",
+                        "departsIn":  "43 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +118,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134B",
                         "time":  "6:20 PM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
