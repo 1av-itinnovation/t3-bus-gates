@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T10:48:00.8965652Z",
+    "updated":  "2026-12-28T10:50:02.2372179Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "7:05 PM",
-                        "departsIn":  "18 mins",
+                        "departsIn":  "16 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "7:25 PM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "35 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
