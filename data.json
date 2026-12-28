@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T17:56:00.7332090Z",
+    "updated":  "2026-12-28T17:58:00.4081058Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,18 @@
                         "destCity":  "Laoag",
                         "gate":  "132",
                         "time":  "3:40 AM",
-                        "departsIn":  "1 hr 45 mins",
+                        "departsIn":  "1 hr 43 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 649",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
+                        "gate":  "134A",
+                        "time":  "3:55 AM",
+                        "departsIn":  "1 hr 58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
