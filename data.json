@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T19:56:02.8763441Z",
+    "updated":  "2026-12-28T19:58:04.9830911Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "131",
                         "time":  "4:05 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "7 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "132",
                         "time":  "4:30 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133A",
                         "time":  "4:00 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "2 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,19 +107,19 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "4:10 AM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 649",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
+                        "flightNumber":  "5J 785",
+                        "destCode":  "BXU",
+                        "destCity":  "Butuan",
                         "gate":  "134A",
-                        "time":  "3:55 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:35 AM",
+                        "departsIn":  "37 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -129,7 +129,7 @@
                         "destCity":  "Davao",
                         "gate":  "134B",
                         "time":  "4:25 AM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "27 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
