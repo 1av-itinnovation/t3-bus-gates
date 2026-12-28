@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T03:44:00.8081486Z",
+    "updated":  "2026-12-28T03:50:00.4185533Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,19 +74,19 @@
                         "destCity":  "Cauayan",
                         "gate":  "131",
                         "time":  "11:55 AM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 783",
-                        "destCode":  "OZC",
-                        "destCity":  "Ozamiz",
+                        "flightNumber":  "5J 705",
+                        "destCode":  "DPL",
+                        "destCity":  "Dipolog",
                         "gate":  "133A",
-                        "time":  "11:45 AM",
-                        "departsIn":  "2 mins",
-                        "status":  "Gate Closed",
+                        "time":  "1:05 PM",
+                        "departsIn":  "1 hr 16 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,8 +96,8 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "12:10 PM",
-                        "departsIn":  "27 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "21 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,8 +107,8 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134B",
                         "time":  "12:30 PM",
-                        "departsIn":  "47 mins",
-                        "status":  "On Time",
+                        "departsIn":  "41 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
