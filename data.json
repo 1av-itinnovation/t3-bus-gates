@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28T22:16:01.6121282Z",
+    "updated":  "2026-12-28T22:18:02.5822174Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "7:50 AM",
-                        "departsIn":  "1 hr 35 mins",
+                        "departsIn":  "1 hr 33 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,19 +85,8 @@
                         "destCity":  "Tacloban",
                         "gate":  "132",
                         "time":  "6:50 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 703",
-                        "destCode":  "DPL",
-                        "destCity":  "Dipolog",
-                        "gate":  "133",
-                        "time":  "6:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +96,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133A",
                         "time":  "7:14 AM",
-                        "departsIn":  "59 mins",
+                        "departsIn":  "57 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +107,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "6:20 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +118,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134A",
                         "time":  "6:50 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -140,8 +129,8 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "6:35 AM",
-                        "departsIn":  "20 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "18 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     }
