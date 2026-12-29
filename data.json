@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-29T18:04:01.1929372Z",
+    "updated":  "2026-12-29T18:06:01.3378384Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,30 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "2:45 AM",
-                        "departsIn":  "42 mins",
+                        "departsIn":  "40 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 649",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
+                        "gate":  "133B",
+                        "time":  "3:55 AM",
+                        "departsIn":  "1 hr 50 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 847",
+                        "destCode":  "ZAM",
+                        "destCity":  "Zamboanga",
+                        "gate":  "134A",
+                        "time":  "4:00 AM",
+                        "departsIn":  "1 hr 55 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
