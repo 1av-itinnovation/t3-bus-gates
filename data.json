@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-29T00:55:58.8425719Z",
+    "updated":  "2026-12-29T00:58:00.7799515Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "10:05 AM",
-                        "departsIn":  "1 hr 10 mins",
+                        "departsIn":  "1 hr 8 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "132",
                         "time":  "9:35 AM",
-                        "departsIn":  "40 mins",
+                        "departsIn":  "38 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Roxas",
                         "gate":  "133",
                         "time":  "9:15 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
                         "time":  "9:15 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "10:10 AM",
-                        "departsIn":  "1 hr 15 mins",
+                        "departsIn":  "1 hr 13 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "134",
                         "time":  "9:20 AM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -140,7 +140,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134A",
                         "time":  "9:50 AM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "53 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
