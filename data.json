@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-29T15:49:58.2619827Z",
+    "updated":  "2026-12-29T15:51:59.8756104Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133A",
                         "time":  "12:00 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
