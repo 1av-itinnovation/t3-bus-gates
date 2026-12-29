@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-29T01:40:00.4453591Z",
+    "updated":  "2026-12-29T01:42:01.6533054Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "10:05 AM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "10:15 AM",
-                        "departsIn":  "36 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "10:10 AM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134A",
                         "time":  "9:50 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
