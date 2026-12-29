@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-29T01:50:00.9236794Z",
+    "updated":  "2026-12-29T01:52:01.3770831Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,19 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "10:05 AM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 853",
+                        "destCode":  "ZAM",
+                        "destCity":  "Zamboanga",
+                        "gate":  "132",
+                        "time":  "11:03 AM",
+                        "departsIn":  "1 hr 12 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,8 +96,8 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "10:15 AM",
-                        "departsIn":  "26 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "24 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,19 +107,19 @@
                         "destCity":  "Cebu",
                         "gate":  "133B",
                         "time":  "10:10 AM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 617",
-                        "destCode":  "TAG",
-                        "destCity":  "Bohol",
+                        "flightNumber":  "5J 451",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
                         "gate":  "134A",
-                        "time":  "9:50 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "10:25 AM",
+                        "departsIn":  "34 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
