@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-29T03:59:57.8972934Z",
+    "updated":  "2026-12-29T04:02:00.7675441Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "12:25 PM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "12:15 PM",
-                        "departsIn":  "16 mins",
+                        "departsIn":  "14 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133B",
                         "time":  "12:10 PM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "12:40 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
