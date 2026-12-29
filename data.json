@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-29T04:54:01.7437362Z",
+    "updated":  "2026-12-29T04:56:02.1553110Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "131",
                         "time":  "1:15 PM",
-                        "departsIn":  "22 mins",
+                        "departsIn":  "20 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "132",
                         "time":  "1:55 PM",
-                        "departsIn":  "1 hr 2 mins",
+                        "departsIn":  "1 hr 0 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133A",
                         "time":  "2:00 PM",
-                        "departsIn":  "1 hr 7 mins",
+                        "departsIn":  "1 hr 5 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -106,10 +106,21 @@
                         "destCode":  "GES",
                         "destCity":  "General Santos",
                         "gate":  "133B",
-                        "time":  "2:00 PM",
-                        "departsIn":  "1 hr 7 mins",
-                        "status":  "Delayed",
-                        "retimed":  true,
+                        "time":  "1:40 PM",
+                        "departsIn":  "45 mins",
+                        "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 905",
+                        "destCode":  "MPH",
+                        "destCity":  "Boracay (Caticlan)",
+                        "gate":  "134A",
+                        "time":  "2:20 PM",
+                        "departsIn":  "1 hr 25 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
                         "cancelled":  false
                     },
                     {
@@ -117,8 +128,8 @@
                         "destCode":  "BXU",
                         "destCity":  "Butuan",
                         "gate":  "134B",
-                        "time":  "1:15 PM",
-                        "departsIn":  "22 mins",
+                        "time":  "1:23 PM",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
