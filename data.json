@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-29T02:15:58.5348270Z",
+    "updated":  "2026-12-29T02:18:00.9551605Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,19 +74,19 @@
                         "destCity":  "Butuan",
                         "gate":  "131",
                         "time":  "10:35 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 897",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
+                        "flightNumber":  "5J 971",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
                         "gate":  "133A",
-                        "time":  "10:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "10:55 AM",
+                        "departsIn":  "38 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +96,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "10:25 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Butuan",
                         "gate":  "134B",
                         "time":  "11:05 AM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
