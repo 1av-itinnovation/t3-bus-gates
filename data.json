@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-29T18:06:01.3378384Z",
+    "updated":  "2026-12-29T18:08:01.2734162Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,13 +69,35 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 321",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
+                        "gate":  "131",
+                        "time":  "4:05 AM",
+                        "departsIn":  "1 hr 58 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 2515",
                         "destCode":  "CEB",
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "2:45 AM",
-                        "departsIn":  "40 mins",
+                        "departsIn":  "38 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 383",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
+                        "gate":  "133A",
+                        "time":  "4:10 AM",
+                        "departsIn":  "2 hr 3 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +107,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "133B",
                         "time":  "3:55 AM",
-                        "departsIn":  "1 hr 50 mins",
+                        "departsIn":  "1 hr 48 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +118,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134A",
                         "time":  "4:00 AM",
-                        "departsIn":  "1 hr 55 mins",
+                        "departsIn":  "1 hr 53 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
