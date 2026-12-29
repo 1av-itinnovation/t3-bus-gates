@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-29T08:16:01.4430794Z",
+    "updated":  "2026-12-29T08:18:00.7585408Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "5:45 PM",
-                        "departsIn":  "1 hr 30 mins",
+                        "departsIn":  "1 hr 28 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,19 +85,19 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "4:45 PM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 457",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
+                        "flightNumber":  "5J 657",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
                         "gate":  "133A",
-                        "time":  "4:15 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:53 PM",
+                        "departsIn":  "36 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +107,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133B",
                         "time":  "4:30 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "134A",
                         "time":  "5:20 PM",
-                        "departsIn":  "1 hr 5 mins",
+                        "departsIn":  "1 hr 3 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134B",
                         "time":  "4:50 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
