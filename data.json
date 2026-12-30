@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-30T10:16:01.9319768Z",
+    "updated":  "2026-12-30T10:18:00.8996629Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,23 +69,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 571",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
-                        "gate":  "131",
-                        "time":  "6:15 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 389",
                         "destCode":  "CGY",
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "6:50 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +85,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "7:25 PM",
-                        "departsIn":  "1 hr 9 mins",
+                        "departsIn":  "1 hr 8 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +96,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "6:25 PM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
