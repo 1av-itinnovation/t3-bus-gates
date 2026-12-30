@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-30T10:54:00.1056096Z",
+    "updated":  "2026-12-30T10:56:00.6401619Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,12 +69,23 @@
                  },
     "flights":  [
                     {
+                        "flightNumber":  "5J 2715",
+                        "destCode":  "TAG",
+                        "destCity":  "Bohol",
+                        "gate":  "131",
+                        "time":  "8:20 PM",
+                        "departsIn":  "1 hr 25 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
                         "flightNumber":  "5J 981",
                         "destCode":  "DVO",
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "7:25 PM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "30 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
