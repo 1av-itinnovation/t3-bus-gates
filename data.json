@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-30T15:15:58.2285255Z",
+    "updated":  "2026-12-30T15:17:58.8097169Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "131",
                         "time":  "11:25 PM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,20 +85,9 @@
                         "destCity":  "Davao",
                         "gate":  "132",
                         "time":  "12:37 AM",
-                        "departsIn":  "1 hr 22 mins",
+                        "departsIn":  "1 hr 20 mins",
                         "status":  "Delayed",
                         "retimed":  true,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 583",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
-                        "gate":  "134A",
-                        "time":  "11:15 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
                         "cancelled":  false
                     }
                 ]
