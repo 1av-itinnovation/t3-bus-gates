@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-30T05:41:58.9812506Z",
+    "updated":  "2026-12-30T05:44:02.2388765Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "131",
                         "time":  "2:00 PM",
-                        "departsIn":  "19 mins",
+                        "departsIn":  "17 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133B",
                         "time":  "1:55 PM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "2:20 PM",
-                        "departsIn":  "39 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -106,8 +106,8 @@
                         "destCode":  "DGT",
                         "destCity":  "Dumaguete",
                         "gate":  "134B",
-                        "time":  "2:10 PM",
-                        "departsIn":  "29 mins",
+                        "time":  "2:13 PM",
+                        "departsIn":  "30 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
