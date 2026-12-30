@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-30T02:00:03.7558408Z",
+    "updated":  "2026-12-30T02:02:02.4703064Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "131",
                         "time":  "10:15 AM",
-                        "departsIn":  "16 mins",
+                        "departsIn":  "14 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133",
                         "time":  "10:35 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "34 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "133A",
                         "time":  "10:05 AM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "10:55 AM",
-                        "departsIn":  "55 mins",
+                        "departsIn":  "54 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "134",
                         "time":  "11:05 AM",
-                        "departsIn":  "1 hr 5 mins",
+                        "departsIn":  "1 hr 4 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,8 +129,8 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "134A",
                         "time":  "10:15 AM",
-                        "departsIn":  "16 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "14 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -140,7 +140,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134B",
                         "time":  "10:10 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
