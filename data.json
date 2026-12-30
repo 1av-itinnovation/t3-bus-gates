@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-30T14:17:59.1708850Z",
+    "updated":  "2026-12-30T14:20:00.7541148Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "10:20 PM",
-                        "departsIn":  "3 mins",
+                        "departsIn":  "1 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "10:55 PM",
-                        "departsIn":  "38 mins",
+                        "departsIn":  "36 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134A",
                         "time":  "11:15 PM",
-                        "departsIn":  "58 mins",
+                        "departsIn":  "56 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
