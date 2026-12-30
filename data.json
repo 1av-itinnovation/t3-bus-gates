@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-30T08:50:00.7879672Z",
+    "updated":  "2026-12-30T08:52:03.9800726Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,13 +69,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 657",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
+                        "flightNumber":  "5J 571",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
                         "gate":  "131",
-                        "time":  "4:50 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "6:15 PM",
+                        "departsIn":  "1 hr 23 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +85,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "132",
                         "time":  "5:58 PM",
-                        "departsIn":  "1 hr 9 mins",
+                        "departsIn":  "1 hr 6 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,19 +96,19 @@
                         "destCity":  "Iloilo",
                         "gate":  "133",
                         "time":  "5:00 PM",
-                        "departsIn":  "11 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "8 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 391",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
+                        "flightNumber":  "5J 621",
+                        "destCode":  "TAG",
+                        "destCity":  "Bohol",
                         "gate":  "133A",
-                        "time":  "4:50 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "6:05 PM",
+                        "departsIn":  "1 hr 13 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,7 +118,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "133B",
                         "time":  "5:30 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "38 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "6:10 PM",
-                        "departsIn":  "1 hr 21 mins",
+                        "departsIn":  "1 hr 18 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
