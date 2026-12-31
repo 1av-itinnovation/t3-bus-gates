@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-31T20:36:02.1455285Z",
+    "updated":  "2026-12-31T20:38:04.5177059Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "4:55 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "17 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "132",
                         "time":  "5:10 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,29 +96,18 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133A",
                         "time":  "5:25 AM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "47 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 785",
-                        "destCode":  "BXU",
-                        "destCity":  "Butuan",
+                        "flightNumber":  "5J 997",
+                        "destCode":  "GES",
+                        "destCity":  "General Santos",
                         "gate":  "133B",
-                        "time":  "4:35 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 2261",
-                        "destCode":  "ILO",
-                        "destCity":  "Iloilo",
-                        "gate":  "134A",
-                        "time":  "4:35 AM",
-                        "departsIn":  "0 mins",
+                        "time":  "5:20 AM",
+                        "departsIn":  "42 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +118,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134B",
                         "time":  "5:10 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "32 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
