@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-31T12:19:59.9080592Z",
+    "updated":  "2026-12-31T12:21:59.7075041Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "9:00 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,19 +85,8 @@
                         "destCity":  "Davao",
                         "gate":  "132",
                         "time":  "8:45 PM",
-                        "departsIn":  "26 mins",
+                        "departsIn":  "24 mins",
                         "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 615",
-                        "destCode":  "TAG",
-                        "destCity":  "Bohol",
-                        "gate":  "133",
-                        "time":  "8:20 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +96,7 @@
                         "destCity":  "Davao",
                         "gate":  "133A",
                         "time":  "10:14 PM",
-                        "departsIn":  "1 hr 55 mins",
+                        "departsIn":  "1 hr 53 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -118,7 +107,7 @@
                         "destCity":  "Davao",
                         "gate":  "134A",
                         "time":  "10:45 PM",
-                        "departsIn":  "2 hr 26 mins",
+                        "departsIn":  "2 hr 24 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +118,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134B",
                         "time":  "9:30 PM",
-                        "departsIn":  "1 hr 11 mins",
+                        "departsIn":  "1 hr 9 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
