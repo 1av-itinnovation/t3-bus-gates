@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-31T20:38:04.5177059Z",
+    "updated":  "2026-12-31T20:40:01.9277797Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "131",
                         "time":  "4:55 AM",
-                        "departsIn":  "17 mins",
+                        "departsIn":  "16 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "132",
                         "time":  "5:10 AM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "31 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,8 +96,8 @@
                         "destCity":  "Ozamiz",
                         "gate":  "133A",
                         "time":  "5:25 AM",
-                        "departsIn":  "47 mins",
-                        "status":  "On Time",
+                        "departsIn":  "46 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +107,7 @@
                         "destCity":  "General Santos",
                         "gate":  "133B",
                         "time":  "5:20 AM",
-                        "departsIn":  "42 mins",
+                        "departsIn":  "41 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134B",
                         "time":  "5:10 AM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "31 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
