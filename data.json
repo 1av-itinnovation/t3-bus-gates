@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-31T03:36:03.1364645Z",
+    "updated":  "2026-12-31T03:38:02.9846995Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "131",
                         "time":  "11:55 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Davao",
                         "gate":  "132",
                         "time":  "12:15 PM",
-                        "departsIn":  "40 mins",
+                        "departsIn":  "37 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,19 +96,8 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133",
                         "time":  "12:10 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 483",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
-                        "gate":  "133A",
-                        "time":  "11:35 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,7 +107,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133B",
                         "time":  "12:25 PM",
-                        "departsIn":  "50 mins",
+                        "departsIn":  "47 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +118,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "12:41 PM",
-                        "departsIn":  "1 hr 6 mins",
+                        "departsIn":  "1 hr 3 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -140,7 +129,7 @@
                         "destCity":  "Ozamiz",
                         "gate":  "134B",
                         "time":  "11:45 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
