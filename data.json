@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-31T08:49:59.2255488Z",
+    "updated":  "2026-12-31T08:52:00.7613513Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,13 +69,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 657",
-                        "destCode":  "TAC",
-                        "destCity":  "Tacloban",
+                        "flightNumber":  "5J 569",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
                         "gate":  "131",
-                        "time":  "4:50 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "5:45 PM",
+                        "departsIn":  "54 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +85,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "6:05 PM",
-                        "departsIn":  "1 hr 16 mins",
+                        "departsIn":  "1 hr 14 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,19 +96,19 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133A",
                         "time":  "5:20 PM",
-                        "departsIn":  "31 mins",
+                        "departsIn":  "29 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 391",
-                        "destCode":  "CGY",
-                        "destCity":  "Cagayan de Oro",
+                        "flightNumber":  "5J 651",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
                         "gate":  "133B",
-                        "time":  "4:50 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "6:10 PM",
+                        "departsIn":  "1 hr 19 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,7 +118,7 @@
                         "destCity":  "Davao",
                         "gate":  "134A",
                         "time":  "6:15 PM",
-                        "departsIn":  "1 hr 26 mins",
+                        "departsIn":  "1 hr 24 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134B",
                         "time":  "5:55 PM",
-                        "departsIn":  "1 hr 6 mins",
+                        "departsIn":  "1 hr 4 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
