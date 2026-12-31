@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-31T10:54:00.7373513Z",
+    "updated":  "2026-12-31T10:56:00.3479939Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "131",
                         "time":  "9:00 PM",
-                        "departsIn":  "2 hr 7 mins",
+                        "departsIn":  "2 hr 5 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Davao",
                         "gate":  "132",
                         "time":  "6:55 PM",
-                        "departsIn":  "2 mins",
+                        "departsIn":  "0 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Bohol",
                         "gate":  "133",
                         "time":  "8:20 PM",
-                        "departsIn":  "1 hr 27 mins",
+                        "departsIn":  "1 hr 25 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -106,10 +106,10 @@
                         "destCode":  "DVO",
                         "destCity":  "Davao",
                         "gate":  "133A",
-                        "time":  "9:56 PM",
-                        "departsIn":  "3 hr 2 mins",
-                        "status":  "On Time",
-                        "retimed":  false,
+                        "time":  "10:14 PM",
+                        "departsIn":  "3 hr 19 mins",
+                        "status":  "Delayed",
+                        "retimed":  true,
                         "cancelled":  false
                     },
                     {
@@ -118,7 +118,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "7:13 PM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "7:35 PM",
-                        "departsIn":  "42 mins",
+                        "departsIn":  "40 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -140,7 +140,7 @@
                         "destCity":  "Bohol",
                         "gate":  "134B",
                         "time":  "9:30 PM",
-                        "departsIn":  "2 hr 36 mins",
+                        "departsIn":  "2 hr 35 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
