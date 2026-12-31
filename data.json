@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-31T15:15:58.9318765Z",
+    "updated":  "2026-12-31T15:18:00.1530806Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,23 +69,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 583",
-                        "destCode":  "CEB",
-                        "destCity":  "Cebu",
-                        "gate":  "133B",
-                        "time":  "11:15 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 953",
                         "destCode":  "DVO",
                         "destCity":  "Davao",
                         "gate":  "134A",
                         "time":  "11:40 PM",
-                        "departsIn":  "25 mins",
+                        "departsIn":  "23 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
