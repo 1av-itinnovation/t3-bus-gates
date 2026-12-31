@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-31T15:31:59.0862937Z",
+    "updated":  "2026-12-31T15:33:58.7678882Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Davao",
                         "gate":  "134A",
                         "time":  "11:40 PM",
-                        "departsIn":  "9 mins",
+                        "departsIn":  "7 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
