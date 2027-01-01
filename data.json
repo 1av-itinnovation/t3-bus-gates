@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-01T04:44:00.8461616Z",
+    "updated":  "2027-01-01T04:46:00.8784174Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "12:55 PM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "10 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,8 +85,8 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133B",
                         "time":  "1:30 PM",
-                        "departsIn":  "47 mins",
-                        "status":  "On Time",
+                        "departsIn":  "45 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +96,7 @@
                         "destCity":  "General Santos",
                         "gate":  "134B",
                         "time":  "2:02 PM",
-                        "departsIn":  "1 hr 19 mins",
+                        "departsIn":  "1 hr 17 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
