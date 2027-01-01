@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-01T22:20:01.7053570Z",
+    "updated":  "2027-01-01T22:22:02.1233175Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,19 +74,30 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "7:50 AM",
-                        "departsIn":  "1 hr 31 mins",
+                        "departsIn":  "1 hr 29 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 481",
-                        "destCode":  "BCD",
-                        "destCity":  "Bacolod",
+                        "flightNumber":  "5J 3961",
+                        "destCode":  "DVO",
+                        "destCity":  "Davao",
                         "gate":  "132",
-                        "time":  "6:20 AM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "7:20 AM",
+                        "departsIn":  "59 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 637",
+                        "destCode":  "PPS",
+                        "destCity":  "Puerto Princesa",
+                        "gate":  "133",
+                        "time":  "8:00 AM",
+                        "departsIn":  "1 hr 38 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,8 +107,19 @@
                         "destCity":  "Tacloban",
                         "gate":  "133A",
                         "time":  "7:02 AM",
-                        "departsIn":  "43 mins",
+                        "departsIn":  "41 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 551",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "134",
+                        "time":  "8:05 AM",
+                        "departsIn":  "1 hr 43 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +129,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "134A",
                         "time":  "6:30 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +140,7 @@
                         "destCity":  "Dipolog",
                         "gate":  "134B",
                         "time":  "6:30 AM",
-                        "departsIn":  "11 mins",
+                        "departsIn":  "9 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
