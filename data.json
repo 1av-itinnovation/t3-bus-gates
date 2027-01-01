@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-01T08:10:00.4766956Z",
+    "updated":  "2027-01-01T08:12:00.2031555Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,13 +69,13 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 977",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
+                        "flightNumber":  "5J 449",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
                         "gate":  "131",
-                        "time":  "4:10 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:45 PM",
+                        "departsIn":  "34 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +85,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "132",
                         "time":  "4:50 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "133A",
                         "time":  "4:30 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "4:50 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,18 +118,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "4:15 PM",
-                        "departsIn":  "6 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 787",
-                        "destCode":  "BXU",
-                        "destCity":  "Butuan",
-                        "gate":  "134B",
-                        "time":  "4:10 PM",
-                        "departsIn":  "1 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
