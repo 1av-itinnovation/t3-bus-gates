@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-01T03:56:00.5462269Z",
+    "updated":  "2027-01-01T03:58:01.0022863Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "12:05 PM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "132",
                         "time":  "12:55 PM",
-                        "departsIn":  "1 hr 0 mins",
+                        "departsIn":  "58 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,19 +96,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "12:10 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 192",
-                        "destCode":  "CYZ",
-                        "destCity":  "Cauayan",
+                        "flightNumber":  "5J 641",
+                        "destCode":  "PPS",
+                        "destCity":  "Puerto Princesa",
                         "gate":  "133B",
-                        "time":  "11:55 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "12:30 PM",
+                        "departsIn":  "33 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,7 +118,7 @@
                         "destCity":  "Zamboanga",
                         "gate":  "134B",
                         "time":  "12:00 PM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
