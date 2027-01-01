@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-01T03:50:01.9717095Z",
+    "updated":  "2027-01-01T03:52:00.9951155Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,19 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "12:05 PM",
-                        "departsIn":  "16 mins",
+                        "departsIn":  "14 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 453",
+                        "destCode":  "ILO",
+                        "destCity":  "Iloilo",
+                        "gate":  "132",
+                        "time":  "12:55 PM",
+                        "departsIn":  "1 hr 4 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +96,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "12:10 PM",
-                        "departsIn":  "21 mins",
+                        "departsIn":  "19 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +107,7 @@
                         "destCity":  "Cauayan",
                         "gate":  "133B",
                         "time":  "11:55 AM",
-                        "departsIn":  "6 mins",
+                        "departsIn":  "4 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
