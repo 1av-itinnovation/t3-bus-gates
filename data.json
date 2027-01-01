@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-01T02:34:02.1097197Z",
+    "updated":  "2027-01-01T02:36:01.2715192Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,19 @@
                         "destCity":  "Zamboanga",
                         "gate":  "131",
                         "time":  "11:00 AM",
-                        "departsIn":  "27 mins",
+                        "departsIn":  "25 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 911",
+                        "destCode":  "MPH",
+                        "destCity":  "Boracay (Caticlan)",
+                        "gate":  "133",
+                        "time":  "11:30 AM",
+                        "departsIn":  "55 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +96,7 @@
                         "destCity":  "Butuan",
                         "gate":  "133A",
                         "time":  "10:35 AM",
-                        "departsIn":  "2 mins",
+                        "departsIn":  "0 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +107,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "11:15 AM",
-                        "departsIn":  "42 mins",
+                        "departsIn":  "40 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,8 +118,8 @@
                         "destCity":  "Tacloban",
                         "gate":  "134A",
                         "time":  "11:20 AM",
-                        "departsIn":  "47 mins",
-                        "status":  "On Time",
+                        "departsIn":  "45 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     }
