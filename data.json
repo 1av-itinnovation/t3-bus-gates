@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-01T23:56:01.3010031Z",
+    "updated":  "2027-01-01T23:58:01.0718579Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,19 +74,19 @@
                         "destCity":  "General Santos",
                         "gate":  "131",
                         "time":  "8:25 AM",
-                        "departsIn":  "30 mins",
+                        "departsIn":  "28 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 683",
-                        "destCode":  "TAG",
-                        "destCity":  "Bohol",
+                        "flightNumber":  "5J 899",
+                        "destCode":  "MPH",
+                        "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
-                        "time":  "7:55 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "8:50 AM",
+                        "departsIn":  "53 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +96,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133",
                         "time":  "8:00 AM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133A",
                         "time":  "8:15 AM",
-                        "departsIn":  "20 mins",
+                        "departsIn":  "18 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Virac",
                         "gate":  "133B",
                         "time":  "8:10 AM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Cebu",
                         "gate":  "134",
                         "time":  "8:05 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -140,18 +140,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "134A",
                         "time":  "8:05 AM",
-                        "departsIn":  "10 mins",
-                        "status":  "Gate Closed",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
-                        "flightNumber":  "5J 3443",
-                        "destCode":  "PAG",
-                        "destCity":  "Pagadian",
-                        "gate":  "134B",
-                        "time":  "7:55 AM",
-                        "departsIn":  "0 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
