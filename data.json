@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-02T09:32:01.3016412Z",
+    "updated":  "2027-01-02T09:34:00.6030177Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Tacloban",
                         "gate":  "131",
                         "time":  "6:30 PM",
-                        "departsIn":  "59 mins",
+                        "departsIn":  "57 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "5:45 PM",
-                        "departsIn":  "14 mins",
+                        "departsIn":  "12 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -95,8 +95,8 @@
                         "destCode":  "DGT",
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
-                        "time":  "6:30 PM",
-                        "departsIn":  "59 mins",
+                        "time":  "6:50 PM",
+                        "departsIn":  "1 hr 17 mins",
                         "status":  "Delayed",
                         "retimed":  true,
                         "cancelled":  false
@@ -107,7 +107,7 @@
                         "destCity":  "Davao",
                         "gate":  "133B",
                         "time":  "6:15 PM",
-                        "departsIn":  "44 mins",
+                        "departsIn":  "42 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "134A",
                         "time":  "5:55 PM",
-                        "departsIn":  "24 mins",
+                        "departsIn":  "22 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
