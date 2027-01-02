@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-02T05:14:00.5414239Z",
+    "updated":  "2027-01-02T05:16:01.9626519Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,9 +74,9 @@
                         "destCity":  "General Santos",
                         "gate":  "131",
                         "time":  "2:00 PM",
-                        "departsIn":  "47 mins",
-                        "status":  "Delayed",
-                        "retimed":  true,
+                        "departsIn":  "45 mins",
+                        "status":  "Proceed to Gate",
+                        "retimed":  false,
                         "cancelled":  false
                     },
                     {
@@ -85,7 +85,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "132",
                         "time":  "2:05 PM",
-                        "departsIn":  "52 mins",
+                        "departsIn":  "50 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
                         "time":  "2:10 PM",
-                        "departsIn":  "57 mins",
+                        "departsIn":  "55 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,8 +107,8 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "133B",
                         "time":  "1:30 PM",
-                        "departsIn":  "17 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "15 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,8 +118,8 @@
                         "destCity":  "Legazpi (Daraga)",
                         "gate":  "134A",
                         "time":  "2:00 PM",
-                        "departsIn":  "47 mins",
-                        "status":  "On Time",
+                        "departsIn":  "45 mins",
+                        "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -129,7 +129,7 @@
                         "destCity":  "Tuguegarao",
                         "gate":  "134B",
                         "time":  "1:55 PM",
-                        "departsIn":  "42 mins",
+                        "departsIn":  "40 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
