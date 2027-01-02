@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-02T11:50:00.0472324Z",
+    "updated":  "2027-01-02T11:52:00.6444382Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,23 +69,12 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 959",
-                        "destCode":  "DVO",
-                        "destCity":  "Davao",
-                        "gate":  "131",
-                        "time":  "7:50 PM",
-                        "departsIn":  "1 mins",
-                        "status":  "Proceed to Gate",
-                        "retimed":  false,
-                        "cancelled":  false
-                    },
-                    {
                         "flightNumber":  "5J 2501",
                         "destCode":  "CEB",
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "8:35 PM",
-                        "departsIn":  "46 mins",
+                        "departsIn":  "44 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +85,7 @@
                         "destCity":  "Bohol",
                         "gate":  "133A",
                         "time":  "8:22 PM",
-                        "departsIn":  "33 mins",
+                        "departsIn":  "31 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +96,7 @@
                         "destCity":  "Bacolod",
                         "gate":  "133B",
                         "time":  "9:00 PM",
-                        "departsIn":  "1 hr 11 mins",
+                        "departsIn":  "1 hr 9 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
