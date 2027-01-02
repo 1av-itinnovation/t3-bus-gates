@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-02T16:45:57.1362044Z",
+    "updated":  "2027-01-02T16:47:57.9724399Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -68,6 +68,16 @@
                      "nowBoarding":  false
                  },
     "flights":  [
-
+                    {
+                        "flightNumber":  "5J 2515",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "132",
+                        "time":  "2:45 AM",
+                        "departsIn":  "1 hr 58 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    }
                 ]
 }
