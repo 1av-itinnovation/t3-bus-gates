@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-02T11:28:00.5607799Z",
+    "updated":  "2027-01-02T11:30:00.8888780Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,8 +74,19 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "7:50 PM",
-                        "departsIn":  "23 mins",
+                        "departsIn":  "21 mins",
                         "status":  "Proceed to Gate",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 2501",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "132",
+                        "time":  "8:35 PM",
+                        "departsIn":  "1 hr 6 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -85,7 +96,7 @@
                         "destCity":  "Bohol",
                         "gate":  "133A",
                         "time":  "8:26 PM",
-                        "departsIn":  "59 mins",
+                        "departsIn":  "57 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +107,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "7:35 PM",
-                        "departsIn":  "8 mins",
+                        "departsIn":  "6 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
