@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-02T11:04:00.5373441Z",
+    "updated":  "2027-01-02T11:06:01.2294645Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,9 +74,9 @@
                         "destCity":  "Davao",
                         "gate":  "131",
                         "time":  "7:50 PM",
-                        "departsIn":  "47 mins",
-                        "status":  "Delayed",
-                        "retimed":  true,
+                        "departsIn":  "45 mins",
+                        "status":  "Proceed to Gate",
+                        "retimed":  false,
                         "cancelled":  false
                     },
                     {
@@ -85,8 +85,19 @@
                         "destCity":  "Dumaguete",
                         "gate":  "132",
                         "time":  "7:10 PM",
-                        "departsIn":  "7 mins",
+                        "departsIn":  "5 mins",
                         "status":  "Gate Closed",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 615",
+                        "destCode":  "TAG",
+                        "destCity":  "Bohol",
+                        "gate":  "133A",
+                        "time":  "8:26 PM",
+                        "departsIn":  "1 hr 21 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,7 +107,7 @@
                         "destCity":  "Cagayan de Oro",
                         "gate":  "133B",
                         "time":  "7:05 PM",
-                        "departsIn":  "2 mins",
+                        "departsIn":  "0 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,7 +118,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134A",
                         "time":  "7:35 PM",
-                        "departsIn":  "32 mins",
+                        "departsIn":  "30 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
