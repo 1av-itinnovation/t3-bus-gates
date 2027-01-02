@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-02T06:55:57.9362559Z",
+    "updated":  "2027-01-02T06:57:57.5925490Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -69,24 +69,24 @@
                  },
     "flights":  [
                     {
-                        "flightNumber":  "5J 641",
-                        "destCode":  "PPS",
-                        "destCity":  "Puerto Princesa",
+                        "flightNumber":  "5J 487",
+                        "destCode":  "BCD",
+                        "destCity":  "Bacolod",
                         "gate":  "131",
-                        "time":  "2:55 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "3:45 PM",
+                        "departsIn":  "48 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 857",
-                        "destCode":  "ZAM",
-                        "destCity":  "Zamboanga",
+                        "flightNumber":  "5J 787",
+                        "destCode":  "BXU",
+                        "destCity":  "Butuan",
                         "gate":  "132",
-                        "time":  "2:55 PM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "4:10 PM",
+                        "departsIn":  "1 hr 13 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -96,8 +96,8 @@
                         "destCity":  "Dumaguete",
                         "gate":  "133A",
                         "time":  "3:20 PM",
-                        "departsIn":  "25 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "23 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -107,7 +107,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133B",
                         "time":  "3:30 PM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -118,7 +118,7 @@
                         "destCity":  "Roxas",
                         "gate":  "134A",
                         "time":  "3:00 PM",
-                        "departsIn":  "5 mins",
+                        "departsIn":  "3 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -129,7 +129,7 @@
                         "destCity":  "Iloilo",
                         "gate":  "134B",
                         "time":  "3:10 PM",
-                        "departsIn":  "15 mins",
+                        "departsIn":  "13 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
