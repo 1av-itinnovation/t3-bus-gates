@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-02T04:14:01.7838449Z",
+    "updated":  "2027-01-02T04:15:59.2707929Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Dumaguete",
                         "gate":  "131",
                         "time":  "12:25 PM",
-                        "departsIn":  "12 mins",
+                        "departsIn":  "10 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,7 @@
                         "destCity":  "Davao",
                         "gate":  "132",
                         "time":  "12:54 PM",
-                        "departsIn":  "41 mins",
+                        "departsIn":  "39 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -96,7 +96,7 @@
                         "destCity":  "Puerto Princesa",
                         "gate":  "133A",
                         "time":  "12:30 PM",
-                        "departsIn":  "17 mins",
+                        "departsIn":  "15 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
@@ -107,8 +107,8 @@
                         "destCity":  "Tacloban",
                         "gate":  "133B",
                         "time":  "12:30 PM",
-                        "departsIn":  "17 mins",
-                        "status":  "Proceed to Gate",
+                        "departsIn":  "15 mins",
+                        "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
                     },
@@ -118,7 +118,7 @@
                         "destCity":  "Pagadian",
                         "gate":  "134B",
                         "time":  "1:10 PM",
-                        "departsIn":  "57 mins",
+                        "departsIn":  "55 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
