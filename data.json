@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-02T00:16:01.3679457Z",
+    "updated":  "2027-01-02T00:18:00.5989466Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "General Santos",
                         "gate":  "131",
                         "time":  "8:25 AM",
-                        "departsIn":  "10 mins",
+                        "departsIn":  "8 mins",
                         "status":  "Gate Closed",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,19 +85,19 @@
                         "destCity":  "Boracay (Caticlan)",
                         "gate":  "132",
                         "time":  "8:50 AM",
-                        "departsIn":  "35 mins",
+                        "departsIn":  "33 mins",
                         "status":  "Proceed to Gate",
                         "retimed":  false,
                         "cancelled":  false
                     },
                     {
-                        "flightNumber":  "5J 901",
-                        "destCode":  "MPH",
-                        "destCity":  "Boracay (Caticlan)",
+                        "flightNumber":  "5J 3103",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
                         "gate":  "133A",
-                        "time":  "8:15 AM",
-                        "departsIn":  "0 mins",
-                        "status":  "Gate Closed",
+                        "time":  "9:15 AM",
+                        "departsIn":  "58 mins",
+                        "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
                     }
