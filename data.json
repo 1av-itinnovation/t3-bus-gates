@@ -1,5 +1,5 @@
 {
-    "updated":  "2027-01-02T17:35:59.8290170Z",
+    "updated":  "2027-01-02T17:38:00.5717389Z",
     "test":  false,
     "keepPast":  false,
     "page":  "5E7931B67C24",
@@ -74,7 +74,7 @@
                         "destCity":  "Cebu",
                         "gate":  "131",
                         "time":  "3:45 AM",
-                        "departsIn":  "2 hr 10 mins",
+                        "departsIn":  "2 hr 8 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
@@ -85,7 +85,62 @@
                         "destCity":  "Cebu",
                         "gate":  "132",
                         "time":  "2:45 AM",
-                        "departsIn":  "1 hr 10 mins",
+                        "departsIn":  "1 hr 8 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 555",
+                        "destCode":  "CEB",
+                        "destCity":  "Cebu",
+                        "gate":  "133",
+                        "time":  "4:15 AM",
+                        "departsIn":  "2 hr 38 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 321",
+                        "destCode":  "DRP",
+                        "destCity":  "Legazpi (Daraga)",
+                        "gate":  "133A",
+                        "time":  "4:05 AM",
+                        "departsIn":  "2 hr 28 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 649",
+                        "destCode":  "TAC",
+                        "destCity":  "Tacloban",
+                        "gate":  "133B",
+                        "time":  "3:55 AM",
+                        "departsIn":  "2 hr 18 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 847",
+                        "destCode":  "ZAM",
+                        "destCity":  "Zamboanga",
+                        "gate":  "134A",
+                        "time":  "4:00 AM",
+                        "departsIn":  "2 hr 23 mins",
+                        "status":  "On Time",
+                        "retimed":  false,
+                        "cancelled":  false
+                    },
+                    {
+                        "flightNumber":  "5J 383",
+                        "destCode":  "CGY",
+                        "destCity":  "Cagayan de Oro",
+                        "gate":  "134B",
+                        "time":  "4:10 AM",
+                        "departsIn":  "2 hr 33 mins",
                         "status":  "On Time",
                         "retimed":  false,
                         "cancelled":  false
